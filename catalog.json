@@ -106,7 +106,7 @@
       "category": "Driving & Sports",
       "stage": "Playable driving and trading prototype",
       "development_version": "0.5",
-      "revision": "9f71050ae27df41b8f92e4cfa2390a33b1105310",
+      "revision": "workspace:a1ff25a24e187e2a6c92b3ead8d9173e92d8895c70c5e9e69f385351137ccd1a",
       "repository": "samvancook/wasteland-velocity-project-rustwater",
       "viewport": [
         1280,
@@ -140,14 +140,15 @@
       },
       "checkout": {
         "commit": "9f71050ae27df41b8f92e4cfa2390a33b1105310",
-        "dirty": false
+        "dirty": true,
+        "workspace_sha256": "a1ff25a24e187e2a6c92b3ead8d9173e92d8895c70c5e9e69f385351137ccd1a"
       },
-      "source_digest": "d147bab6bd5630334aba6515a79a12e9a0bb19e09144da06bd8c54def22f344b",
-      "version": "0.1.0",
+      "source_digest": "a1ff25a24e187e2a6c92b3ead8d9173e92d8895c70c5e9e69f385351137ccd1a",
+      "version": "0.1.1-trigger-drive",
       "pack": {
-        "file": "wasteland-velocity-project-rustwater-9086bbab9b123968570ed110ad41c41b783e60017091dae2fb94040a8578cf10.pck",
-        "sha256": "9086bbab9b123968570ed110ad41c41b783e60017091dae2fb94040a8578cf10",
-        "bytes": 18150668
+        "file": "wasteland-velocity-project-rustwater-ab0d12f88cd19bd733d57dbdaa5e4321fbc11a322e11e344a236a44d1340cdb3.pck",
+        "sha256": "ab0d12f88cd19bd733d57dbdaa5e4321fbc11a322e11e344a236a44d1340cdb3",
+        "bytes": 18154404
       }
     },
     {
@@ -156,7 +157,7 @@
       "category": "Action",
       "stage": "First Alarm, Drive & Spray, and Top-Down Dispatch",
       "development_version": "0.5",
-      "revision": "c98a3029ac16d7eac6074c55d2e8ec31d4a8f590",
+      "revision": "workspace:9b774319ae4c3f6ae81b5f3876ed4d3c2f4f997257a525a53aeb04d0d620f61e",
       "repository": "samvancook/firecrew",
       "viewport": [
         1920,
@@ -193,14 +194,15 @@
       },
       "checkout": {
         "commit": "c98a3029ac16d7eac6074c55d2e8ec31d4a8f590",
-        "dirty": false
+        "dirty": true,
+        "workspace_sha256": "9b774319ae4c3f6ae81b5f3876ed4d3c2f4f997257a525a53aeb04d0d620f61e"
       },
-      "source_digest": "ca8e6b5c180431b3b1944d12acfb6682025b79c21708fb03a43f3b47a6d0d357",
-      "version": "0.1.0",
+      "source_digest": "9b774319ae4c3f6ae81b5f3876ed4d3c2f4f997257a525a53aeb04d0d620f61e",
+      "version": "0.1.1-trigger-drive",
       "pack": {
-        "file": "fire-truck-fire-team-98e8550d200952fe110118826eb13d155504bb7cbd61d5bd4d31eff4a8a43f6c.pck",
-        "sha256": "98e8550d200952fe110118826eb13d155504bb7cbd61d5bd4d31eff4a8a43f6c",
-        "bytes": 6060996
+        "file": "fire-truck-fire-team-76f991381ac90a803d3a85ab8b30a2b8f8309b3c4102c33df6de1996af937ff7.pck",
+        "sha256": "76f991381ac90a803d3a85ab8b30a2b8f8309b3c4102c33df6de1996af937ff7",
+        "bytes": 6063116
       }
     },
     {
@@ -209,7 +211,7 @@
       "category": "Driving & Sports",
       "stage": "Playable Moon Block driving prototype",
       "development_version": "0.4",
-      "revision": "56f021a9d1c82323753abe524e470a66f53d1129",
+      "revision": "workspace:4e7e5612a3c0fe4f9446c66e6e3dfc04b5f3fda50645acd9eb3963304791177c",
       "repository": "samvancook/zombie-cab-driver",
       "viewport": [
         1920,
@@ -241,15 +243,16 @@
         "PortfolioController": "res://games/zombie-cab-driver/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "56f021a9d1c82323753abe524e470a66f53d1129",
-        "dirty": false
+        "commit": "e75535e2429d03d1bdf73f3033c62d07e9758dfb",
+        "dirty": true,
+        "workspace_sha256": "4e7e5612a3c0fe4f9446c66e6e3dfc04b5f3fda50645acd9eb3963304791177c"
       },
-      "source_digest": "0a30059772a87c054730cdffa478ce02c3753f3aa653156f7cf7206e44228f18",
-      "version": "0.1.0",
+      "source_digest": "4e7e5612a3c0fe4f9446c66e6e3dfc04b5f3fda50645acd9eb3963304791177c",
+      "version": "0.1.1-trigger-drive",
       "pack": {
-        "file": "zombie-cab-driver-c503572fa6282b11ad96f18c33707c753181add075c0d089cc92cad8845fa9de.pck",
-        "sha256": "c503572fa6282b11ad96f18c33707c753181add075c0d089cc92cad8845fa9de",
-        "bytes": 10810516
+        "file": "zombie-cab-driver-89569ad4abf7b8a61e329d0467977bec6f72bc67dd988233f076972a023bb13b.pck",
+        "sha256": "89569ad4abf7b8a61e329d0467977bec6f72bc67dd988233f076972a023bb13b",
+        "bytes": 10815156
       }
     },
     {
