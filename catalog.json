@@ -99,6 +99,361 @@
         "sha256": "6cf33c181d7e2b0ea2785081235406dbbc58b09c803c44ab7c57ca78bbf912b6",
         "bytes": 12669988
       }
+    },
+    {
+      "id": "wasteland-velocity-project-rustwater",
+      "title": "Wasteland Velocity: Project Rustwater",
+      "category": "Driving & Sports",
+      "stage": "Playable driving and trading prototype",
+      "development_version": "0.5",
+      "revision": "9f71050ae27df41b8f92e4cfa2390a33b1105310",
+      "repository": "samvancook/wasteland-velocity-project-rustwater",
+      "viewport": [
+        1280,
+        720
+      ],
+      "play_scene": "res://games/wasteland-velocity-project-rustwater/scenes/main.tscn",
+      "audio_pass": {
+        "date": "2026-12-02",
+        "theme": "Wire and Dust",
+        "frames": 769745,
+        "effects": [
+          "action",
+          "success"
+        ],
+        "effect_path": "res://assets/vendor/wasteland-velocity-project-rustwater-effects/0.1.0/exports/",
+        "superseded_theme": "assets/vendor/wasteland-velocity-project-rustwater-music/0.2.0/exports/theme.wav",
+        "title_path": "vendor/wasteland-velocity-project-rustwater-music/0.4.0/exports/theme.wav"
+      },
+      "cover": "assets/vendor/rustwater-dusk-road/0.1.0/exports/salt-road.png",
+      "short_goal": "Haul supplies across the salt flats, or head into the arenas.",
+      "accent": "ebac78",
+      "scene": "res://games/wasteland-velocity-project-rustwater/presentation/entrance.tscn",
+      "settings": "res://games/wasteland-velocity-project-rustwater/library_settings.cfg",
+      "services": {
+        "PortfolioControls": "res://games/wasteland-velocity-project-rustwater/addons/portfolio_controls/guide.gd",
+        "PortfolioBriefing": "res://games/wasteland-velocity-project-rustwater/addons/portfolio_briefing/briefing.gd",
+        "PortfolioDisplay": "res://games/wasteland-velocity-project-rustwater/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "GameplaySfx": "res://games/wasteland-velocity-project-rustwater/scripts/gameplay_sfx.gd",
+        "PortfolioMusic": "res://score_adapter.gd",
+        "PortfolioController": "res://games/wasteland-velocity-project-rustwater/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "9f71050ae27df41b8f92e4cfa2390a33b1105310",
+        "dirty": false
+      },
+      "source_digest": "d147bab6bd5630334aba6515a79a12e9a0bb19e09144da06bd8c54def22f344b",
+      "version": "0.1.0",
+      "pack": {
+        "file": "wasteland-velocity-project-rustwater-9086bbab9b123968570ed110ad41c41b783e60017091dae2fb94040a8578cf10.pck",
+        "sha256": "9086bbab9b123968570ed110ad41c41b783e60017091dae2fb94040a8578cf10",
+        "bytes": 18150668
+      }
+    },
+    {
+      "id": "fire-truck-fire-team",
+      "title": "Firecrew",
+      "category": "Action",
+      "stage": "First Alarm, Drive & Spray, and Top-Down Dispatch",
+      "development_version": "0.5",
+      "revision": "c98a3029ac16d7eac6074c55d2e8ec31d4a8f590",
+      "repository": "samvancook/firecrew",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "play_scene": "res://games/fire-truck-fire-team/freeplay.tscn",
+      "audio_pass": {
+        "date": "2026-12-02",
+        "theme": "Clear the Avenue",
+        "frames": 736278,
+        "effects": [
+          "action",
+          "success"
+        ],
+        "effect_path": "res://assets/vendor/fire-truck-fire-team-effects/0.1.0/exports/",
+        "superseded_theme": "assets/vendor/fire-truck-fire-team-music/0.1.0/exports/theme.wav",
+        "title_path": "vendor/fire-truck-fire-team-music/0.4.0/exports/theme.wav"
+      },
+      "cover": "assets/vendor/fire-team-midnight-block/0.1.0/exports/midnight-block.png",
+      "short_goal": "Drive, spray and rescue. In Town Watch, visit your fire station.",
+      "accent": "f7a78b",
+      "scene": "res://games/fire-truck-fire-team/presentation/entrance.tscn",
+      "settings": "res://games/fire-truck-fire-team/library_settings.cfg",
+      "services": {
+        "KineticUI": "res://games/fire-truck-fire-team/addons/kinetic_ui/0.1.0/kinetic_ui.gd",
+        "PortfolioMusic": "res://score_adapter.gd",
+        "PortfolioControls": "res://games/fire-truck-fire-team/addons/portfolio_controls/guide.gd",
+        "PortfolioDisplay": "res://games/fire-truck-fire-team/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "GameplaySfx": "res://games/fire-truck-fire-team/scripts/gameplay_sfx.gd",
+        "DispatchRun": "res://games/fire-truck-fire-team/gameplay/dispatch_run.gd",
+        "SandboxRun": "res://games/fire-truck-fire-team/gameplay/sandbox_run.gd",
+        "PortfolioBriefing": "res://games/fire-truck-fire-team/addons/portfolio_briefing/briefing.gd",
+        "PortfolioController": "res://games/fire-truck-fire-team/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "c98a3029ac16d7eac6074c55d2e8ec31d4a8f590",
+        "dirty": false
+      },
+      "source_digest": "ca8e6b5c180431b3b1944d12acfb6682025b79c21708fb03a43f3b47a6d0d357",
+      "version": "0.1.0",
+      "pack": {
+        "file": "fire-truck-fire-team-98e8550d200952fe110118826eb13d155504bb7cbd61d5bd4d31eff4a8a43f6c.pck",
+        "sha256": "98e8550d200952fe110118826eb13d155504bb7cbd61d5bd4d31eff4a8a43f6c",
+        "bytes": 6060996
+      }
+    },
+    {
+      "id": "zombie-cab-driver",
+      "title": "Full Tilt",
+      "category": "Driving & Sports",
+      "stage": "Playable Moon Block driving prototype",
+      "development_version": "0.4",
+      "revision": "56f021a9d1c82323753abe524e470a66f53d1129",
+      "repository": "samvancook/zombie-cab-driver",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "play_scene": "res://games/zombie-cab-driver/scenes/main.tscn",
+      "audio_pass": {
+        "date": "2026-12-02",
+        "theme": "Last Fare on Moon Block",
+        "frames": 920348,
+        "effects": [
+          "confirm",
+          "success"
+        ],
+        "effect_path": "res://assets/vendor/zombie-cab-driver-effects/0.1.0/exports/",
+        "superseded_theme": "assets/vendor/zombie-cab-driver-music/0.2.0/exports/theme.wav",
+        "title_path": "vendor/zombie-cab-driver-music/0.4.0/exports/theme.wav"
+      },
+      "cover": "presentation/zombie-moon-block.png",
+      "short_goal": "Run fares across Moon Block or play Tilt-a-Hearse.",
+      "accent": "caa5f4",
+      "scene": "res://games/zombie-cab-driver/presentation/entrance.tscn",
+      "settings": "res://games/zombie-cab-driver/library_settings.cfg",
+      "services": {
+        "PortfolioControls": "res://games/zombie-cab-driver/addons/portfolio_controls/guide.gd",
+        "PortfolioBriefing": "res://games/zombie-cab-driver/addons/portfolio_briefing/briefing.gd",
+        "PortfolioDisplay": "res://games/zombie-cab-driver/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioMusic": "res://score_adapter.gd",
+        "PortfolioController": "res://games/zombie-cab-driver/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "56f021a9d1c82323753abe524e470a66f53d1129",
+        "dirty": false
+      },
+      "source_digest": "0a30059772a87c054730cdffa478ce02c3753f3aa653156f7cf7206e44228f18",
+      "version": "0.1.0",
+      "pack": {
+        "file": "zombie-cab-driver-c503572fa6282b11ad96f18c33707c753181add075c0d089cc92cad8845fa9de.pck",
+        "sha256": "c503572fa6282b11ad96f18c33707c753181add075c0d089cc92cad8845fa9de",
+        "bytes": 10810516
+      }
+    },
+    {
+      "id": "tripp-the-mailman",
+      "title": "Tripp the Mailman",
+      "category": "Adventure",
+      "stage": "0.7 playtest candidate with 20 yards across four seasons",
+      "development_version": "0.7",
+      "revision": "f65abe5118463c4ff26c59c255dd54e6817b0244",
+      "repository": "samvancook/tripp-the-mailman",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "play_scene": "res://games/tripp-the-mailman/scenes/main.tscn",
+      "audio_pass": {
+        "date": "2026-12-02",
+        "theme": "Biscuits on the Route",
+        "frames": 567000,
+        "effects": [
+          "action",
+          "success"
+        ],
+        "effect_path": "res://assets/vendor/tripp-the-mailman-effects/0.1.0/exports/",
+        "superseded_theme": "assets/vendor/tripp-the-mailman-music/0.2.0/exports/theme.wav",
+        "title_path": "vendor/tripp-the-mailman-music/0.4.0/exports/theme.wav"
+      },
+      "cover": "assets/yard_background.png",
+      "short_goal": "Deliver the mail through twenty yards and four seasons.",
+      "accent": "a6e5a9",
+      "scene": "res://games/tripp-the-mailman/presentation/entrance.tscn",
+      "settings": "res://games/tripp-the-mailman/library_settings.cfg",
+      "services": {
+        "PortfolioControls": "res://games/tripp-the-mailman/addons/portfolio_controls/guide.gd",
+        "PortfolioBriefing": "res://games/tripp-the-mailman/addons/portfolio_briefing/briefing.gd",
+        "PortfolioDisplay": "res://games/tripp-the-mailman/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioMusic": "res://score_adapter.gd",
+        "PortfolioController": "res://games/tripp-the-mailman/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "f65abe5118463c4ff26c59c255dd54e6817b0244",
+        "dirty": false
+      },
+      "source_digest": "6eea74612f609ad23c18437745667b98e2fa954ae34696f35ee35516d7a951fd",
+      "version": "0.1.0",
+      "pack": {
+        "file": "tripp-the-mailman-3fc1485b162c43da0d9f531469b23ff52cd793e7a19df5bfe38217fdb8b5b7b6.pck",
+        "sha256": "3fc1485b162c43da0d9f531469b23ff52cd793e7a19df5bfe38217fdb8b5b7b6",
+        "bytes": 17498672
+      }
+    },
+    {
+      "id": "mermaids-vs-squids",
+      "title": "Mermaids vs Squids",
+      "category": "Strategy",
+      "stage": "Tactical and Command campaigns",
+      "development_version": "0.5",
+      "viewport": [
+        1440,
+        900
+      ],
+      "play_scene": "res://games/mermaids-vs-squids/scenes/main.tscn",
+      "cover": "presentation/mermaids-kelp-reef.png",
+      "accent": "e9bd7b",
+      "independent_audio": true,
+      "revision": "868baaf5f0f58acbacb64be7b320749fd1c61c36",
+      "repository": "samvancook/mermaids-vs-squids",
+      "short_goal": "Lead the Nautilus through tactical and Command campaigns.",
+      "scene": "res://games/mermaids-vs-squids/presentation/entrance.tscn",
+      "settings": "res://games/mermaids-vs-squids/library_settings.cfg",
+      "services": {
+        "PortfolioControls": "res://games/mermaids-vs-squids/addons/portfolio_controls/guide.gd",
+        "PortfolioBriefing": "res://games/mermaids-vs-squids/addons/portfolio_briefing/briefing.gd",
+        "PortfolioDisplay": "res://games/mermaids-vs-squids/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioController": "res://games/mermaids-vs-squids/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "868baaf5f0f58acbacb64be7b320749fd1c61c36",
+        "dirty": false
+      },
+      "source_digest": "19d3880317487e56151bab1759976bd7e7acd587b41f65b96afb90ed1274cca2",
+      "version": "0.1.0",
+      "pack": {
+        "file": "mermaids-vs-squids-de27ef10cb7021b04af718204367c7a4db322fb5fc3de56596d69bf007dec14a.pck",
+        "sha256": "de27ef10cb7021b04af718204367c7a4db322fb5fc3de56596d69bf007dec14a",
+        "bytes": 20345960
+      },
+      "audio_pass": {}
+    },
+    {
+      "title": "Little Wooden Railway",
+      "category": "Simulation & Building",
+      "stage": "Free build and Build Ahead",
+      "development_version": "0.4",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "play_scene": "res://games/wooden-railway/main.tscn",
+      "short_goal": "Lay a loop, run your train, and carry passengers between wooden stations.",
+      "accent": "a8d9c2",
+      "id": "wooden-railway",
+      "audio_pass": {},
+      "independent_audio": true,
+      "cover": "presentation/preview-cover.png",
+      "revision": "workspace:1d92415b25d3671c1422592fdaaeccf6a3deea3609787783061556c35ae43293",
+      "scene": "res://games/wooden-railway/main.tscn",
+      "settings": "res://games/wooden-railway/library_settings.cfg",
+      "services": {
+        "PortfolioDisplay": "res://games/wooden-railway/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioMusic": "res://games/wooden-railway/scripts/portfolio_music.gd",
+        "PortfolioController": "res://games/wooden-railway/addons/portfolio_controller/runtime.gd",
+        "PortfolioControls": "res://games/wooden-railway/addons/portfolio_controls/guide.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "1d92415b25d3671c1422592fdaaeccf6a3deea3609787783061556c35ae43293"
+      },
+      "source_digest": "1d92415b25d3671c1422592fdaaeccf6a3deea3609787783061556c35ae43293",
+      "version": "0.1.0",
+      "pack": {
+        "file": "wooden-railway-fbd8c5f156cd5c352d6abac6182c83e56cf3fe1e4d3d9b0a94eff42da3dc1a6f.pck",
+        "sha256": "fbd8c5f156cd5c352d6abac6182c83e56cf3fe1e4d3d9b0a94eff42da3dc1a6f",
+        "bytes": 744320
+      }
+    },
+    {
+      "title": "Number Harbor",
+      "category": "Puzzle & Learning",
+      "stage": "Five number games and a postcard album",
+      "development_version": "0.6",
+      "viewport": [
+        1280,
+        720
+      ],
+      "play_scene": "res://games/math-arcade/playground.tscn",
+      "short_goal": "Play five quick number games and collect illustrated postcards.",
+      "accent": "f8cd7f",
+      "id": "math-arcade",
+      "audio_pass": {},
+      "independent_audio": true,
+      "cover": "presentation/preview-cover.png",
+      "revision": "workspace:98085eb20220d0558c00eea5d2fca251fd83b444a7633f0781681d095fe96fb2",
+      "scene": "res://games/math-arcade/playground.tscn",
+      "settings": "res://games/math-arcade/library_settings.cfg",
+      "services": {
+        "PortfolioMusic": "res://games/math-arcade/scripts/portfolio_music.gd",
+        "PortfolioControls": "res://games/math-arcade/addons/portfolio_controls/guide.gd",
+        "PortfolioDisplay": "res://games/math-arcade/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "GameplaySfx": "res://games/math-arcade/scripts/gameplay_sfx.gd",
+        "PortfolioController": "res://games/math-arcade/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "98085eb20220d0558c00eea5d2fca251fd83b444a7633f0781681d095fe96fb2"
+      },
+      "source_digest": "98085eb20220d0558c00eea5d2fca251fd83b444a7633f0781681d095fe96fb2",
+      "version": "0.1.0",
+      "pack": {
+        "file": "math-arcade-f32bf304d5889b418948b8e865119e8e19d3309a02f776adf579086229c1e3c0.pck",
+        "sha256": "f32bf304d5889b418948b8e865119e8e19d3309a02f776adf579086229c1e3c0",
+        "bytes": 4195620
+      }
+    },
+    {
+      "title": "Duneline: Sandworm Supper",
+      "category": "Adventure",
+      "stage": "Three sandworm grounds with rhythm practice",
+      "development_version": "0.5",
+      "viewport": [
+        1280,
+        720
+      ],
+      "play_scene": "res://games/duneline/main.tscn",
+      "short_goal": "Echo a giant worm's rhythm, feast on the catch, and upgrade your gear.",
+      "accent": "f1c78d",
+      "id": "duneline",
+      "audio_pass": {},
+      "independent_audio": true,
+      "cover": "presentation/preview-cover.png",
+      "revision": "workspace:3f8bd5bc31d243d14540cd4a85fda861e0e12a08b88b1c110745c9c31e86877e",
+      "scene": "res://games/duneline/main.tscn",
+      "settings": "res://games/duneline/library_settings.cfg",
+      "services": {
+        "PortfolioDisplay": "res://games/duneline/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioMusic": "res://games/duneline/scripts/portfolio_music.gd",
+        "GameplaySfx": "res://games/duneline/scripts/gameplay_sfx.gd",
+        "PortfolioController": "res://games/duneline/addons/portfolio_controller/runtime.gd",
+        "PortfolioControls": "res://games/duneline/addons/portfolio_controls/guide.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "3f8bd5bc31d243d14540cd4a85fda861e0e12a08b88b1c110745c9c31e86877e"
+      },
+      "source_digest": "3f8bd5bc31d243d14540cd4a85fda861e0e12a08b88b1c110745c9c31e86877e",
+      "version": "0.1.0",
+      "pack": {
+        "file": "duneline-56fb25b47e217d7798ed17e1fa0f609fd8bb4b892c0567c024c1c2b8f1738d4a.pck",
+        "sha256": "56fb25b47e217d7798ed17e1fa0f609fd8bb4b892c0567c024c1c2b8f1738d4a",
+        "bytes": 13070464
+      }
     }
   ],
   "launcher": {
