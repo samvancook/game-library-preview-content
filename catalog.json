@@ -463,11 +463,11 @@
     "api": 1,
     "minimum_apk": 3,
     "runtime": "godot-4.7.2-preview-1",
-    "version": "0.3.1",
+    "version": "0.3.2",
     "pack": {
-      "file": "launcher-344843cee94214c593a0bef1dbc2977c27f1925b40714f411335503ce89ca050.pck",
-      "sha256": "344843cee94214c593a0bef1dbc2977c27f1925b40714f411335503ce89ca050",
-      "bytes": 69660
+      "file": "launcher-a8b4a62f2d43071382b44db5141d2a0372dcb76bff04c5ba3fb88639f43d888c.pck",
+      "sha256": "a8b4a62f2d43071382b44db5141d2a0372dcb76bff04c5ba3fb88639f43d888c",
+      "bytes": 70844
     }
   }
 }
