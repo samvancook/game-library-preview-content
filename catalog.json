@@ -50,6 +50,55 @@
         "sha256": "e81e6d7f0135caca953c503406e8a4765be8c9040f202e2affd5f920495f2bcf",
         "bytes": 28938464
       }
+    },
+    {
+      "id": "obey-ball",
+      "title": "ObiBall",
+      "category": "Puzzle & Learning",
+      "stage": "Playable 20-sector roguelike campaign and Endless",
+      "development_version": "0.6",
+      "revision": "28b9a86e2f88e5beb83c2cbda3de7984403531f3",
+      "repository": "samvancook/obey-ball",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "play_scene": "res://games/obey-ball/scenes/main.tscn",
+      "audio_pass": {
+        "date": "2026-12-02",
+        "theme": "Fault Line Protocol",
+        "frames": 912414,
+        "effects": [
+          "action",
+          "impact"
+        ],
+        "effect_path": "res://assets/vendor/obey-ball-effects/0.1.0/exports/",
+        "superseded_theme": "assets/vendor/obey-ball-music/0.2.0/exports/theme.wav",
+        "title_path": "vendor/obey-ball-music/0.4.0/exports/theme.wav"
+      },
+      "cover": "assets/arena/reclaimer.svg",
+      "short_goal": "Fence off the arena, earn upgrades, and take on sector bosses.",
+      "accent": "7fc9ff",
+      "scene": "res://games/obey-ball/presentation/entrance.tscn",
+      "settings": "res://games/obey-ball/library_settings.cfg",
+      "services": {
+        "KineticUI": "res://games/obey-ball/addons/kinetic_ui/0.1.0/kinetic_ui.gd",
+        "PortfolioControls": "res://games/obey-ball/addons/portfolio_controls/guide.gd",
+        "PortfolioBriefing": "res://games/obey-ball/addons/portfolio_briefing/briefing.gd",
+        "PortfolioDisplay": "res://games/obey-ball/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioController": "res://games/obey-ball/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "28b9a86e2f88e5beb83c2cbda3de7984403531f3",
+        "dirty": false
+      },
+      "source_digest": "2bc5caa3f6b6b5300ba5fa4d4252387b42445bb5851b44edbbe5c4fbd54b2dcf",
+      "version": "0.1.0",
+      "pack": {
+        "file": "obey-ball-1c831e1a6e44d1df346921f0bfe98c1710d547479019321918c66270cb0a5f80.pck",
+        "sha256": "1c831e1a6e44d1df346921f0bfe98c1710d547479019321918c66270cb0a5f80",
+        "bytes": 51621796
+      }
     }
   ]
 }
