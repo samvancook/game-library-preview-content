@@ -8,7 +8,7 @@
       "category": "Puzzle & Learning",
       "stage": "Playable automatic six-step crab with shiny jewels and visible tracks",
       "development_version": "0.5",
-      "revision": "253e44c68492890e0b8a793217523b41e00fc9f9",
+      "revision": "e529ee5633f09b92f6ed81580d2230761ce5ab3f",
       "repository": "samvancook/jeweled-crab",
       "viewport": [
         1280,
@@ -40,15 +40,15 @@
         "PortfolioController": "res://games/claw-some/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "253e44c68492890e0b8a793217523b41e00fc9f9",
+        "commit": "e529ee5633f09b92f6ed81580d2230761ce5ab3f",
         "dirty": false
       },
-      "source_digest": "0719694a181d38af5b5ae27d792fb4a547621d0df2865f7382c367ab5a2b4874",
-      "version": "0.1.0",
+      "source_digest": "b0e565bf814c62f6085090a7a585e70b1231a81900e2e7693ac1e74333f98c4f",
+      "version": "0.1.1-performance",
       "pack": {
-        "file": "claw-some-e81e6d7f0135caca953c503406e8a4765be8c9040f202e2affd5f920495f2bcf.pck",
-        "sha256": "e81e6d7f0135caca953c503406e8a4765be8c9040f202e2affd5f920495f2bcf",
-        "bytes": 28938464
+        "file": "claw-some-8d2cf3b0cefbe59c15776a8f972fd8ffd296713ed0d94984c2543f3da8aa0748.pck",
+        "sha256": "8d2cf3b0cefbe59c15776a8f972fd8ffd296713ed0d94984c2543f3da8aa0748",
+        "bytes": 9945336
       }
     },
     {
@@ -57,7 +57,7 @@
       "category": "Puzzle & Learning",
       "stage": "Playable 20-sector roguelike campaign and Endless",
       "development_version": "0.6",
-      "revision": "28b9a86e2f88e5beb83c2cbda3de7984403531f3",
+      "revision": "92b0067fa07129b22b49adbbddffd6be7cc2d951",
       "repository": "samvancook/obey-ball",
       "viewport": [
         1920,
@@ -89,15 +89,15 @@
         "PortfolioController": "res://games/obey-ball/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "28b9a86e2f88e5beb83c2cbda3de7984403531f3",
+        "commit": "92b0067fa07129b22b49adbbddffd6be7cc2d951",
         "dirty": false
       },
-      "source_digest": "2bc5caa3f6b6b5300ba5fa4d4252387b42445bb5851b44edbbe5c4fbd54b2dcf",
-      "version": "0.1.0",
+      "source_digest": "da8ecef4a45b11b942c45d45925c477aa943ca809ae6a689820559d32c6e63a0",
+      "version": "0.1.1-performance",
       "pack": {
-        "file": "obey-ball-1c831e1a6e44d1df346921f0bfe98c1710d547479019321918c66270cb0a5f80.pck",
-        "sha256": "1c831e1a6e44d1df346921f0bfe98c1710d547479019321918c66270cb0a5f80",
-        "bytes": 51621796
+        "file": "obey-ball-6cf33c181d7e2b0ea2785081235406dbbc58b09c803c44ab7c57ca78bbf912b6.pck",
+        "sha256": "6cf33c181d7e2b0ea2785081235406dbbc58b09c803c44ab7c57ca78bbf912b6",
+        "bytes": 12669988
       }
     }
   ]
