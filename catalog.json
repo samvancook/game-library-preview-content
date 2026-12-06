@@ -100,5 +100,16 @@
         "bytes": 12669988
       }
     }
-  ]
+  ],
+  "launcher": {
+    "api": 1,
+    "minimum_apk": 3,
+    "runtime": "godot-4.7.2-preview-1",
+    "version": "0.3.1",
+    "pack": {
+      "file": "launcher-344843cee94214c593a0bef1dbc2977c27f1925b40714f411335503ce89ca050.pck",
+      "sha256": "344843cee94214c593a0bef1dbc2977c27f1925b40714f411335503ce89ca050",
+      "bytes": 69660
+    }
+  }
 }
