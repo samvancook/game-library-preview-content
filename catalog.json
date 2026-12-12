@@ -106,7 +106,7 @@
       "category": "Driving & Sports",
       "stage": "Playable driving and trading prototype",
       "development_version": "0.5",
-      "revision": "workspace:a1ff25a24e187e2a6c92b3ead8d9173e92d8895c70c5e9e69f385351137ccd1a",
+      "revision": "workspace:c5e1a4046aa1e9629f58cf40670262cc720bbf4840217b9a5fd13e53e9618b1d",
       "repository": "samvancook/wasteland-velocity-project-rustwater",
       "viewport": [
         1280,
@@ -139,16 +139,15 @@
         "PortfolioController": "res://games/wasteland-velocity-project-rustwater/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "9f71050ae27df41b8f92e4cfa2390a33b1105310",
-        "dirty": true,
-        "workspace_sha256": "a1ff25a24e187e2a6c92b3ead8d9173e92d8895c70c5e9e69f385351137ccd1a"
+        "commit": "workspace:c5e1a4046aa1e9629f58cf40670262cc720bbf4840217b9a5fd13e53e9618b1d",
+        "dirty": false
       },
-      "source_digest": "a1ff25a24e187e2a6c92b3ead8d9173e92d8895c70c5e9e69f385351137ccd1a",
-      "version": "0.1.1-trigger-drive",
+      "source_digest": "c5e1a4046aa1e9629f58cf40670262cc720bbf4840217b9a5fd13e53e9618b1d",
+      "version": "0.1.2-closeout",
       "pack": {
-        "file": "wasteland-velocity-project-rustwater-ab0d12f88cd19bd733d57dbdaa5e4321fbc11a322e11e344a236a44d1340cdb3.pck",
-        "sha256": "ab0d12f88cd19bd733d57dbdaa5e4321fbc11a322e11e344a236a44d1340cdb3",
-        "bytes": 18154404
+        "file": "wasteland-velocity-project-rustwater-a03f5fac96fbd44d1d6a177c1072bf20a85046d975b6c4db34eaac04f8933ea4.pck",
+        "sha256": "a03f5fac96fbd44d1d6a177c1072bf20a85046d975b6c4db34eaac04f8933ea4",
+        "bytes": 18155812
       }
     },
     {
@@ -211,7 +210,7 @@
       "category": "Driving & Sports",
       "stage": "Playable Moon Block driving prototype",
       "development_version": "0.4",
-      "revision": "workspace:4e7e5612a3c0fe4f9446c66e6e3dfc04b5f3fda50645acd9eb3963304791177c",
+      "revision": "18b27cd5d5362b2a688b12f422a0dfd171fd7d01",
       "repository": "samvancook/zombie-cab-driver",
       "viewport": [
         1920,
@@ -243,16 +242,15 @@
         "PortfolioController": "res://games/zombie-cab-driver/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "e75535e2429d03d1bdf73f3033c62d07e9758dfb",
-        "dirty": true,
-        "workspace_sha256": "4e7e5612a3c0fe4f9446c66e6e3dfc04b5f3fda50645acd9eb3963304791177c"
+        "commit": "18b27cd5d5362b2a688b12f422a0dfd171fd7d01",
+        "dirty": false
       },
-      "source_digest": "4e7e5612a3c0fe4f9446c66e6e3dfc04b5f3fda50645acd9eb3963304791177c",
-      "version": "0.1.1-trigger-drive",
+      "source_digest": "7a58626241b4eed7f1aadd59a5df42738904dbec43a8f559daedc5abbdef7c97",
+      "version": "0.1.2-closeout",
       "pack": {
-        "file": "zombie-cab-driver-89569ad4abf7b8a61e329d0467977bec6f72bc67dd988233f076972a023bb13b.pck",
-        "sha256": "89569ad4abf7b8a61e329d0467977bec6f72bc67dd988233f076972a023bb13b",
-        "bytes": 10815156
+        "file": "zombie-cab-driver-06d67dc89ed99ba8cf5a9976b888022e78685b3b763d528ea6a632e5a6167ec1.pck",
+        "sha256": "06d67dc89ed99ba8cf5a9976b888022e78685b3b763d528ea6a632e5a6167ec1",
+        "bytes": 18166992
       }
     },
     {
@@ -358,7 +356,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:1d92415b25d3671c1422592fdaaeccf6a3deea3609787783061556c35ae43293",
+      "revision": "workspace:b8b0bb6be51125ff1bed94ca09ac957624d3f262370ca0bdf98b0da073d35cd7",
       "scene": "res://games/wooden-railway/main.tscn",
       "settings": "res://games/wooden-railway/library_settings.cfg",
       "services": {
@@ -370,14 +368,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "1d92415b25d3671c1422592fdaaeccf6a3deea3609787783061556c35ae43293"
+        "workspace_sha256": "b8b0bb6be51125ff1bed94ca09ac957624d3f262370ca0bdf98b0da073d35cd7"
       },
-      "source_digest": "1d92415b25d3671c1422592fdaaeccf6a3deea3609787783061556c35ae43293",
-      "version": "0.1.0",
+      "source_digest": "b8b0bb6be51125ff1bed94ca09ac957624d3f262370ca0bdf98b0da073d35cd7",
+      "version": "0.1.1-controller-parity",
       "pack": {
-        "file": "wooden-railway-fbd8c5f156cd5c352d6abac6182c83e56cf3fe1e4d3d9b0a94eff42da3dc1a6f.pck",
-        "sha256": "fbd8c5f156cd5c352d6abac6182c83e56cf3fe1e4d3d9b0a94eff42da3dc1a6f",
-        "bytes": 744320
+        "file": "wooden-railway-9654b1b2d538021cc6c2545f3f7dd8c9c1a15f71df33e9d1236692117d1f126e.pck",
+        "sha256": "9654b1b2d538021cc6c2545f3f7dd8c9c1a15f71df33e9d1236692117d1f126e",
+        "bytes": 747360
       }
     },
     {
