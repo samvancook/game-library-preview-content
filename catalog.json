@@ -8,7 +8,7 @@
       "category": "Puzzle & Learning",
       "stage": "Playable automatic six-step crab with shiny jewels and visible tracks",
       "development_version": "0.5",
-      "revision": "workspace:b6f962d771ae87d1342f0c17aee0709da26f75f5931e5ff7e8c4c2a2bc8c432f",
+      "revision": "workspace:ed4a725ff9ac88a5e3151761bca77c993bf7017fc174b5e0ea0daac027c46c87",
       "repository": "samvancook/jeweled-crab",
       "viewport": [
         1280,
@@ -33,23 +33,22 @@
       "scene": "res://games/claw-some/main.tscn",
       "settings": "res://games/claw-some/library_settings.cfg",
       "services": {
-        "KineticUI": "res://games/claw-some/addons/kinetic_ui/0.1.0/kinetic_ui.gd",
+        "KineticUI": "res://games/claw-some/addons/kinetic_ui/0.2.0/kinetic_ui.gd",
         "PortfolioMusic": "res://score_adapter.gd",
         "PortfolioControls": "res://games/claw-some/addons/portfolio_controls/guide.gd",
         "PortfolioDisplay": "res://games/claw-some/addons/portfolio_frontend/0.3.0/display_space.gd",
         "PortfolioController": "res://games/claw-some/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "",
-        "dirty": true,
-        "workspace_sha256": "b6f962d771ae87d1342f0c17aee0709da26f75f5931e5ff7e8c4c2a2bc8c432f"
+        "commit": "workspace:ed4a725ff9ac88a5e3151761bca77c993bf7017fc174b5e0ea0daac027c46c87",
+        "dirty": false
       },
-      "source_digest": "b6f962d771ae87d1342f0c17aee0709da26f75f5931e5ff7e8c4c2a2bc8c432f",
-      "version": "0.1.8-panel-toggle",
+      "source_digest": "ed4a725ff9ac88a5e3151761bca77c993bf7017fc174b5e0ea0daac027c46c87",
+      "version": "0.1.9-victory",
       "pack": {
-        "file": "claw-some-0182b50d156a8166bd8b4d8bbc12bfa5f7a337795635193d1ea416e6b64d7e83.pck",
-        "sha256": "0182b50d156a8166bd8b4d8bbc12bfa5f7a337795635193d1ea416e6b64d7e83",
-        "bytes": 10004584
+        "file": "claw-some-04d3b8ef730430c97eb306b213d5f4b1a39474af192ef3dfff2b9b9198ea46eb.pck",
+        "sha256": "04d3b8ef730430c97eb306b213d5f4b1a39474af192ef3dfff2b9b9198ea46eb",
+        "bytes": 10013544
       }
     },
     {
@@ -58,7 +57,7 @@
       "category": "Puzzle & Learning",
       "stage": "Playable 20-sector roguelike campaign and Endless",
       "development_version": "0.6",
-      "revision": "9c2255f73c5e5e39204af89f09fad5e172bb388d",
+      "revision": "workspace:bbc13fbc02ca81d90ab70aa2bfc84516a4e7890f3126fae91d6964d9972bfdc2",
       "repository": "samvancook/obey-ball",
       "viewport": [
         1920,
@@ -83,22 +82,22 @@
       "scene": "res://games/obey-ball/presentation/entrance.tscn",
       "settings": "res://games/obey-ball/library_settings.cfg",
       "services": {
-        "KineticUI": "res://games/obey-ball/addons/kinetic_ui/0.1.0/kinetic_ui.gd",
+        "KineticUI": "res://games/obey-ball/addons/kinetic_ui/0.2.0/kinetic_ui.gd",
         "PortfolioControls": "res://games/obey-ball/addons/portfolio_controls/guide.gd",
         "PortfolioBriefing": "res://games/obey-ball/addons/portfolio_briefing/briefing.gd",
         "PortfolioDisplay": "res://games/obey-ball/addons/portfolio_frontend/0.3.0/display_space.gd",
         "PortfolioController": "res://games/obey-ball/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "9c2255f73c5e5e39204af89f09fad5e172bb388d",
+        "commit": "workspace:bbc13fbc02ca81d90ab70aa2bfc84516a4e7890f3126fae91d6964d9972bfdc2",
         "dirty": false
       },
-      "source_digest": "c2f3964e23f65f0504034117a8d29b06ecae5ce8e4222189eb49499e1a0a1fed",
-      "version": "0.1.9-pad-exit",
+      "source_digest": "bbc13fbc02ca81d90ab70aa2bfc84516a4e7890f3126fae91d6964d9972bfdc2",
+      "version": "0.1.10-boss-showcase",
       "pack": {
-        "file": "obey-ball-c72c5e753e5a92879528d490c1da2b761719cd080f6dc25fab528d5840b72eef.pck",
-        "sha256": "c72c5e753e5a92879528d490c1da2b761719cd080f6dc25fab528d5840b72eef",
-        "bytes": 12812196
+        "file": "obey-ball-547d2ff4384d69050d14d9b82c7c77a63db334c9125f7a373119dafc73554b1b.pck",
+        "sha256": "547d2ff4384d69050d14d9b82c7c77a63db334c9125f7a373119dafc73554b1b",
+        "bytes": 12819300
       }
     },
     {
@@ -158,7 +157,7 @@
       "category": "Action",
       "stage": "Arcade, Town Watch, Dispatch Tour and Free Play",
       "development_version": "0.5",
-      "revision": "workspace:f6ed45d8b29b3300b2a19466753b8ef2d1320722fa07dee6ac2d62161f41fd21",
+      "revision": "workspace:4f7275b109f0cd5504f24863dafa31620286265ceafe3b2b89ebaa90cc3f75ee",
       "repository": "samvancook/firecrew",
       "viewport": [
         1920,
@@ -183,7 +182,7 @@
       "scene": "res://games/fire-truck-fire-team/presentation/entrance.tscn",
       "settings": "res://games/fire-truck-fire-team/library_settings.cfg",
       "services": {
-        "KineticUI": "res://games/fire-truck-fire-team/addons/kinetic_ui/0.1.0/kinetic_ui.gd",
+        "KineticUI": "res://games/fire-truck-fire-team/addons/kinetic_ui/0.2.0/kinetic_ui.gd",
         "PortfolioMusic": "res://score_adapter.gd",
         "PortfolioControls": "res://games/fire-truck-fire-team/addons/portfolio_controls/guide.gd",
         "PortfolioDisplay": "res://games/fire-truck-fire-team/addons/portfolio_frontend/0.3.0/display_space.gd",
@@ -194,16 +193,15 @@
         "PortfolioController": "res://games/fire-truck-fire-team/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "4669a8795defbcc797239571d1ef9da2aae634f3",
-        "dirty": true,
-        "workspace_sha256": "f6ed45d8b29b3300b2a19466753b8ef2d1320722fa07dee6ac2d62161f41fd21"
+        "commit": "workspace:4f7275b109f0cd5504f24863dafa31620286265ceafe3b2b89ebaa90cc3f75ee",
+        "dirty": false
       },
-      "source_digest": "f6ed45d8b29b3300b2a19466753b8ef2d1320722fa07dee6ac2d62161f41fd21",
-      "version": "0.2.0-arcade",
+      "source_digest": "4f7275b109f0cd5504f24863dafa31620286265ceafe3b2b89ebaa90cc3f75ee",
+      "version": "0.2.1-commendations",
       "pack": {
-        "file": "fire-truck-fire-team-a93519015bc5cf217003ef144536a19231ef260f71673ada1d2e8b5364b0a9f1.pck",
-        "sha256": "a93519015bc5cf217003ef144536a19231ef260f71673ada1d2e8b5364b0a9f1",
-        "bytes": 6052208
+        "file": "fire-truck-fire-team-0ce0b22a76491163e5b5b749cdfd9afe552f631453c4d69a2ee3534486776e25.pck",
+        "sha256": "0ce0b22a76491163e5b5b749cdfd9afe552f631453c4d69a2ee3534486776e25",
+        "bytes": 6059844
       }
     },
     {
@@ -262,7 +260,7 @@
       "category": "Adventure",
       "stage": "Fetch yards and illustrated seven-dog cast",
       "development_version": "0.7",
-      "revision": "bb3f9fe9298886c8add022ce656e874dbaa98fd9",
+      "revision": "37f0be9b21f59fbc9b1bdf8356955cb6e4e940d2",
       "repository": "samvancook/tripp-the-mailman",
       "viewport": [
         1920,
@@ -294,15 +292,15 @@
         "PortfolioController": "res://games/tripp-the-mailman/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "bb3f9fe9298886c8add022ce656e874dbaa98fd9",
+        "commit": "37f0be9b21f59fbc9b1bdf8356955cb6e4e940d2",
         "dirty": false
       },
-      "source_digest": "ae0adb098750f124143b539d3d522eb4687d722c7676dcdd450ec9ff02b58e9e",
-      "version": "0.2.0",
+      "source_digest": "cef2a9542a1eaa0ff4a27a3101af91a375e97d4ff4a17d26d833e9144dcf5ed5",
+      "version": "0.2.1-fetch-medals",
       "pack": {
-        "file": "tripp-the-mailman-1c30829e825cf04b4e3dabea266878a4424c4ff7f63f0febf89ec3febac44a92.pck",
-        "sha256": "1c30829e825cf04b4e3dabea266878a4424c4ff7f63f0febf89ec3febac44a92",
-        "bytes": 27668188
+        "file": "tripp-the-mailman-7d9e4cda7c74058d15616ac834c34378e69a495cd618d463ac40a6a1d8352557.pck",
+        "sha256": "7d9e4cda7c74058d15616ac834c34378e69a495cd618d463ac40a6a1d8352557",
+        "bytes": 28155972
       }
     },
     {
