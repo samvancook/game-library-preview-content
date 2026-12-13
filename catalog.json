@@ -609,6 +609,43 @@
         "sha256": "369fac93b168a4fbfa2e27f56bbc05a5024e850e119bc6b17f45a5776b45f1e2",
         "bytes": 1360932
       }
+    },
+    {
+      "title": "Hell\u2019s Mouth",
+      "category": "Strategy",
+      "stage": "Native Godot dungeon tabletop with miniatures and dice",
+      "development_version": "0.4",
+      "viewport": [
+        1280,
+        720
+      ],
+      "play_scene": "res://games/hells-mouth-prototype/main.tscn",
+      "short_goal": "Roll the dice, explore the dungeon and bring supplies back to the village.",
+      "accent": "ffad86",
+      "id": "hells-mouth-prototype",
+      "audio_pass": {},
+      "independent_audio": true,
+      "cover": "presentation/preview-cover.png",
+      "revision": "workspace:a51b3fad0cf964dd2b1693e89d0cc8b654837dbc80be51058ecb8583cbab962d",
+      "scene": "res://games/hells-mouth-prototype/main.tscn",
+      "settings": "res://games/hells-mouth-prototype/library_settings.cfg",
+      "services": {
+        "PortfolioDisplay": "res://games/hells-mouth-prototype/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioControls": "res://games/hells-mouth-prototype/addons/portfolio_controls/guide.gd",
+        "PortfolioController": "res://games/hells-mouth-prototype/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "a51b3fad0cf964dd2b1693e89d0cc8b654837dbc80be51058ecb8583cbab962d"
+      },
+      "source_digest": "a51b3fad0cf964dd2b1693e89d0cc8b654837dbc80be51058ecb8583cbab962d",
+      "version": "0.1.0",
+      "pack": {
+        "file": "hells-mouth-prototype-dbf29a1761b04da44ded839225591973db10bb33587974c37417f400eeb26ccd.pck",
+        "sha256": "dbf29a1761b04da44ded839225591973db10bb33587974c37417f400eeb26ccd",
+        "bytes": 6430092
+      }
     }
   ],
   "launcher": {
