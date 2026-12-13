@@ -260,9 +260,9 @@
       "id": "tripp-the-mailman",
       "title": "Tripp the Mailman",
       "category": "Adventure",
-      "stage": "0.7 playtest candidate with 20 yards across four seasons",
+      "stage": "Fetch yards and illustrated seven-dog cast",
       "development_version": "0.7",
-      "revision": "eb7d44e8c241a5024f12073182fd9df8ac303f41",
+      "revision": "bb3f9fe9298886c8add022ce656e874dbaa98fd9",
       "repository": "samvancook/tripp-the-mailman",
       "viewport": [
         1920,
@@ -282,7 +282,7 @@
         "title_path": "vendor/tripp-the-mailman-music/0.4.0/exports/theme.wav"
       },
       "cover": "assets/yard_background.png",
-      "short_goal": "Deliver the mail through twenty yards and four seasons.",
+      "short_goal": "Throw treats, guide a real leash wrap, and trip Tripp in three Fetch yards.",
       "accent": "a6e5a9",
       "scene": "res://games/tripp-the-mailman/presentation/entrance.tscn",
       "settings": "res://games/tripp-the-mailman/library_settings.cfg",
@@ -294,15 +294,15 @@
         "PortfolioController": "res://games/tripp-the-mailman/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "eb7d44e8c241a5024f12073182fd9df8ac303f41",
+        "commit": "bb3f9fe9298886c8add022ce656e874dbaa98fd9",
         "dirty": false
       },
-      "source_digest": "5ea79e133b3e85ec203e6ce5cfef15f3d61b7722f75237754089d4667afeb4b7",
-      "version": "0.1.1-fetch",
+      "source_digest": "ae0adb098750f124143b539d3d522eb4687d722c7676dcdd450ec9ff02b58e9e",
+      "version": "0.2.0",
       "pack": {
-        "file": "tripp-the-mailman-f83bcb47bbd8e2e4c32f38d61837c878e0af51370e3da7f49beda6009bff2e00.pck",
-        "sha256": "f83bcb47bbd8e2e4c32f38d61837c878e0af51370e3da7f49beda6009bff2e00",
-        "bytes": 18489440
+        "file": "tripp-the-mailman-1c30829e825cf04b4e3dabea266878a4424c4ff7f63f0febf89ec3febac44a92.pck",
+        "sha256": "1c30829e825cf04b4e3dabea266878a4424c4ff7f63f0febf89ec3febac44a92",
+        "bytes": 27668188
       }
     },
     {
