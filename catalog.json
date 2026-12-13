@@ -156,9 +156,9 @@
       "id": "fire-truck-fire-team",
       "title": "Firecrew",
       "category": "Action",
-      "stage": "First Alarm, Drive & Spray, and Top-Down Dispatch",
+      "stage": "Arcade, Town Watch, Dispatch Tour and Free Play",
       "development_version": "0.5",
-      "revision": "workspace:627cb70a5b164e343a3ae894a844deecfa2debb0574975df52079d79d4061e96",
+      "revision": "workspace:f6ed45d8b29b3300b2a19466753b8ef2d1320722fa07dee6ac2d62161f41fd21",
       "repository": "samvancook/firecrew",
       "viewport": [
         1920,
@@ -178,7 +178,7 @@
         "title_path": "vendor/fire-truck-fire-team-music/0.4.0/exports/theme.wav"
       },
       "cover": "assets/vendor/fire-team-midnight-block/0.1.0/exports/midnight-block.png",
-      "short_goal": "Drive, spray and rescue. In Town Watch, visit your fire station.",
+      "short_goal": "Three lives, timed Arcade calls and bigger buildings. Drive, spray and rescue.",
       "accent": "f7a78b",
       "scene": "res://games/fire-truck-fire-team/presentation/entrance.tscn",
       "settings": "res://games/fire-truck-fire-team/library_settings.cfg",
@@ -196,14 +196,14 @@
       "checkout": {
         "commit": "4669a8795defbcc797239571d1ef9da2aae634f3",
         "dirty": true,
-        "workspace_sha256": "627cb70a5b164e343a3ae894a844deecfa2debb0574975df52079d79d4061e96"
+        "workspace_sha256": "f6ed45d8b29b3300b2a19466753b8ef2d1320722fa07dee6ac2d62161f41fd21"
       },
-      "source_digest": "627cb70a5b164e343a3ae894a844deecfa2debb0574975df52079d79d4061e96",
-      "version": "0.1.2-manual-hose-map",
+      "source_digest": "f6ed45d8b29b3300b2a19466753b8ef2d1320722fa07dee6ac2d62161f41fd21",
+      "version": "0.2.0-arcade",
       "pack": {
-        "file": "fire-truck-fire-team-9662f45e86f08afbf2a20f602261c1a35d0b3c3e5cc7ed90e0d39d4ba90246b2.pck",
-        "sha256": "9662f45e86f08afbf2a20f602261c1a35d0b3c3e5cc7ed90e0d39d4ba90246b2",
-        "bytes": 6044628
+        "file": "fire-truck-fire-team-a93519015bc5cf217003ef144536a19231ef260f71673ada1d2e8b5364b0a9f1.pck",
+        "sha256": "a93519015bc5cf217003ef144536a19231ef260f71673ada1d2e8b5364b0a9f1",
+        "bytes": 6052208
       }
     },
     {
