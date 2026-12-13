@@ -532,6 +532,45 @@
         "sha256": "0ca811def68f4c6e72c1349c79a09bf32da9a84711fb66b1d481467c5d8fa623",
         "bytes": 6144300
       }
+    },
+    {
+      "title": "Court & Quarry",
+      "category": "Strategy",
+      "stage": "Classic council plus seven-day spatial estate builder",
+      "development_version": "0.4",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "play_scene": "res://games/court-and-quarry/main.tscn",
+      "short_goal": "Lead the council or build an estate and prepare for winter.",
+      "accent": "e6bc83",
+      "id": "court-and-quarry",
+      "audio_pass": {},
+      "independent_audio": true,
+      "cover": "presentation/preview-cover.png",
+      "revision": "workspace:fb7f2f9832dee57010b6e6781c1ae7d667ccbea5eb95a2152fe11f5f217bf9ac",
+      "scene": "res://games/court-and-quarry/main.tscn",
+      "settings": "res://games/court-and-quarry/library_settings.cfg",
+      "services": {
+        "PortfolioDisplay": "res://games/court-and-quarry/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioController": "res://games/court-and-quarry/addons/portfolio_controller/runtime.gd",
+        "GameplaySfx": "res://games/court-and-quarry/scripts/gameplay_sfx.gd",
+        "PortfolioMusic": "res://games/court-and-quarry/scripts/portfolio_music.gd",
+        "PortfolioControls": "res://games/court-and-quarry/addons/portfolio_controls/guide.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "fb7f2f9832dee57010b6e6781c1ae7d667ccbea5eb95a2152fe11f5f217bf9ac"
+      },
+      "source_digest": "fb7f2f9832dee57010b6e6781c1ae7d667ccbea5eb95a2152fe11f5f217bf9ac",
+      "version": "0.1.0",
+      "pack": {
+        "file": "court-and-quarry-68afb52ad86615bbb80dafe42068271bc046fd026921f786870a984105b985c1.pck",
+        "sha256": "68afb52ad86615bbb80dafe42068271bc046fd026921f786870a984105b985c1",
+        "bytes": 1144196
+      }
     }
   ],
   "launcher": {
