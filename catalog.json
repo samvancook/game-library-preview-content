@@ -258,9 +258,9 @@
       "id": "tripp-the-mailman",
       "title": "Tripp the Mailman",
       "category": "Adventure",
-      "stage": "Fetch yards and illustrated seven-dog cast",
+      "stage": "Fetch yards with camera pan and zoom",
       "development_version": "0.7",
-      "revision": "37f0be9b21f59fbc9b1bdf8356955cb6e4e940d2",
+      "revision": "f3d808a4275647e5e7c7cda6bc31201252275c7a",
       "repository": "samvancook/tripp-the-mailman",
       "viewport": [
         1920,
@@ -292,15 +292,15 @@
         "PortfolioController": "res://games/tripp-the-mailman/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "37f0be9b21f59fbc9b1bdf8356955cb6e4e940d2",
+        "commit": "f3d808a4275647e5e7c7cda6bc31201252275c7a",
         "dirty": false
       },
-      "source_digest": "cef2a9542a1eaa0ff4a27a3101af91a375e97d4ff4a17d26d833e9144dcf5ed5",
-      "version": "0.2.1-fetch-medals",
+      "source_digest": "f41a7a231027189975587d0b99aae384986245bd9a8996754804b9cd5cc832bf",
+      "version": "0.2.2",
       "pack": {
-        "file": "tripp-the-mailman-7d9e4cda7c74058d15616ac834c34378e69a495cd618d463ac40a6a1d8352557.pck",
-        "sha256": "7d9e4cda7c74058d15616ac834c34378e69a495cd618d463ac40a6a1d8352557",
-        "bytes": 28155972
+        "file": "tripp-the-mailman-efbb9645d70572eebb1d98471e90a83214ff42ae705e9d5a8cb72cf744692d00.pck",
+        "sha256": "efbb9645d70572eebb1d98471e90a83214ff42ae705e9d5a8cb72cf744692d00",
+        "bytes": 27679492
       }
     },
     {
