@@ -458,6 +458,45 @@
         "sha256": "77aeaa9232223f918034344df0969848396e67eec572eebd1f10b7ee2b7f3dc3",
         "bytes": 13070944
       }
+    },
+    {
+      "title": "Creature Creator",
+      "category": "Simulation & Building",
+      "stage": "Honeyfern farm and 18 Creature Courses",
+      "development_version": "0.5",
+      "viewport": [
+        3840,
+        2160
+      ],
+      "play_scene": "res://games/creature-creator/scenes/main.tscn",
+      "short_goal": "Raise and merge creatures, then build and run 18 obstacle courses.",
+      "accent": "ffe09b",
+      "cover": "presentation/creature-orchard.png",
+      "id": "creature-creator",
+      "audio_pass": {},
+      "independent_audio": true,
+      "revision": "workspace:62883c54115669fc18b864931fd45bf71b6cc0cbd2a6509ea731e8fabb204694",
+      "scene": "res://games/creature-creator/presentation/entrance.tscn",
+      "settings": "res://games/creature-creator/library_settings.cfg",
+      "services": {
+        "PortfolioControls": "res://games/creature-creator/addons/portfolio_controls/guide.gd",
+        "PortfolioBriefing": "res://games/creature-creator/addons/portfolio_briefing/briefing.gd",
+        "PortfolioDisplay": "res://games/creature-creator/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioMusic": "res://games/creature-creator/scripts/portfolio_music.gd",
+        "PortfolioController": "res://games/creature-creator/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "62883c54115669fc18b864931fd45bf71b6cc0cbd2a6509ea731e8fabb204694"
+      },
+      "source_digest": "62883c54115669fc18b864931fd45bf71b6cc0cbd2a6509ea731e8fabb204694",
+      "version": "0.1.0",
+      "pack": {
+        "file": "creature-creator-fe99116d6b0b829b23484667affe66763b32ab3b082cdaca942243a1f4341425.pck",
+        "sha256": "fe99116d6b0b829b23484667affe66763b32ab3b082cdaca942243a1f4341425",
+        "bytes": 6600840
+      }
     }
   ],
   "launcher": {
