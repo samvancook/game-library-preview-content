@@ -495,6 +495,43 @@
         "sha256": "fe99116d6b0b829b23484667affe66763b32ab3b082cdaca942243a1f4341425",
         "bytes": 6600840
       }
+    },
+    {
+      "title": "Creature Chess \u2014 Quickplay",
+      "category": "Strategy",
+      "stage": "Native Creature Chess with set selection and challenge ladder",
+      "development_version": "0.6",
+      "viewport": [
+        1280,
+        720
+      ],
+      "play_scene": "res://games/battle-chess-quickplay/main.tscn",
+      "short_goal": "Choose your creatures and beat four rival chess teams.",
+      "accent": "ffd79a",
+      "id": "battle-chess-quickplay",
+      "audio_pass": {},
+      "independent_audio": true,
+      "cover": "presentation/preview-cover.png",
+      "revision": "workspace:e29ae94740571d452dc505a2db7c0a5944778cf95dbeac27c873b851ed7b088d",
+      "scene": "res://games/battle-chess-quickplay/main.tscn",
+      "settings": "res://games/battle-chess-quickplay/library_settings.cfg",
+      "services": {
+        "PortfolioDisplay": "res://games/battle-chess-quickplay/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioControls": "res://games/battle-chess-quickplay/addons/portfolio_controls/guide.gd",
+        "PortfolioController": "res://games/battle-chess-quickplay/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "e29ae94740571d452dc505a2db7c0a5944778cf95dbeac27c873b851ed7b088d"
+      },
+      "source_digest": "e29ae94740571d452dc505a2db7c0a5944778cf95dbeac27c873b851ed7b088d",
+      "version": "0.1.0",
+      "pack": {
+        "file": "battle-chess-quickplay-0ca811def68f4c6e72c1349c79a09bf32da9a84711fb66b1d481467c5d8fa623.pck",
+        "sha256": "0ca811def68f4c6e72c1349c79a09bf32da9a84711fb66b1d481467c5d8fa623",
+        "bytes": 6144300
+      }
     }
   ],
   "launcher": {
