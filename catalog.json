@@ -158,7 +158,7 @@
       "category": "Action",
       "stage": "First Alarm, Drive & Spray, and Top-Down Dispatch",
       "development_version": "0.5",
-      "revision": "workspace:9b774319ae4c3f6ae81b5f3876ed4d3c2f4f997257a525a53aeb04d0d620f61e",
+      "revision": "workspace:627cb70a5b164e343a3ae894a844deecfa2debb0574975df52079d79d4061e96",
       "repository": "samvancook/firecrew",
       "viewport": [
         1920,
@@ -173,7 +173,7 @@
           "action",
           "success"
         ],
-        "effect_path": "res://assets/vendor/fire-truck-fire-team-effects/0.1.0/exports/",
+        "effect_path": "res://assets/vendor/fire-truck-fire-team-baseline/0.1.0/exports/",
         "superseded_theme": "assets/vendor/fire-truck-fire-team-music/0.1.0/exports/theme.wav",
         "title_path": "vendor/fire-truck-fire-team-music/0.4.0/exports/theme.wav"
       },
@@ -194,16 +194,16 @@
         "PortfolioController": "res://games/fire-truck-fire-team/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "c98a3029ac16d7eac6074c55d2e8ec31d4a8f590",
+        "commit": "4669a8795defbcc797239571d1ef9da2aae634f3",
         "dirty": true,
-        "workspace_sha256": "9b774319ae4c3f6ae81b5f3876ed4d3c2f4f997257a525a53aeb04d0d620f61e"
+        "workspace_sha256": "627cb70a5b164e343a3ae894a844deecfa2debb0574975df52079d79d4061e96"
       },
-      "source_digest": "9b774319ae4c3f6ae81b5f3876ed4d3c2f4f997257a525a53aeb04d0d620f61e",
-      "version": "0.1.1-trigger-drive",
+      "source_digest": "627cb70a5b164e343a3ae894a844deecfa2debb0574975df52079d79d4061e96",
+      "version": "0.1.2-manual-hose-map",
       "pack": {
-        "file": "fire-truck-fire-team-76f991381ac90a803d3a85ab8b30a2b8f8309b3c4102c33df6de1996af937ff7.pck",
-        "sha256": "76f991381ac90a803d3a85ab8b30a2b8f8309b3c4102c33df6de1996af937ff7",
-        "bytes": 6063116
+        "file": "fire-truck-fire-team-9662f45e86f08afbf2a20f602261c1a35d0b3c3e5cc7ed90e0d39d4ba90246b2.pck",
+        "sha256": "9662f45e86f08afbf2a20f602261c1a35d0b3c3e5cc7ed90e0d39d4ba90246b2",
+        "bytes": 6044628
       }
     },
     {
