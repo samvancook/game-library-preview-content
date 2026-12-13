@@ -8,7 +8,7 @@
       "category": "Puzzle & Learning",
       "stage": "Playable automatic six-step crab with shiny jewels and visible tracks",
       "development_version": "0.5",
-      "revision": "a2c3a798398407bba7db8ecc31b0497e9ce48c21",
+      "revision": "workspace:b6f962d771ae87d1342f0c17aee0709da26f75f5931e5ff7e8c4c2a2bc8c432f",
       "repository": "samvancook/jeweled-crab",
       "viewport": [
         1280,
@@ -40,15 +40,16 @@
         "PortfolioController": "res://games/claw-some/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "a2c3a798398407bba7db8ecc31b0497e9ce48c21",
-        "dirty": false
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "b6f962d771ae87d1342f0c17aee0709da26f75f5931e5ff7e8c4c2a2bc8c432f"
       },
-      "source_digest": "df8e98a526de83fd7e1e5cb0a036bef40c0b65f182e77647035a2dc202972eac",
-      "version": "0.1.7-retained-gameplay",
+      "source_digest": "b6f962d771ae87d1342f0c17aee0709da26f75f5931e5ff7e8c4c2a2bc8c432f",
+      "version": "0.1.8-panel-toggle",
       "pack": {
-        "file": "claw-some-d9b15061230b902ab4f455e4f60b95bcb160f111305cfeb51fdb09044ab36eba.pck",
-        "sha256": "d9b15061230b902ab4f455e4f60b95bcb160f111305cfeb51fdb09044ab36eba",
-        "bytes": 10004424
+        "file": "claw-some-0182b50d156a8166bd8b4d8bbc12bfa5f7a337795635193d1ea416e6b64d7e83.pck",
+        "sha256": "0182b50d156a8166bd8b4d8bbc12bfa5f7a337795635193d1ea416e6b64d7e83",
+        "bytes": 10004584
       }
     },
     {
@@ -57,7 +58,7 @@
       "category": "Puzzle & Learning",
       "stage": "Playable 20-sector roguelike campaign and Endless",
       "development_version": "0.6",
-      "revision": "6223215e3e84d017aa7675dac914e90a586f74df",
+      "revision": "9c2255f73c5e5e39204af89f09fad5e172bb388d",
       "repository": "samvancook/obey-ball",
       "viewport": [
         1920,
@@ -89,14 +90,14 @@
         "PortfolioController": "res://games/obey-ball/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "6223215e3e84d017aa7675dac914e90a586f74df",
+        "commit": "9c2255f73c5e5e39204af89f09fad5e172bb388d",
         "dirty": false
       },
-      "source_digest": "83d53a31d918aa31880e3a8a3aa604b6ce61fa3409f14799152e1ff29935a6bb",
-      "version": "0.1.8-navigation-bosses",
+      "source_digest": "c2f3964e23f65f0504034117a8d29b06ecae5ce8e4222189eb49499e1a0a1fed",
+      "version": "0.1.9-pad-exit",
       "pack": {
-        "file": "obey-ball-ddf52bea60a518091dc7481c383bf057553833cc5b67d91c9a47f5d05d33c00b.pck",
-        "sha256": "ddf52bea60a518091dc7481c383bf057553833cc5b67d91c9a47f5d05d33c00b",
+        "file": "obey-ball-c72c5e753e5a92879528d490c1da2b761719cd080f6dc25fab528d5840b72eef.pck",
+        "sha256": "c72c5e753e5a92879528d490c1da2b761719cd080f6dc25fab528d5840b72eef",
         "bytes": 12812196
       }
     },
@@ -210,7 +211,7 @@
       "category": "Driving & Sports",
       "stage": "Playable Moon Block driving prototype",
       "development_version": "0.4",
-      "revision": "18b27cd5d5362b2a688b12f422a0dfd171fd7d01",
+      "revision": "273997cdd32b3f10ffaddbc6dfdef84c70a58e8b",
       "repository": "samvancook/zombie-cab-driver",
       "viewport": [
         1920,
@@ -242,15 +243,15 @@
         "PortfolioController": "res://games/zombie-cab-driver/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "18b27cd5d5362b2a688b12f422a0dfd171fd7d01",
+        "commit": "273997cdd32b3f10ffaddbc6dfdef84c70a58e8b",
         "dirty": false
       },
-      "source_digest": "7a58626241b4eed7f1aadd59a5df42738904dbec43a8f559daedc5abbdef7c97",
-      "version": "0.1.2-closeout",
+      "source_digest": "ecae8ba6d9b889d926d46cb9b9a33015c89e9598483647b3cbfd8798bcbcccfa",
+      "version": "0.1.3-tilt-rooftops",
       "pack": {
-        "file": "zombie-cab-driver-06d67dc89ed99ba8cf5a9976b888022e78685b3b763d528ea6a632e5a6167ec1.pck",
-        "sha256": "06d67dc89ed99ba8cf5a9976b888022e78685b3b763d528ea6a632e5a6167ec1",
-        "bytes": 18166992
+        "file": "zombie-cab-driver-5cc9625129c9205c873954dfb15c725e994debb7242a8fec08b9916bb1524aa8.pck",
+        "sha256": "5cc9625129c9205c873954dfb15c725e994debb7242a8fec08b9916bb1524aa8",
+        "bytes": 18169680
       }
     },
     {
@@ -259,7 +260,7 @@
       "category": "Adventure",
       "stage": "0.7 playtest candidate with 20 yards across four seasons",
       "development_version": "0.7",
-      "revision": "f65abe5118463c4ff26c59c255dd54e6817b0244",
+      "revision": "eb7d44e8c241a5024f12073182fd9df8ac303f41",
       "repository": "samvancook/tripp-the-mailman",
       "viewport": [
         1920,
@@ -291,15 +292,15 @@
         "PortfolioController": "res://games/tripp-the-mailman/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "f65abe5118463c4ff26c59c255dd54e6817b0244",
+        "commit": "eb7d44e8c241a5024f12073182fd9df8ac303f41",
         "dirty": false
       },
-      "source_digest": "6eea74612f609ad23c18437745667b98e2fa954ae34696f35ee35516d7a951fd",
-      "version": "0.1.0",
+      "source_digest": "5ea79e133b3e85ec203e6ce5cfef15f3d61b7722f75237754089d4667afeb4b7",
+      "version": "0.1.1-fetch",
       "pack": {
-        "file": "tripp-the-mailman-3fc1485b162c43da0d9f531469b23ff52cd793e7a19df5bfe38217fdb8b5b7b6.pck",
-        "sha256": "3fc1485b162c43da0d9f531469b23ff52cd793e7a19df5bfe38217fdb8b5b7b6",
-        "bytes": 17498672
+        "file": "tripp-the-mailman-f83bcb47bbd8e2e4c32f38d61837c878e0af51370e3da7f49beda6009bff2e00.pck",
+        "sha256": "f83bcb47bbd8e2e4c32f38d61837c878e0af51370e3da7f49beda6009bff2e00",
+        "bytes": 18489440
       }
     },
     {
