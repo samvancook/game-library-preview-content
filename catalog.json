@@ -571,6 +571,44 @@
         "sha256": "68afb52ad86615bbb80dafe42068271bc046fd026921f786870a984105b985c1",
         "bytes": 1144196
       }
+    },
+    {
+      "title": "Survivor Dog \u2014 Field Watch",
+      "category": "Action",
+      "stage": "Playable field, barn, farmhouse, warren and crypt clearing route",
+      "development_version": "0.3",
+      "viewport": [
+        3840,
+        2160
+      ],
+      "play_scene": "res://games/survivor-dog/main.tscn",
+      "short_goal": "Guide the pack through the fields and search for treats in the dark.",
+      "accent": "a4d3ae",
+      "id": "survivor-dog",
+      "audio_pass": {},
+      "independent_audio": true,
+      "cover": "presentation/preview-cover.png",
+      "revision": "workspace:7a4a46b58692a5268e9c2a4d374e04036613e2e3bcd049269a12df82df6cf446",
+      "scene": "res://games/survivor-dog/main.tscn",
+      "settings": "res://games/survivor-dog/library_settings.cfg",
+      "services": {
+        "PortfolioDisplay": "res://games/survivor-dog/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioControls": "res://games/survivor-dog/addons/portfolio_controls/guide.gd",
+        "PortfolioMusic": "res://games/survivor-dog/scripts/portfolio_music.gd",
+        "PortfolioController": "res://games/survivor-dog/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "7a4a46b58692a5268e9c2a4d374e04036613e2e3bcd049269a12df82df6cf446"
+      },
+      "source_digest": "7a4a46b58692a5268e9c2a4d374e04036613e2e3bcd049269a12df82df6cf446",
+      "version": "0.1.0",
+      "pack": {
+        "file": "survivor-dog-369fac93b168a4fbfa2e27f56bbc05a5024e850e119bc6b17f45a5776b45f1e2.pck",
+        "sha256": "369fac93b168a4fbfa2e27f56bbc05a5024e850e119bc6b17f45a5776b45f1e2",
+        "bytes": 1360932
+      }
     }
   ],
   "launcher": {
