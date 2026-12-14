@@ -499,7 +499,7 @@
       }
     },
     {
-      "title": "Creature Chess \u2014 Quickplay",
+      "title": "Creature Chess — Quickplay",
       "category": "Strategy",
       "stage": "Native Creature Chess with set selection and challenge ladder",
       "development_version": "0.6",
@@ -575,7 +575,7 @@
       }
     },
     {
-      "title": "Survivor Dog \u2014 Field Watch",
+      "title": "Survivor Dog — Field Watch",
       "category": "Action",
       "stage": "Playable field, barn, farmhouse, warren and crypt clearing route",
       "development_version": "0.3",
@@ -613,7 +613,7 @@
       }
     },
     {
-      "title": "Hell\u2019s Mouth",
+      "title": "Hell’s Mouth",
       "category": "Strategy",
       "stage": "Native Godot dungeon tabletop with miniatures and dice",
       "development_version": "0.4",
@@ -647,6 +647,45 @@
         "file": "hells-mouth-prototype-dbf29a1761b04da44ded839225591973db10bb33587974c37417f400eeb26ccd.pck",
         "sha256": "dbf29a1761b04da44ded839225591973db10bb33587974c37417f400eeb26ccd",
         "bytes": 6430092
+      }
+    },
+    {
+      "title": "Space Cradle",
+      "category": "Strategy",
+      "stage": "Five-region ark journey with permanent visual refits",
+      "development_version": "0.5",
+      "viewport": [
+        960,
+        720
+      ],
+      "play_scene": "res://games/starbreak-colony/main.tscn",
+      "short_goal": "Guide the night-shift ark, defend its homes, and keep earned roof, focus and return upgrades.",
+      "accent": "93e6ca",
+      "cover": "presentation/preview-cover.png",
+      "id": "starbreak-colony",
+      "audio_pass": {},
+      "independent_audio": true,
+      "revision": "workspace:ff4c5c87650ece61e0b594839acf122c2051a15910c762e17ba0631fca7552c7",
+      "scene": "res://games/starbreak-colony/main.tscn",
+      "settings": "res://games/starbreak-colony/library_settings.cfg",
+      "services": {
+        "PortfolioDisplay": "res://games/starbreak-colony/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioMusic": "res://games/starbreak-colony/scripts/portfolio_music.gd",
+        "GameplaySfx": "res://games/starbreak-colony/scripts/gameplay_sfx.gd",
+        "PortfolioController": "res://games/starbreak-colony/addons/portfolio_controller/runtime.gd",
+        "PortfolioControls": "res://games/starbreak-colony/addons/portfolio_controls/guide.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "ff4c5c87650ece61e0b594839acf122c2051a15910c762e17ba0631fca7552c7"
+      },
+      "source_digest": "ff4c5c87650ece61e0b594839acf122c2051a15910c762e17ba0631fca7552c7",
+      "version": "0.1.0-permanent-refits",
+      "pack": {
+        "file": "starbreak-colony-78416488ac2a7eae1ea1590ac891d33c66edd4cd9c8cc961d9e61b98da766e51.pck",
+        "sha256": "78416488ac2a7eae1ea1590ac891d33c66edd4cd9c8cc961d9e61b98da766e51",
+        "bytes": 13871192
       }
     }
   ],
