@@ -399,7 +399,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:62d0ebe4c95e8a5f48d9a25c3477f25159ed217bc7e3230458255ba53c3863e3",
+      "revision": "workspace:733077c9f159f57359834e1f3e7686bd7efbc62031d4dee51df1e6d04fdc7f2a",
       "scene": "res://games/math-arcade/playground.tscn",
       "settings": "res://games/math-arcade/library_settings.cfg",
       "services": {
@@ -412,14 +412,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "62d0ebe4c95e8a5f48d9a25c3477f25159ed217bc7e3230458255ba53c3863e3"
+        "workspace_sha256": "733077c9f159f57359834e1f3e7686bd7efbc62031d4dee51df1e6d04fdc7f2a"
       },
-      "source_digest": "62d0ebe4c95e8a5f48d9a25c3477f25159ed217bc7e3230458255ba53c3863e3",
-      "version": "0.1.1-harbor-sound",
+      "source_digest": "733077c9f159f57359834e1f3e7686bd7efbc62031d4dee51df1e6d04fdc7f2a",
+      "version": "0.1.2-session-safety",
       "pack": {
-        "file": "math-arcade-885b9485b9c87937ec9df5f3b6f4e76050ec89cb619d11d7f2c45d099b5c0255.pck",
-        "sha256": "885b9485b9c87937ec9df5f3b6f4e76050ec89cb619d11d7f2c45d099b5c0255",
-        "bytes": 4320388
+        "file": "math-arcade-a1e21759eed27c4e85473ed7dd0966310dd06af94b58d50c9e932f9fa93ce526.pck",
+        "sha256": "a1e21759eed27c4e85473ed7dd0966310dd06af94b58d50c9e932f9fa93ce526",
+        "bytes": 4328452
       }
     },
     {
