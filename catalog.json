@@ -159,7 +159,7 @@
       "category": "Action",
       "stage": "Arcade, Town Watch, Dispatch Tour and Free Play",
       "development_version": "0.5",
-      "revision": "workspace:e385742a524d4a0854461c6c486dfdeb50d9f553f6cc4295cea8b2a7923567b4",
+      "revision": "workspace:0bf56aa90851fcf31a95d8b810af11d82baf20232605c6e396c9c102e55f94f4",
       "repository": "samvancook/firecrew",
       "viewport": [
         1920,
@@ -197,14 +197,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "e385742a524d4a0854461c6c486dfdeb50d9f553f6cc4295cea8b2a7923567b4"
+        "workspace_sha256": "0bf56aa90851fcf31a95d8b810af11d82baf20232605c6e396c9c102e55f94f4"
       },
-      "source_digest": "e385742a524d4a0854461c6c486dfdeb50d9f553f6cc4295cea8b2a7923567b4",
-      "version": "0.2.2-soundscape",
+      "source_digest": "0bf56aa90851fcf31a95d8b810af11d82baf20232605c6e396c9c102e55f94f4",
+      "version": "0.2.3-watch",
       "pack": {
-        "file": "fire-truck-fire-team-f8e954eccd50cf8d6261f65b1217d2638c818e13cec05ec0e477e6e702100511.pck",
-        "sha256": "f8e954eccd50cf8d6261f65b1217d2638c818e13cec05ec0e477e6e702100511",
-        "bytes": 6512560
+        "file": "fire-truck-fire-team-ff9baa53a0ba7ee7f8a2e18a4c3d6b86190e9b3268d8ccc4daaedc41e2b6deff.pck",
+        "bytes": 6534512,
+        "sha256": "ff9baa53a0ba7ee7f8a2e18a4c3d6b86190e9b3268d8ccc4daaedc41e2b6deff"
       }
     },
     {
