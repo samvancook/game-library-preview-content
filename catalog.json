@@ -159,7 +159,7 @@
       "category": "Action",
       "stage": "Arcade, Town Watch, Dispatch Tour and Free Play",
       "development_version": "0.5",
-      "revision": "workspace:4f7275b109f0cd5504f24863dafa31620286265ceafe3b2b89ebaa90cc3f75ee",
+      "revision": "workspace:e385742a524d4a0854461c6c486dfdeb50d9f553f6cc4295cea8b2a7923567b4",
       "repository": "samvancook/firecrew",
       "viewport": [
         1920,
@@ -195,15 +195,16 @@
         "PortfolioController": "res://games/fire-truck-fire-team/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "workspace:4f7275b109f0cd5504f24863dafa31620286265ceafe3b2b89ebaa90cc3f75ee",
-        "dirty": false
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "e385742a524d4a0854461c6c486dfdeb50d9f553f6cc4295cea8b2a7923567b4"
       },
-      "source_digest": "4f7275b109f0cd5504f24863dafa31620286265ceafe3b2b89ebaa90cc3f75ee",
-      "version": "0.2.1-commendations",
+      "source_digest": "e385742a524d4a0854461c6c486dfdeb50d9f553f6cc4295cea8b2a7923567b4",
+      "version": "0.2.2-soundscape",
       "pack": {
-        "file": "fire-truck-fire-team-0ce0b22a76491163e5b5b749cdfd9afe552f631453c4d69a2ee3534486776e25.pck",
-        "sha256": "0ce0b22a76491163e5b5b749cdfd9afe552f631453c4d69a2ee3534486776e25",
-        "bytes": 6059844
+        "file": "fire-truck-fire-team-f8e954eccd50cf8d6261f65b1217d2638c818e13cec05ec0e477e6e702100511.pck",
+        "sha256": "f8e954eccd50cf8d6261f65b1217d2638c818e13cec05ec0e477e6e702100511",
+        "bytes": 6512560
       }
     },
     {
