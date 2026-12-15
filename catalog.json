@@ -696,7 +696,7 @@
     {
       "title": "Soviet Space Mining Simulator",
       "category": "Adventure & Mining",
-      "stage": "Discovery artwork and reveal",
+      "stage": "Cryosleep and voyage reports",
       "development_version": "0.4",
       "viewport": [
         1280,
@@ -706,7 +706,7 @@
       "short_goal": "Repair the asteroid, correct its course, gather supplies and return to sleep.",
       "accent": "eac084",
       "cover": "res://games/soviet-space-mining-simulator/assets/vendor/miner-habitat/0.1.0/exports/rooms.png",
-      "revision": "908b0d679682fd64d8318259265856310839e4bd",
+      "revision": "302716cfacef0c9ea301162b24aa3aaa0b87b027",
       "id": "soviet-space-mining-simulator",
       "audio_pass": {},
       "independent_audio": true,
@@ -722,15 +722,15 @@
         "ExpeditionConfig": "res://games/soviet-space-mining-simulator/scripts/expedition_config.gd"
       },
       "checkout": {
-        "commit": "908b0d679682fd64d8318259265856310839e4bd",
+        "commit": "302716cfacef0c9ea301162b24aa3aaa0b87b027",
         "dirty": false
       },
-      "source_digest": "2c9ca5eaa65c7e6a783c9b969b431545341952a6a79da9be37697ff01bcf0c2c",
-      "version": "0.4.6-discovery-reveal",
+      "source_digest": "55859488e3169f33c3f94dd3edc34c50dcbfcb7d4b61303fb10ec14d7bdd440c",
+      "version": "0.4.7-cryosleep-report",
       "pack": {
-        "file": "soviet-space-mining-simulator-03d5df34926edff912574f6f589eb26d0fc203bdb7232c3b2fba294845ef318c.pck",
-        "sha256": "03d5df34926edff912574f6f589eb26d0fc203bdb7232c3b2fba294845ef318c",
-        "bytes": 21545492
+        "file": "soviet-space-mining-simulator-d02fd34a7e3f7f8ff2760c02469bca1cca2578518bef98aba43bc2bb746d579a.pck",
+        "sha256": "d02fd34a7e3f7f8ff2760c02469bca1cca2578518bef98aba43bc2bb746d579a",
+        "bytes": 21560508
       }
     },
     {
