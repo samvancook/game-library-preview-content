@@ -108,7 +108,7 @@
       "category": "Driving & Sports",
       "stage": "Playable driving and trading prototype",
       "development_version": "0.5",
-      "revision": "f7513ce11c67f863a2653efc66f812c21aab71a4",
+      "revision": "workspace:496acae30730e435f9619f160ba8bb8144e795191a253327b043ed066eb46c9c",
       "repository": "samvancook/wasteland-velocity-project-rustwater",
       "viewport": [
         1280,
@@ -141,15 +141,16 @@
         "PortfolioController": "res://games/wasteland-velocity-project-rustwater/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "f7513ce11c67f863a2653efc66f812c21aab71a4",
-        "dirty": false
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "496acae30730e435f9619f160ba8bb8144e795191a253327b043ed066eb46c9c"
       },
-      "source_digest": "e7512e8722c96be59f0a44c5658126709e377447f269f38385583049ead3610d",
-      "version": "0.1.5-road-chapter",
+      "source_digest": "496acae30730e435f9619f160ba8bb8144e795191a253327b043ed066eb46c9c",
+      "version": "0.1.6-road-audio",
       "pack": {
-        "file": "wasteland-velocity-project-rustwater-98546ab0d72252cc6dd737d27c3cfd074b0f3af13e6fcfa6aa492251d9f6a66d.pck",
-        "sha256": "98546ab0d72252cc6dd737d27c3cfd074b0f3af13e6fcfa6aa492251d9f6a66d",
-        "bytes": 18201604
+        "file": "wasteland-velocity-project-rustwater-4027a2ed7bafbf3ad8e5e07cd1a9e5ef9c2112b7c455617257510924e12062da.pck",
+        "sha256": "4027a2ed7bafbf3ad8e5e07cd1a9e5ef9c2112b7c455617257510924e12062da",
+        "bytes": 18052620
       }
     },
     {
