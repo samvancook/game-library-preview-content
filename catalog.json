@@ -768,6 +768,46 @@
         "sha256": "55764ed2226a5698135fb1b0e55524d7fc8163ca8ffc2b83d182074490881b44",
         "bytes": 26030092
       }
+    },
+    {
+      "title": "Salt Wings: The Fish and the Dragons",
+      "category": "Adventure & Mining",
+      "stage": "Wreck Beach and the Cliff Hold",
+      "development_version": "0.1",
+      "viewport": [
+        3840,
+        2160
+      ],
+      "play_scene": "res://games/dragon-farming-fishing/main.tscn",
+      "short_goal": "Befriend a fire lizard, restore the cliff hold and explore the caves.",
+      "accent": "ffce83",
+      "cover": "presentation/dragon-coastal-hold.png",
+      "id": "dragon-farming-fishing",
+      "audio_pass": {},
+      "independent_audio": true,
+      "revision": "workspace:8617e61e10c20e36e6f0fde7f09632c522b849616f858e6b59c21ff73fc55ec1",
+      "scene": "res://games/dragon-farming-fishing/presentation/entrance.tscn",
+      "settings": "res://games/dragon-farming-fishing/library_settings.cfg",
+      "services": {
+        "PortfolioControls": "res://games/dragon-farming-fishing/addons/portfolio_controls/guide.gd",
+        "PortfolioBriefing": "res://games/dragon-farming-fishing/addons/portfolio_briefing/briefing.gd",
+        "PortfolioDisplay": "res://games/dragon-farming-fishing/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioController": "res://games/dragon-farming-fishing/addons/portfolio_controller/runtime.gd",
+        "GameplaySfx": "res://games/dragon-farming-fishing/scripts/gameplay_sfx.gd",
+        "PortfolioMusic": "res://games/dragon-farming-fishing/scripts/portfolio_music.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "8617e61e10c20e36e6f0fde7f09632c522b849616f858e6b59c21ff73fc55ec1"
+      },
+      "source_digest": "8617e61e10c20e36e6f0fde7f09632c522b849616f858e6b59c21ff73fc55ec1",
+      "version": "0.1.0-midnight-misfits",
+      "pack": {
+        "file": "dragon-farming-fishing-80bb4c30c9f69385dca4d19f6eeb8915e4d74cb94747ad739850794aee793bb7.pck",
+        "sha256": "80bb4c30c9f69385dca4d19f6eeb8915e4d74cb94747ad739850794aee793bb7",
+        "bytes": 97815628
+      }
     }
   ],
   "launcher": {
