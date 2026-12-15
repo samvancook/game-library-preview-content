@@ -811,6 +811,39 @@
         "sha256": "542429deb26bfbb50f48ea803410443e2ae21feae232d9b5cec24b5f436b0844",
         "bytes": 101118620
       }
+    },
+    {
+      "title": "Aces & Eights",
+      "category": "Card Game",
+      "stage": "Five nights on Juniper Street",
+      "development_version": "0.1",
+      "viewport": [
+        1280,
+        800
+      ],
+      "play_scene": "res://games/aces-and-eights/main.tscn",
+      "short_goal": "Meet your neighbors, run a poker table and make rent by sunrise.",
+      "accent": "ffcd61",
+      "id": "aces-and-eights",
+      "audio_pass": {},
+      "independent_audio": true,
+      "cover": "presentation/preview-cover.png",
+      "revision": "workspace:4126e092dfcb66bafca40f75d3525756dd624aaf706b94b63ebaa0747ac75766",
+      "scene": "res://games/aces-and-eights/main.tscn",
+      "settings": "res://games/aces-and-eights/library_settings.cfg",
+      "services": {},
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "4126e092dfcb66bafca40f75d3525756dd624aaf706b94b63ebaa0747ac75766"
+      },
+      "source_digest": "4126e092dfcb66bafca40f75d3525756dd624aaf706b94b63ebaa0747ac75766",
+      "version": "0.1.0-juniper-street",
+      "pack": {
+        "file": "aces-and-eights-149ea81750571e2616816b7acb5cbe138fa1fd5a6455a807bf915438b916be73.pck",
+        "sha256": "149ea81750571e2616816b7acb5cbe138fa1fd5a6455a807bf915438b916be73",
+        "bytes": 234992
+      }
     }
   ],
   "launcher": {
