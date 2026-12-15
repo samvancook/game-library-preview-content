@@ -501,7 +501,7 @@
       }
     },
     {
-      "title": "Creature Chess — Quickplay",
+      "title": "Creature Chess \u2014 Quickplay",
       "category": "Strategy",
       "stage": "Native Creature Chess with set selection and challenge ladder",
       "development_version": "0.6",
@@ -553,7 +553,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:fb7f2f9832dee57010b6e6781c1ae7d667ccbea5eb95a2152fe11f5f217bf9ac",
+      "revision": "workspace:d9d0c23ee98597c42eb02cace975d8b2b303bac97befc861a180ef31da82afee",
       "scene": "res://games/court-and-quarry/main.tscn",
       "settings": "res://games/court-and-quarry/library_settings.cfg",
       "services": {
@@ -566,18 +566,18 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "fb7f2f9832dee57010b6e6781c1ae7d667ccbea5eb95a2152fe11f5f217bf9ac"
+        "workspace_sha256": "d9d0c23ee98597c42eb02cace975d8b2b303bac97befc861a180ef31da82afee"
       },
-      "source_digest": "fb7f2f9832dee57010b6e6781c1ae7d667ccbea5eb95a2152fe11f5f217bf9ac",
-      "version": "0.1.0",
+      "source_digest": "d9d0c23ee98597c42eb02cace975d8b2b303bac97befc861a180ef31da82afee",
+      "version": "0.1.1-court-contracts",
       "pack": {
-        "file": "court-and-quarry-68afb52ad86615bbb80dafe42068271bc046fd026921f786870a984105b985c1.pck",
-        "sha256": "68afb52ad86615bbb80dafe42068271bc046fd026921f786870a984105b985c1",
-        "bytes": 1144196
+        "file": "court-and-quarry-72ae2d91713df3a5b8d423a73e2a8d88b447acb1398941ffc0dc9ca79d990428.pck",
+        "sha256": "72ae2d91713df3a5b8d423a73e2a8d88b447acb1398941ffc0dc9ca79d990428",
+        "bytes": 1157804
       }
     },
     {
-      "title": "Survivor Dog — Field Watch",
+      "title": "Survivor Dog \u2014 Field Watch",
       "category": "Action",
       "stage": "Playable field, barn, farmhouse, warren and crypt clearing route",
       "development_version": "0.3",
@@ -615,7 +615,7 @@
       }
     },
     {
-      "title": "Hell’s Mouth",
+      "title": "Hell\u2019s Mouth",
       "category": "Strategy",
       "stage": "Native Godot dungeon tabletop with miniatures and dice",
       "development_version": "0.4",
