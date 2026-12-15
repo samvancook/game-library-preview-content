@@ -592,7 +592,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:7a4a46b58692a5268e9c2a4d374e04036613e2e3bcd049269a12df82df6cf446",
+      "revision": "workspace:f0e43799d9b1638d4cc748f2cdae6764be47b08a87962f1524eab6f2eb8d17e2",
       "scene": "res://games/survivor-dog/main.tscn",
       "settings": "res://games/survivor-dog/library_settings.cfg",
       "services": {
@@ -604,14 +604,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "7a4a46b58692a5268e9c2a4d374e04036613e2e3bcd049269a12df82df6cf446"
+        "workspace_sha256": "f0e43799d9b1638d4cc748f2cdae6764be47b08a87962f1524eab6f2eb8d17e2"
       },
-      "source_digest": "7a4a46b58692a5268e9c2a4d374e04036613e2e3bcd049269a12df82df6cf446",
-      "version": "0.1.0",
+      "source_digest": "f0e43799d9b1638d4cc748f2cdae6764be47b08a87962f1524eab6f2eb8d17e2",
+      "version": "0.1.1-field-sound",
       "pack": {
-        "file": "survivor-dog-369fac93b168a4fbfa2e27f56bbc05a5024e850e119bc6b17f45a5776b45f1e2.pck",
-        "sha256": "369fac93b168a4fbfa2e27f56bbc05a5024e850e119bc6b17f45a5776b45f1e2",
-        "bytes": 1360932
+        "file": "survivor-dog-771dd0b86d985e646d414876de988bd0812a3deea6269ca3f6b28ad90a3081f1.pck",
+        "sha256": "771dd0b86d985e646d414876de988bd0812a3deea6269ca3f6b28ad90a3081f1",
+        "bytes": 2016900
       }
     },
     {
