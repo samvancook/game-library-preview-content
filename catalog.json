@@ -214,7 +214,7 @@
       "category": "Driving & Sports",
       "stage": "Playable Moon Block driving prototype",
       "development_version": "0.4",
-      "revision": "workspace:71e8e555f4ae2a2204a2d66108fb14c8ff8af467de264e30a042b0e140f5d8d2",
+      "revision": "workspace:f71f97b7ca66bfd702191daee9972a879d0f99dd83e28f5d0cb6b333d9813384",
       "repository": "samvancook/zombie-cab-driver",
       "viewport": [
         1920,
@@ -248,14 +248,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "71e8e555f4ae2a2204a2d66108fb14c8ff8af467de264e30a042b0e140f5d8d2"
+        "workspace_sha256": "f71f97b7ca66bfd702191daee9972a879d0f99dd83e28f5d0cb6b333d9813384"
       },
-      "source_digest": "71e8e555f4ae2a2204a2d66108fb14c8ff8af467de264e30a042b0e140f5d8d2",
-      "version": "0.1.11-reward-tracker",
+      "source_digest": "f71f97b7ca66bfd702191daee9972a879d0f99dd83e28f5d0cb6b333d9813384",
+      "version": "0.1.12-night-audio",
       "pack": {
-        "file": "zombie-cab-driver-072987d36fc51cc4bf4df3ea35b940472f7253b5fdd820b2ec602eecfe021806.pck",
-        "sha256": "072987d36fc51cc4bf4df3ea35b940472f7253b5fdd820b2ec602eecfe021806",
-        "bytes": 20805404
+        "file": "zombie-cab-driver-7b1f5231d7c561a289a187fd86c05e425f51968ee8d2ce547ec5b596b81745e6.pck",
+        "sha256": "7b1f5231d7c561a289a187fd86c05e425f51968ee8d2ce547ec5b596b81745e6",
+        "bytes": 20624804
       }
     },
     {
@@ -505,7 +505,7 @@
       }
     },
     {
-      "title": "Creature Chess \u2014 Quickplay",
+      "title": "Creature Chess — Quickplay",
       "category": "Strategy",
       "stage": "Native Creature Chess with set selection and challenge ladder",
       "development_version": "0.6",
@@ -581,7 +581,7 @@
       }
     },
     {
-      "title": "Survivor Dog \u2014 Field Watch",
+      "title": "Survivor Dog — Field Watch",
       "category": "Action",
       "stage": "Playable field, barn, farmhouse, warren and crypt clearing route",
       "development_version": "0.3",
@@ -619,7 +619,7 @@
       }
     },
     {
-      "title": "Hell\u2019s Mouth",
+      "title": "Hell’s Mouth",
       "category": "Strategy",
       "stage": "Native Godot dungeon tabletop with miniatures and dice",
       "development_version": "0.4",
