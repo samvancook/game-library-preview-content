@@ -688,6 +688,46 @@
         "sha256": "91a81d814f787928e1192a80a51f3a50450c20f28384fe352aa5c0d028e7cef6",
         "bytes": 14590752
       }
+    },
+    {
+      "title": "Soviet Space Mining Simulator",
+      "category": "Adventure & Mining",
+      "stage": "Reroute and first cryosleep",
+      "development_version": "0.4",
+      "viewport": [
+        1280,
+        720
+      ],
+      "play_scene": "res://games/soviet-space-mining-simulator/scenes/asteroid_experiment.tscn",
+      "short_goal": "Repair the asteroid, correct its course, gather supplies and return to sleep.",
+      "accent": "eac084",
+      "cover": "res://games/soviet-space-mining-simulator/assets/vendor/miner-habitat/0.1.0/exports/rooms.png",
+      "revision": "0996e37c0ada59b9f9a110aec535a3f40960730d",
+      "id": "soviet-space-mining-simulator",
+      "audio_pass": {},
+      "independent_audio": true,
+      "scene": "res://games/soviet-space-mining-simulator/presentation/entrance.tscn",
+      "settings": "res://games/soviet-space-mining-simulator/library_settings.cfg",
+      "services": {
+        "PortfolioControls": "res://games/soviet-space-mining-simulator/addons/portfolio_controls/guide.gd",
+        "PortfolioBriefing": "res://games/soviet-space-mining-simulator/addons/portfolio_briefing/briefing.gd",
+        "PortfolioDisplay": "res://games/soviet-space-mining-simulator/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioMusic": "res://games/soviet-space-mining-simulator/scripts/portfolio_music.gd",
+        "PortfolioController": "res://games/soviet-space-mining-simulator/addons/portfolio_controller/runtime.gd",
+        "Expedition": "res://games/soviet-space-mining-simulator/scripts/expedition_state.gd",
+        "ExpeditionConfig": "res://games/soviet-space-mining-simulator/scripts/expedition_config.gd"
+      },
+      "checkout": {
+        "commit": "0996e37c0ada59b9f9a110aec535a3f40960730d",
+        "dirty": false
+      },
+      "source_digest": "f5d65a77b7f746075007f714aaba51370720d362e2a3fa451e63ef553a252556",
+      "version": "0.4.0-reroute",
+      "pack": {
+        "file": "soviet-space-mining-simulator-54e0d163301c09e493cad611df2a8251aeb1ecb17e05dc70fc3390c78802caec.pck",
+        "sha256": "54e0d163301c09e493cad611df2a8251aeb1ecb17e05dc70fc3390c78802caec",
+        "bytes": 20490504
+      }
     }
   ],
   "launcher": {
