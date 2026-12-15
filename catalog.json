@@ -320,7 +320,7 @@
       "cover": "presentation/mermaids-kelp-reef.png",
       "accent": "e9bd7b",
       "independent_audio": true,
-      "revision": "81e01e34ef133fa60042733b61bd15cecb9e4289",
+      "revision": "workspace:cb1140eff71bc945914ef364980016a745d842f563cd37c31fe50d419c3a89fb",
       "repository": "samvancook/mermaids-vs-squids",
       "short_goal": "Lead the Nautilus through tactical and Command campaigns.",
       "audio_pass": {},
@@ -333,15 +333,16 @@
         "PortfolioController": "res://games/mermaids-vs-squids/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "81e01e34ef133fa60042733b61bd15cecb9e4289",
-        "dirty": false
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "cb1140eff71bc945914ef364980016a745d842f563cd37c31fe50d419c3a89fb"
       },
-      "source_digest": "968fa815f55ec313befcef5d54b54276d9d3b6a0045237935256f500f4a89f1a",
-      "version": "0.1.1-default-command",
+      "source_digest": "cb1140eff71bc945914ef364980016a745d842f563cd37c31fe50d419c3a89fb",
+      "version": "0.1.2-command-audio",
       "pack": {
-        "file": "mermaids-vs-squids-223126a2ba4479dd8606d573f0af342c720ccd8a589d0d7d49821869b4bfe6a2.pck",
-        "sha256": "223126a2ba4479dd8606d573f0af342c720ccd8a589d0d7d49821869b4bfe6a2",
-        "bytes": 20346376
+        "file": "mermaids-vs-squids-3799ebb8b3ab6778c9cc19decd3cb26bba49222ad1d81cf3025bdf9ee6c06212.pck",
+        "sha256": "3799ebb8b3ab6778c9cc19decd3cb26bba49222ad1d81cf3025bdf9ee6c06212",
+        "bytes": 21238504
       }
     },
     {
@@ -500,7 +501,7 @@
       }
     },
     {
-      "title": "Creature Chess \u2014 Quickplay",
+      "title": "Creature Chess — Quickplay",
       "category": "Strategy",
       "stage": "Native Creature Chess with set selection and challenge ladder",
       "development_version": "0.6",
@@ -576,7 +577,7 @@
       }
     },
     {
-      "title": "Survivor Dog \u2014 Field Watch",
+      "title": "Survivor Dog — Field Watch",
       "category": "Action",
       "stage": "Playable field, barn, farmhouse, warren and crypt clearing route",
       "development_version": "0.3",
@@ -614,7 +615,7 @@
       }
     },
     {
-      "title": "Hell\u2019s Mouth",
+      "title": "Hell’s Mouth",
       "category": "Strategy",
       "stage": "Native Godot dungeon tabletop with miniatures and dice",
       "development_version": "0.4",
