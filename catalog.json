@@ -361,7 +361,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:bbf8e77139a2c15d6019d2a246c9132f901a178df66e2988a4ddd936d73a3dbc",
+      "revision": "workspace:de9c5dc9b99a2f075f489a15a499948c4a85a9e7d3d38c8c2a3b8d94298182a9",
       "scene": "res://games/wooden-railway/main.tscn",
       "settings": "res://games/wooden-railway/library_settings.cfg",
       "services": {
@@ -371,16 +371,16 @@
         "PortfolioControls": "res://games/wooden-railway/addons/portfolio_controls/guide.gd"
       },
       "checkout": {
-        "dirty": true,
         "commit": "",
-        "workspace_sha256": "bbf8e77139a2c15d6019d2a246c9132f901a178df66e2988a4ddd936d73a3dbc"
+        "dirty": true,
+        "workspace_sha256": "de9c5dc9b99a2f075f489a15a499948c4a85a9e7d3d38c8c2a3b8d94298182a9"
       },
-      "source_digest": "bbf8e77139a2c15d6019d2a246c9132f901a178df66e2988a4ddd936d73a3dbc",
-      "version": "0.1.3-retained-board",
+      "source_digest": "de9c5dc9b99a2f075f489a15a499948c4a85a9e7d3d38c8c2a3b8d94298182a9",
+      "version": "0.1.4-session-safety",
       "pack": {
-        "file": "wooden-railway-3093abffc15da4872b06d068c9fc4ef12c4b56ca91c8d36c3cbdc0b49e1af10a.pck",
-        "sha256": "3093abffc15da4872b06d068c9fc4ef12c4b56ca91c8d36c3cbdc0b49e1af10a",
-        "bytes": 1052560
+        "file": "wooden-railway-57cdcb0fed84ff5d42d0e5a54bd371bb704b0f0d41b3a9436fd40fe72259d993.pck",
+        "sha256": "57cdcb0fed84ff5d42d0e5a54bd371bb704b0f0d41b3a9436fd40fe72259d993",
+        "bytes": 1060596
       }
     },
     {
