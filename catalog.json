@@ -157,9 +157,9 @@
       "id": "fire-truck-fire-team",
       "title": "Firecrew",
       "category": "Action",
-      "stage": "Arcade, Town Watch, Dispatch Tour and Free Play",
+      "stage": "Wildfire, Arcade, Day Off, Town Watch, Dispatch Tour and Free Play",
       "development_version": "0.5",
-      "revision": "workspace:0bf56aa90851fcf31a95d8b810af11d82baf20232605c6e396c9c102e55f94f4",
+      "revision": "workspace:9662d54aa4a60e5c99aaee0c2e2bd4ba4eabe162bc90d8ac2404328579418310",
       "repository": "samvancook/firecrew",
       "viewport": [
         1920,
@@ -179,7 +179,7 @@
         "title_path": "vendor/fire-truck-fire-team-music/0.4.0/exports/theme.wav"
       },
       "cover": "assets/vendor/fire-team-midnight-block/0.1.0/exports/midnight-block.png",
-      "short_goal": "Three lives, timed Arcade calls and bigger buildings. Drive, spray and rescue.",
+      "short_goal": "Walk out from the engine, contain the wildfire and return. Arcade and station modes retained.",
       "accent": "f7a78b",
       "scene": "res://games/fire-truck-fire-team/presentation/entrance.tscn",
       "settings": "res://games/fire-truck-fire-team/library_settings.cfg",
@@ -197,14 +197,15 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "0bf56aa90851fcf31a95d8b810af11d82baf20232605c6e396c9c102e55f94f4"
+        "workspace_sha256": "9662d54aa4a60e5c99aaee0c2e2bd4ba4eabe162bc90d8ac2404328579418310",
+        "basis_pack_sha256": "ff9baa53a0ba7ee7f8a2e18a4c3d6b86190e9b3268d8ccc4daaedc41e2b6deff"
       },
-      "source_digest": "0bf56aa90851fcf31a95d8b810af11d82baf20232605c6e396c9c102e55f94f4",
-      "version": "0.2.3-watch",
+      "source_digest": "9662d54aa4a60e5c99aaee0c2e2bd4ba4eabe162bc90d8ac2404328579418310",
+      "version": "0.3.0-wildfire",
       "pack": {
-        "file": "fire-truck-fire-team-ff9baa53a0ba7ee7f8a2e18a4c3d6b86190e9b3268d8ccc4daaedc41e2b6deff.pck",
-        "bytes": 6534512,
-        "sha256": "ff9baa53a0ba7ee7f8a2e18a4c3d6b86190e9b3268d8ccc4daaedc41e2b6deff"
+        "file": "fire-truck-fire-team-8870ca5286a84b939fc8e4a42a137f03b56e998d893dd3502f6d779dda6b42d8.pck",
+        "sha256": "8870ca5286a84b939fc8e4a42a137f03b56e998d893dd3502f6d779dda6b42d8",
+        "bytes": 6551152
       }
     },
     {
