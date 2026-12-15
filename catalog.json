@@ -261,9 +261,8 @@
       "id": "tripp-the-mailman",
       "title": "Tripp the Mailman",
       "category": "Adventure",
-      "stage": "Fetch yards with camera pan and zoom",
+      "stage": "Fetch tour with seven dogs, stars, camera pan and zoom",
       "development_version": "0.7",
-      "revision": "workspace:fb52bbf898fdbd42345c618dc3cbc22366d4563dc4db8bed1be3b7d00fe48389",
       "repository": "samvancook/tripp-the-mailman",
       "viewport": [
         1920,
@@ -283,8 +282,9 @@
         "title_path": "vendor/tripp-the-mailman-music/0.4.0/exports/theme.wav"
       },
       "cover": "assets/yard_background.png",
-      "short_goal": "Throw treats, guide a real leash wrap, and trip Tripp in three Fetch yards.",
+      "short_goal": "Throw treats, guide a real leash wrap, and trip Tripp across 20 Fetch yards.",
       "accent": "a6e5a9",
+      "revision": "workspace:919c1b91e1c92a0cb2de948a126fb5ab5af9cf99535f43bfd82e55b695d1d5cf",
       "scene": "res://games/tripp-the-mailman/presentation/entrance.tscn",
       "settings": "res://games/tripp-the-mailman/library_settings.cfg",
       "services": {
@@ -297,14 +297,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "fb52bbf898fdbd42345c618dc3cbc22366d4563dc4db8bed1be3b7d00fe48389"
+        "workspace_sha256": "919c1b91e1c92a0cb2de948a126fb5ab5af9cf99535f43bfd82e55b695d1d5cf"
       },
-      "source_digest": "fb52bbf898fdbd42345c618dc3cbc22366d4563dc4db8bed1be3b7d00fe48389",
-      "version": "0.2.3-yard-sound",
+      "source_digest": "919c1b91e1c92a0cb2de948a126fb5ab5af9cf99535f43bfd82e55b695d1d5cf",
+      "version": "0.2.4-fetch-tour",
       "pack": {
-        "file": "tripp-the-mailman-43334310eb9b0572dd1d940d2781d6275a3a7852a4f8d5bef1f7660d436ccdc4.pck",
-        "sha256": "43334310eb9b0572dd1d940d2781d6275a3a7852a4f8d5bef1f7660d436ccdc4",
-        "bytes": 28018620
+        "file": "tripp-the-mailman-af0333e6e1c4ed6a4b68edfd5716d20e3d06283804ada5cd8ba1f353ac0ea097.pck",
+        "sha256": "af0333e6e1c4ed6a4b68edfd5716d20e3d06283804ada5cd8ba1f353ac0ea097",
+        "bytes": 28031024
       }
     },
     {
