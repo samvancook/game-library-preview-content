@@ -477,7 +477,7 @@
       "id": "creature-creator",
       "audio_pass": {},
       "independent_audio": true,
-      "revision": "workspace:62883c54115669fc18b864931fd45bf71b6cc0cbd2a6509ea731e8fabb204694",
+      "revision": "workspace:3e982591a618fc0d45f2645064a714cfe4430bf3699b6816dad57889afc5706b",
       "scene": "res://games/creature-creator/presentation/entrance.tscn",
       "settings": "res://games/creature-creator/library_settings.cfg",
       "services": {
@@ -490,14 +490,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "62883c54115669fc18b864931fd45bf71b6cc0cbd2a6509ea731e8fabb204694"
+        "workspace_sha256": "3e982591a618fc0d45f2645064a714cfe4430bf3699b6816dad57889afc5706b"
       },
-      "source_digest": "62883c54115669fc18b864931fd45bf71b6cc0cbd2a6509ea731e8fabb204694",
-      "version": "0.1.0",
+      "source_digest": "3e982591a618fc0d45f2645064a714cfe4430bf3699b6816dad57889afc5706b",
+      "version": "0.1.1-farm-sound",
       "pack": {
-        "file": "creature-creator-fe99116d6b0b829b23484667affe66763b32ab3b082cdaca942243a1f4341425.pck",
-        "sha256": "fe99116d6b0b829b23484667affe66763b32ab3b082cdaca942243a1f4341425",
-        "bytes": 6600840
+        "file": "creature-creator-03b11aa76b3cb0b13e18539547e17219088b7030f78ff40869b47e45d8b0338c.pck",
+        "sha256": "03b11aa76b3cb0b13e18539547e17219088b7030f78ff40869b47e45d8b0338c",
+        "bytes": 6711476
       }
     },
     {
