@@ -501,7 +501,7 @@
       }
     },
     {
-      "title": "Creature Chess — Quickplay",
+      "title": "Creature Chess \u2014 Quickplay",
       "category": "Strategy",
       "stage": "Native Creature Chess with set selection and challenge ladder",
       "development_version": "0.6",
@@ -577,7 +577,7 @@
       }
     },
     {
-      "title": "Survivor Dog — Field Watch",
+      "title": "Survivor Dog \u2014 Field Watch",
       "category": "Action",
       "stage": "Playable field, barn, farmhouse, warren and crypt clearing route",
       "development_version": "0.3",
@@ -615,7 +615,7 @@
       }
     },
     {
-      "title": "Hell’s Mouth",
+      "title": "Hell\u2019s Mouth",
       "category": "Strategy",
       "stage": "Native Godot dungeon tabletop with miniatures and dice",
       "development_version": "0.4",
@@ -728,6 +728,45 @@
         "file": "soviet-space-mining-simulator-9ad01ee03e145559e6e2742ae5bae13e34f09668f223cb6f891b0633644608ce.pck",
         "sha256": "9ad01ee03e145559e6e2742ae5bae13e34f09668f223cb6f891b0633644608ce",
         "bytes": 20504620
+      }
+    },
+    {
+      "title": "Tuk Tuk Tactics: Mallets & Motors",
+      "category": "Driving & Sports",
+      "stage": "Academy first day, Comets clubhouse and 3v3 polo",
+      "development_version": "0.5",
+      "viewport": [
+        1440,
+        960
+      ],
+      "play_scene": "res://games/mallets-and-motors/main.tscn",
+      "short_goal": "Meet Ravi, join the Comets and take your loaner onto the pitch.",
+      "accent": "ffbf74",
+      "cover": "art/packs/copper-cup/0.5.0/stadium-menu.png",
+      "id": "mallets-and-motors",
+      "audio_pass": {},
+      "independent_audio": true,
+      "revision": "workspace:75fbc7316441289919fe07db515451d00323edac893ea3d5708fddef5ffb0bf3",
+      "scene": "res://games/mallets-and-motors/presentation/entrance.tscn",
+      "settings": "res://games/mallets-and-motors/library_settings.cfg",
+      "services": {
+        "PortfolioControls": "res://games/mallets-and-motors/addons/portfolio_controls/guide.gd",
+        "PortfolioBriefing": "res://games/mallets-and-motors/addons/portfolio_briefing/briefing.gd",
+        "PortfolioDisplay": "res://games/mallets-and-motors/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioMusic": "res://games/mallets-and-motors/scripts/portfolio_music.gd",
+        "PortfolioController": "res://games/mallets-and-motors/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "75fbc7316441289919fe07db515451d00323edac893ea3d5708fddef5ffb0bf3"
+      },
+      "source_digest": "75fbc7316441289919fe07db515451d00323edac893ea3d5708fddef5ffb0bf3",
+      "version": "0.1.5-school-day",
+      "pack": {
+        "file": "mallets-and-motors-55764ed2226a5698135fb1b0e55524d7fc8163ca8ffc2b83d182074490881b44.pck",
+        "sha256": "55764ed2226a5698135fb1b0e55524d7fc8163ca8ffc2b83d182074490881b44",
+        "bytes": 26030092
       }
     }
   ],
