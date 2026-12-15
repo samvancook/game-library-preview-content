@@ -284,28 +284,29 @@
       "cover": "assets/yard_background.png",
       "short_goal": "Throw treats, guide a real leash wrap, and trip Tripp across 20 Fetch yards.",
       "accent": "a6e5a9",
-      "revision": "workspace:919c1b91e1c92a0cb2de948a126fb5ab5af9cf99535f43bfd82e55b695d1d5cf",
+      "revision": "workspace:af7449b3087dacb80de4fb9b0f213154de1ce50d9ff7c78cc258c4dd0ad489fb",
       "scene": "res://games/tripp-the-mailman/presentation/entrance.tscn",
       "settings": "res://games/tripp-the-mailman/library_settings.cfg",
       "services": {
         "PortfolioControls": "res://games/tripp-the-mailman/addons/portfolio_controls/guide.gd",
         "PortfolioBriefing": "res://games/tripp-the-mailman/addons/portfolio_briefing/briefing.gd",
         "PortfolioDisplay": "res://games/tripp-the-mailman/addons/portfolio_frontend/0.3.0/display_space.gd",
-        "PortfolioMusic": "res://score_adapter.gd",
+        "PortfolioMusic": "res://games/tripp-the-mailman/scripts/portfolio_music.gd",
         "PortfolioController": "res://games/tripp-the-mailman/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "919c1b91e1c92a0cb2de948a126fb5ab5af9cf99535f43bfd82e55b695d1d5cf"
+        "workspace_sha256": "af7449b3087dacb80de4fb9b0f213154de1ce50d9ff7c78cc258c4dd0ad489fb"
       },
-      "source_digest": "919c1b91e1c92a0cb2de948a126fb5ab5af9cf99535f43bfd82e55b695d1d5cf",
-      "version": "0.2.4-fetch-tour",
+      "source_digest": "af7449b3087dacb80de4fb9b0f213154de1ce50d9ff7c78cc258c4dd0ad489fb",
+      "version": "0.2.5-fetch-audio",
       "pack": {
-        "file": "tripp-the-mailman-af0333e6e1c4ed6a4b68edfd5716d20e3d06283804ada5cd8ba1f353ac0ea097.pck",
-        "sha256": "af0333e6e1c4ed6a4b68edfd5716d20e3d06283804ada5cd8ba1f353ac0ea097",
-        "bytes": 28031024
-      }
+        "file": "tripp-the-mailman-2c1aab872d40089ffafe0eb174a1f4f2880db1cecf165a32b63d7745f9ec5766.pck",
+        "sha256": "2c1aab872d40089ffafe0eb174a1f4f2880db1cecf165a32b63d7745f9ec5766",
+        "bytes": 28578848
+      },
+      "independent_audio": true
     },
     {
       "id": "mermaids-vs-squids",
@@ -503,7 +504,7 @@
       }
     },
     {
-      "title": "Creature Chess \u2014 Quickplay",
+      "title": "Creature Chess — Quickplay",
       "category": "Strategy",
       "stage": "Native Creature Chess with set selection and challenge ladder",
       "development_version": "0.6",
@@ -579,7 +580,7 @@
       }
     },
     {
-      "title": "Survivor Dog \u2014 Field Watch",
+      "title": "Survivor Dog — Field Watch",
       "category": "Action",
       "stage": "Playable field, barn, farmhouse, warren and crypt clearing route",
       "development_version": "0.3",
@@ -617,7 +618,7 @@
       }
     },
     {
-      "title": "Hell\u2019s Mouth",
+      "title": "Hell’s Mouth",
       "category": "Strategy",
       "stage": "Native Godot dungeon tabletop with miniatures and dice",
       "development_version": "0.4",
