@@ -703,7 +703,7 @@
       "short_goal": "Repair the asteroid, correct its course, gather supplies and return to sleep.",
       "accent": "eac084",
       "cover": "res://games/soviet-space-mining-simulator/assets/vendor/miner-habitat/0.1.0/exports/rooms.png",
-      "revision": "860c108e1710374eaba566baaf57c01eed9e7264",
+      "revision": "workspace:1fc355005a3ea8a1475bf1ed02b173429ccd755f2664bbcb4f4b8e86925f4da1",
       "id": "soviet-space-mining-simulator",
       "audio_pass": {},
       "independent_audio": true,
@@ -719,15 +719,17 @@
         "ExpeditionConfig": "res://games/soviet-space-mining-simulator/scripts/expedition_config.gd"
       },
       "checkout": {
-        "commit": "860c108e1710374eaba566baaf57c01eed9e7264",
-        "dirty": false
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "1fc355005a3ea8a1475bf1ed02b173429ccd755f2664bbcb4f4b8e86925f4da1",
+        "base_commit": "860c108e1710374eaba566baaf57c01eed9e7264"
       },
-      "source_digest": "3642f1b79332551bbb000dc6c822c230e7fee679352b453f6657629a89e857a8",
-      "version": "0.4.4-discoveries",
+      "source_digest": "1fc355005a3ea8a1475bf1ed02b173429ccd755f2664bbcb4f4b8e86925f4da1",
+      "version": "0.4.5-ore-ledger",
       "pack": {
-        "file": "soviet-space-mining-simulator-b0b0834de8a8f7f5751831a6d6654f2b59b15815774d501dbb3026ee643f728d.pck",
-        "sha256": "b0b0834de8a8f7f5751831a6d6654f2b59b15815774d501dbb3026ee643f728d",
-        "bytes": 20509304
+        "file": "soviet-space-mining-simulator-719bd5dbffe8b63cedf629688db180a1c331566552a005cf15ae15c2b1fc233b.pck",
+        "sha256": "719bd5dbffe8b63cedf629688db180a1c331566552a005cf15ae15c2b1fc233b",
+        "bytes": 21518672
       }
     },
     {
