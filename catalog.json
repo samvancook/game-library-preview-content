@@ -499,7 +499,7 @@
       }
     },
     {
-      "title": "Creature Chess \u2014 Quickplay",
+      "title": "Creature Chess — Quickplay",
       "category": "Strategy",
       "stage": "Native Creature Chess with set selection and challenge ladder",
       "development_version": "0.6",
@@ -575,7 +575,7 @@
       }
     },
     {
-      "title": "Survivor Dog \u2014 Field Watch",
+      "title": "Survivor Dog — Field Watch",
       "category": "Action",
       "stage": "Playable field, barn, farmhouse, warren and crypt clearing route",
       "development_version": "0.3",
@@ -613,7 +613,7 @@
       }
     },
     {
-      "title": "Hell\u2019s Mouth",
+      "title": "Hell’s Mouth",
       "category": "Strategy",
       "stage": "Native Godot dungeon tabletop with miniatures and dice",
       "development_version": "0.4",
@@ -665,7 +665,7 @@
       "id": "starbreak-colony",
       "audio_pass": {},
       "independent_audio": true,
-      "revision": "workspace:ff4c5c87650ece61e0b594839acf122c2051a15910c762e17ba0631fca7552c7",
+      "revision": "workspace:a9ac7d499c820544dea7b988ea295b9e42dd19ef96fa148dfb8ed081924f8d10",
       "scene": "res://games/starbreak-colony/main.tscn",
       "settings": "res://games/starbreak-colony/library_settings.cfg",
       "services": {
@@ -678,14 +678,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "ff4c5c87650ece61e0b594839acf122c2051a15910c762e17ba0631fca7552c7"
+        "workspace_sha256": "a9ac7d499c820544dea7b988ea295b9e42dd19ef96fa148dfb8ed081924f8d10"
       },
-      "source_digest": "ff4c5c87650ece61e0b594839acf122c2051a15910c762e17ba0631fca7552c7",
-      "version": "0.1.0-permanent-refits",
+      "source_digest": "a9ac7d499c820544dea7b988ea295b9e42dd19ef96fa148dfb8ed081924f8d10",
+      "version": "0.1.1-soundscape",
       "pack": {
-        "file": "starbreak-colony-78416488ac2a7eae1ea1590ac891d33c66edd4cd9c8cc961d9e61b98da766e51.pck",
-        "sha256": "78416488ac2a7eae1ea1590ac891d33c66edd4cd9c8cc961d9e61b98da766e51",
-        "bytes": 13871192
+        "file": "starbreak-colony-91a81d814f787928e1192a80a51f3a50450c20f28384fe352aa5c0d028e7cef6.pck",
+        "sha256": "91a81d814f787928e1192a80a51f3a50450c20f28384fe352aa5c0d028e7cef6",
+        "bytes": 14590752
       }
     }
   ],
