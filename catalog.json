@@ -439,7 +439,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:9a77bfe2e46ca35f812028ba69de19cbf0ede46184115df9a987e9bd769f2c2d",
+      "revision": "workspace:9fe86661dc9101599e64d0fc9d05f28a37e771d1776ff41418c6f1c84a9bbe48",
       "scene": "res://games/duneline/main.tscn",
       "settings": "res://games/duneline/library_settings.cfg",
       "services": {
@@ -447,19 +447,20 @@
         "PortfolioMusic": "res://games/duneline/scripts/portfolio_music.gd",
         "GameplaySfx": "res://games/duneline/scripts/gameplay_sfx.gd",
         "PortfolioController": "res://games/duneline/addons/portfolio_controller/runtime.gd",
-        "PortfolioControls": "res://games/duneline/addons/portfolio_controls/guide.gd"
+        "PortfolioControls": "res://games/duneline/addons/portfolio_controls/guide.gd",
+        "DunelineInterruptions": "res://games/duneline/addons/portfolio_exit/library_interruptions.gd"
       },
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "9a77bfe2e46ca35f812028ba69de19cbf0ede46184115df9a987e9bd769f2c2d"
+        "workspace_sha256": "9fe86661dc9101599e64d0fc9d05f28a37e771d1776ff41418c6f1c84a9bbe48"
       },
-      "source_digest": "9a77bfe2e46ca35f812028ba69de19cbf0ede46184115df9a987e9bd769f2c2d",
-      "version": "0.1.1-pad-start",
+      "source_digest": "9fe86661dc9101599e64d0fc9d05f28a37e771d1776ff41418c6f1c84a9bbe48",
+      "version": "0.1.2-session-safety",
       "pack": {
-        "file": "duneline-77aeaa9232223f918034344df0969848396e67eec572eebd1f10b7ee2b7f3dc3.pck",
-        "sha256": "77aeaa9232223f918034344df0969848396e67eec572eebd1f10b7ee2b7f3dc3",
-        "bytes": 13070944
+        "file": "duneline-481c8440472ca641ab0e7f5812c5285b15185dbbe3b493ddc4fb485392214b38.pck",
+        "sha256": "481c8440472ca641ab0e7f5812c5285b15185dbbe3b493ddc4fb485392214b38",
+        "bytes": 13080456
       }
     },
     {
