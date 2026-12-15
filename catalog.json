@@ -785,7 +785,7 @@
       "id": "dragon-farming-fishing",
       "audio_pass": {},
       "independent_audio": true,
-      "revision": "workspace:8617e61e10c20e36e6f0fde7f09632c522b849616f858e6b59c21ff73fc55ec1",
+      "revision": "workspace:dae200988fc1e2a55829b46b7c7ed030b253b08f3a059f2a282f3a7b3b5d2ebc",
       "scene": "res://games/dragon-farming-fishing/presentation/entrance.tscn",
       "settings": "res://games/dragon-farming-fishing/library_settings.cfg",
       "services": {
@@ -799,14 +799,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "8617e61e10c20e36e6f0fde7f09632c522b849616f858e6b59c21ff73fc55ec1"
+        "workspace_sha256": "dae200988fc1e2a55829b46b7c7ed030b253b08f3a059f2a282f3a7b3b5d2ebc"
       },
-      "source_digest": "8617e61e10c20e36e6f0fde7f09632c522b849616f858e6b59c21ff73fc55ec1",
-      "version": "0.1.0-midnight-misfits",
+      "source_digest": "dae200988fc1e2a55829b46b7c7ed030b253b08f3a059f2a282f3a7b3b5d2ebc",
+      "version": "0.1.1-skiff-audio",
       "pack": {
-        "file": "dragon-farming-fishing-80bb4c30c9f69385dca4d19f6eeb8915e4d74cb94747ad739850794aee793bb7.pck",
-        "sha256": "80bb4c30c9f69385dca4d19f6eeb8915e4d74cb94747ad739850794aee793bb7",
-        "bytes": 97815628
+        "file": "dragon-farming-fishing-f8f285c88be9aa4e90b010d06558b0c0f03143718ba127ab075bc88a3121e554.pck",
+        "sha256": "f8f285c88be9aa4e90b010d06558b0c0f03143718ba127ab075bc88a3121e554",
+        "bytes": 98771408
       }
     }
   ],
