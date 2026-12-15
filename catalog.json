@@ -693,17 +693,17 @@
     {
       "title": "Soviet Space Mining Simulator",
       "category": "Adventure & Mining",
-      "stage": "The Coolant Watch",
+      "stage": "Varied waking quests",
       "development_version": "0.4",
       "viewport": [
         1280,
         720
       ],
       "play_scene": "res://games/soviet-space-mining-simulator/scenes/asteroid_experiment.tscn",
-      "short_goal": "Repair the asteroid, then wake every seven days to restore coolant, fuel and course.",
+      "short_goal": "Repair the asteroid, correct its course, gather supplies and return to sleep.",
       "accent": "eac084",
       "cover": "res://games/soviet-space-mining-simulator/assets/vendor/miner-habitat/0.1.0/exports/rooms.png",
-      "revision": "e100243568c0101e11826979b3ed4b8913d0795c",
+      "revision": "54c4f6fa5e147d7e7d97c95cccbcf2a4bcdc1130",
       "id": "soviet-space-mining-simulator",
       "audio_pass": {},
       "independent_audio": true,
@@ -719,15 +719,15 @@
         "ExpeditionConfig": "res://games/soviet-space-mining-simulator/scripts/expedition_config.gd"
       },
       "checkout": {
-        "commit": "e100243568c0101e11826979b3ed4b8913d0795c",
+        "commit": "54c4f6fa5e147d7e7d97c95cccbcf2a4bcdc1130",
         "dirty": false
       },
-      "source_digest": "577435bcb14e2a1b74f53fa94710b3d4a7ed35dbb960433e7481f8d3404cf612",
-      "version": "0.4.2-coolant-watch",
+      "source_digest": "676b35a4dc393f0e3f51315d3d6a4b67d340d4cd5ea3234bfbe83e5872368f66",
+      "version": "0.4.3-varied-watches",
       "pack": {
-        "file": "soviet-space-mining-simulator-bdd99261e3b62b49a75f13210d11bd73b231e4f2be679f33029585cafc41133e.pck",
-        "sha256": "bdd99261e3b62b49a75f13210d11bd73b231e4f2be679f33029585cafc41133e",
-        "bytes": 20499852
+        "file": "soviet-space-mining-simulator-9ad01ee03e145559e6e2742ae5bae13e34f09668f223cb6f891b0633644608ce.pck",
+        "sha256": "9ad01ee03e145559e6e2742ae5bae13e34f09668f223cb6f891b0633644608ce",
+        "bytes": 20504620
       }
     }
   ],
