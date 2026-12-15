@@ -361,7 +361,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:b8b0bb6be51125ff1bed94ca09ac957624d3f262370ca0bdf98b0da073d35cd7",
+      "revision": "workspace:914eb668d86cc8cd90b48ee2a556f6ee8a8c14e75a00c79e4a53fcf07062faff",
       "scene": "res://games/wooden-railway/main.tscn",
       "settings": "res://games/wooden-railway/library_settings.cfg",
       "services": {
@@ -373,14 +373,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "b8b0bb6be51125ff1bed94ca09ac957624d3f262370ca0bdf98b0da073d35cd7"
+        "workspace_sha256": "914eb668d86cc8cd90b48ee2a556f6ee8a8c14e75a00c79e4a53fcf07062faff"
       },
-      "source_digest": "b8b0bb6be51125ff1bed94ca09ac957624d3f262370ca0bdf98b0da073d35cd7",
-      "version": "0.1.1-controller-parity",
+      "source_digest": "914eb668d86cc8cd90b48ee2a556f6ee8a8c14e75a00c79e4a53fcf07062faff",
+      "version": "0.1.2-train-sound",
       "pack": {
-        "file": "wooden-railway-9654b1b2d538021cc6c2545f3f7dd8c9c1a15f71df33e9d1236692117d1f126e.pck",
-        "sha256": "9654b1b2d538021cc6c2545f3f7dd8c9c1a15f71df33e9d1236692117d1f126e",
-        "bytes": 747360
+        "file": "wooden-railway-fd7d1718347e38468a9e2147c4d4724a1883b1e04a6dd5b92ae249771a15c84f.pck",
+        "sha256": "fd7d1718347e38468a9e2147c4d4724a1883b1e04a6dd5b92ae249771a15c84f",
+        "bytes": 1048776
       }
     },
     {
@@ -501,7 +501,7 @@
       }
     },
     {
-      "title": "Creature Chess \u2014 Quickplay",
+      "title": "Creature Chess — Quickplay",
       "category": "Strategy",
       "stage": "Native Creature Chess with set selection and challenge ladder",
       "development_version": "0.6",
@@ -577,7 +577,7 @@
       }
     },
     {
-      "title": "Survivor Dog \u2014 Field Watch",
+      "title": "Survivor Dog — Field Watch",
       "category": "Action",
       "stage": "Playable field, barn, farmhouse, warren and crypt clearing route",
       "development_version": "0.3",
@@ -615,7 +615,7 @@
       }
     },
     {
-      "title": "Hell\u2019s Mouth",
+      "title": "Hell’s Mouth",
       "category": "Strategy",
       "stage": "Native Godot dungeon tabletop with miniatures and dice",
       "development_version": "0.4",
