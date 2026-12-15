@@ -630,7 +630,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:ca535e197754b4f8e180a001a956e6cc9dc10e66e66b58aaf6a2f94055942443",
+      "revision": "workspace:f52336a17207d3c6d90871f54e3f569e62a8df3fcb0241383cb3a900eb0d5ed1",
       "scene": "res://games/hells-mouth-prototype/main.tscn",
       "settings": "res://games/hells-mouth-prototype/library_settings.cfg",
       "services": {
@@ -641,14 +641,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "ca535e197754b4f8e180a001a956e6cc9dc10e66e66b58aaf6a2f94055942443"
+        "workspace_sha256": "f52336a17207d3c6d90871f54e3f569e62a8df3fcb0241383cb3a900eb0d5ed1"
       },
-      "source_digest": "ca535e197754b4f8e180a001a956e6cc9dc10e66e66b58aaf6a2f94055942443",
-      "version": "0.1.1-rat-court",
+      "source_digest": "f52336a17207d3c6d90871f54e3f569e62a8df3fcb0241383cb3a900eb0d5ed1",
+      "version": "0.1.2-table-sound",
       "pack": {
-        "file": "hells-mouth-prototype-ceca4757563afe342d867cf3a8f4fd49cd9ecbf70ad49060ad7257551e4c5fa5.pck",
-        "sha256": "ceca4757563afe342d867cf3a8f4fd49cd9ecbf70ad49060ad7257551e4c5fa5",
-        "bytes": 26240492
+        "file": "hells-mouth-prototype-ba538e5e9ad55a1b9f371484ad6cbdb9b8bba55864de673c465453351b40f886.pck",
+        "sha256": "ba538e5e9ad55a1b9f371484ad6cbdb9b8bba55864de673c465453351b40f886",
+        "bytes": 26897716
       }
     },
     {
