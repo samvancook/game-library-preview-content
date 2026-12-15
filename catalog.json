@@ -263,7 +263,7 @@
       "category": "Adventure",
       "stage": "Fetch yards with camera pan and zoom",
       "development_version": "0.7",
-      "revision": "f3d808a4275647e5e7c7cda6bc31201252275c7a",
+      "revision": "workspace:fb52bbf898fdbd42345c618dc3cbc22366d4563dc4db8bed1be3b7d00fe48389",
       "repository": "samvancook/tripp-the-mailman",
       "viewport": [
         1920,
@@ -295,15 +295,16 @@
         "PortfolioController": "res://games/tripp-the-mailman/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
-        "commit": "f3d808a4275647e5e7c7cda6bc31201252275c7a",
-        "dirty": false
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "fb52bbf898fdbd42345c618dc3cbc22366d4563dc4db8bed1be3b7d00fe48389"
       },
-      "source_digest": "f41a7a231027189975587d0b99aae384986245bd9a8996754804b9cd5cc832bf",
-      "version": "0.2.2",
+      "source_digest": "fb52bbf898fdbd42345c618dc3cbc22366d4563dc4db8bed1be3b7d00fe48389",
+      "version": "0.2.3-yard-sound",
       "pack": {
-        "file": "tripp-the-mailman-efbb9645d70572eebb1d98471e90a83214ff42ae705e9d5a8cb72cf744692d00.pck",
-        "sha256": "efbb9645d70572eebb1d98471e90a83214ff42ae705e9d5a8cb72cf744692d00",
-        "bytes": 27679492
+        "file": "tripp-the-mailman-43334310eb9b0572dd1d940d2781d6275a3a7852a4f8d5bef1f7660d436ccdc4.pck",
+        "sha256": "43334310eb9b0572dd1d940d2781d6275a3a7852a4f8d5bef1f7660d436ccdc4",
+        "bytes": 28018620
       }
     },
     {
