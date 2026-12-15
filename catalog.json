@@ -8,7 +8,7 @@
       "category": "Puzzle & Learning",
       "stage": "Playable automatic six-step crab with shiny jewels and visible tracks",
       "development_version": "0.5",
-      "revision": "workspace:8e49bcae7c86b8902ab5ef8ba0790e45a531c2fd95907ab822a4d96e3fee0d2c",
+      "revision": "workspace:1c99a19545f6b05c843283012936e55998fefdea65017fcdd52d78fd2695af77",
       "repository": "samvancook/jeweled-crab",
       "viewport": [
         1280,
@@ -42,14 +42,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "8e49bcae7c86b8902ab5ef8ba0790e45a531c2fd95907ab822a4d96e3fee0d2c"
+        "workspace_sha256": "1c99a19545f6b05c843283012936e55998fefdea65017fcdd52d78fd2695af77"
       },
-      "source_digest": "8e49bcae7c86b8902ab5ef8ba0790e45a531c2fd95907ab822a4d96e3fee0d2c",
-      "version": "0.1.11-claws-header",
+      "source_digest": "1c99a19545f6b05c843283012936e55998fefdea65017fcdd52d78fd2695af77",
+      "version": "0.1.12-reef-sound",
       "pack": {
-        "file": "claw-some-00788d777341a17890f4c2740f5651071c898b270ad1e2d36dcc58a2ab8402b6.pck",
-        "bytes": 10024988,
-        "sha256": "00788d777341a17890f4c2740f5651071c898b270ad1e2d36dcc58a2ab8402b6"
+        "file": "claw-some-6ba05eba9cc64298f240118412d823e85978cde71bda622db1da199b4a3957a0.pck",
+        "sha256": "6ba05eba9cc64298f240118412d823e85978cde71bda622db1da199b4a3957a0",
+        "bytes": 10088828
       }
     },
     {
@@ -500,7 +500,7 @@
       }
     },
     {
-      "title": "Creature Chess \u2014 Quickplay",
+      "title": "Creature Chess — Quickplay",
       "category": "Strategy",
       "stage": "Native Creature Chess with set selection and challenge ladder",
       "development_version": "0.6",
@@ -576,7 +576,7 @@
       }
     },
     {
-      "title": "Survivor Dog \u2014 Field Watch",
+      "title": "Survivor Dog — Field Watch",
       "category": "Action",
       "stage": "Playable field, barn, farmhouse, warren and crypt clearing route",
       "development_version": "0.3",
@@ -614,7 +614,7 @@
       }
     },
     {
-      "title": "Hell\u2019s Mouth",
+      "title": "Hell’s Mouth",
       "category": "Strategy",
       "stage": "Native Godot dungeon tabletop with miniatures and dice",
       "development_version": "0.4",
