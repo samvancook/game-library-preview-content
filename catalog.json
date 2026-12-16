@@ -284,7 +284,7 @@
       "cover": "assets/yard_background.png",
       "short_goal": "Throw treats, guide a real leash wrap, and trip Tripp across 20 Fetch yards.",
       "accent": "a6e5a9",
-      "revision": "workspace:af7449b3087dacb80de4fb9b0f213154de1ce50d9ff7c78cc258c4dd0ad489fb",
+      "revision": "workspace:d767437b733d8dfd9c53294b4b8860661d445140b890cd5f9c73a86ddc929741",
       "scene": "res://games/tripp-the-mailman/presentation/entrance.tscn",
       "settings": "res://games/tripp-the-mailman/library_settings.cfg",
       "services": {
@@ -297,14 +297,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "af7449b3087dacb80de4fb9b0f213154de1ce50d9ff7c78cc258c4dd0ad489fb"
+        "workspace_sha256": "d767437b733d8dfd9c53294b4b8860661d445140b890cd5f9c73a86ddc929741"
       },
-      "source_digest": "af7449b3087dacb80de4fb9b0f213154de1ce50d9ff7c78cc258c4dd0ad489fb",
-      "version": "0.2.5-fetch-audio",
+      "source_digest": "d767437b733d8dfd9c53294b4b8860661d445140b890cd5f9c73a86ddc929741",
+      "version": "0.2.6-deck-hud",
       "pack": {
-        "file": "tripp-the-mailman-2c1aab872d40089ffafe0eb174a1f4f2880db1cecf165a32b63d7745f9ec5766.pck",
-        "sha256": "2c1aab872d40089ffafe0eb174a1f4f2880db1cecf165a32b63d7745f9ec5766",
-        "bytes": 28578848
+        "file": "tripp-the-mailman-9e7329977b9993e4a13b10fcf9c0592ba999595d7a7453d181b6a70c725229a4.pck",
+        "sha256": "9e7329977b9993e4a13b10fcf9c0592ba999595d7a7453d181b6a70c725229a4",
+        "bytes": 28578912
       },
       "independent_audio": true
     },
