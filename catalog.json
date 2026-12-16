@@ -213,7 +213,7 @@
       "category": "Driving & Sports",
       "stage": "Playable Moon Block driving prototype",
       "development_version": "0.4",
-      "revision": "workspace:e98b6e7e42f0d544cf076f16e6a8fa343eae3dc256fdfe3a2f86fa4a90968917",
+      "revision": "workspace:9ecc280ac9e8bac925cf7fca52e705f34ea98d1aaadf2a618df51dcbd1db7ba7",
       "repository": "samvancook/zombie-cab-driver",
       "viewport": [
         1920,
@@ -247,14 +247,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "e98b6e7e42f0d544cf076f16e6a8fa343eae3dc256fdfe3a2f86fa4a90968917"
+        "workspace_sha256": "9ecc280ac9e8bac925cf7fca52e705f34ea98d1aaadf2a618df51dcbd1db7ba7"
       },
-      "source_digest": "e98b6e7e42f0d544cf076f16e6a8fa343eae3dc256fdfe3a2f86fa4a90968917",
-      "version": "0.2.1-deck-hud",
+      "source_digest": "9ecc280ac9e8bac925cf7fca52e705f34ea98d1aaadf2a618df51dcbd1db7ba7",
+      "version": "0.2.2-layout",
       "pack": {
-        "file": "zombie-cab-driver-16a9759ced8eb07b10fac6ed6142054c0d0b91b31f8479eef4df003fbaa255be.pck",
-        "sha256": "16a9759ced8eb07b10fac6ed6142054c0d0b91b31f8479eef4df003fbaa255be",
-        "bytes": 20640500
+        "file": "zombie-cab-driver-c4812c128d1e9f94483c583e2d4bd3429a6651cec6395c0d444ba85d151f55ae.pck",
+        "sha256": "c4812c128d1e9f94483c583e2d4bd3429a6651cec6395c0d444ba85d151f55ae",
+        "bytes": 20648196
       }
     },
     {
