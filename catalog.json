@@ -1124,6 +1124,72 @@
         "sha256": "2cae4f1502dc27563fd5e1c41bd851d238c6bcfb43d2fc736431c66f36b7e7b9",
         "bytes": 55023092
       }
+    },
+    {
+      "title": "Last Berth",
+      "category": "Adventure",
+      "stage": "Two watches at an orbital colony",
+      "development_version": "second-watch",
+      "viewport": [
+        1600,
+        1000
+      ],
+      "play_scene": "res://games/last-berth/main.tscn",
+      "short_goal": "Keep a promise, dock the relief tug and decide who gets the last berth.",
+      "accent": "ebbd6a",
+      "cover": "assets/art/orbital-colony.png",
+      "independent_audio": true,
+      "id": "last-berth",
+      "audio_pass": {},
+      "revision": "workspace:b54d293056b8f83cf0aae7d79ce17166456f4e70b1df762701f5e930255bf740",
+      "scene": "res://games/last-berth/main.tscn",
+      "settings": "res://games/last-berth/library_settings.cfg",
+      "services": {},
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "b54d293056b8f83cf0aae7d79ce17166456f4e70b1df762701f5e930255bf740"
+      },
+      "source_digest": "b54d293056b8f83cf0aae7d79ce17166456f4e70b1df762701f5e930255bf740",
+      "version": "0.1.0-second-watch",
+      "pack": {
+        "file": "last-berth-54c964f720622a2c384dbb7bf37dca58a923ef5893c62aa2362fecff18115ed6.pck",
+        "sha256": "54c964f720622a2c384dbb7bf37dca58a923ef5893c62aa2362fecff18115ed6",
+        "bytes": 2230016
+      }
+    },
+    {
+      "title": "Faultline House",
+      "category": "Action",
+      "stage": "Mansion, rescue operations and Afterimage patrol",
+      "development_version": "afterimage",
+      "viewport": [
+        1600,
+        1000
+      ],
+      "play_scene": "res://games/faultline-house/main.tscn",
+      "short_goal": "Choose two trainees, rescue survivors and build your team.",
+      "accent": "e7ad8e",
+      "cover": "assets/art/home-city-atlas.png",
+      "independent_audio": true,
+      "id": "faultline-house",
+      "audio_pass": {},
+      "revision": "workspace:9427c9aab915d0683ff213d1c0eec0b3f77b6d9ed2136bef240d7b713c8a6480",
+      "scene": "res://games/faultline-house/main.tscn",
+      "settings": "res://games/faultline-house/library_settings.cfg",
+      "services": {},
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "9427c9aab915d0683ff213d1c0eec0b3f77b6d9ed2136bef240d7b713c8a6480"
+      },
+      "source_digest": "9427c9aab915d0683ff213d1c0eec0b3f77b6d9ed2136bef240d7b713c8a6480",
+      "version": "0.1.0-afterimage",
+      "pack": {
+        "file": "faultline-house-8a2b72f67790b3bf7b589cf6242d06db4396e60cda5d9bf8af8092d566304e7a.pck",
+        "sha256": "8a2b72f67790b3bf7b589cf6242d06db4396e60cda5d9bf8af8092d566304e7a",
+        "bytes": 2557084
+      }
     }
   ],
   "launcher": {
