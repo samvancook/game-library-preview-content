@@ -442,7 +442,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:f098fda132b33fa0dc1067a9825c47aa3ef93fca313c6377010ea6aea46bc9ab",
+      "revision": "workspace:a7baa7f15b4815463b25a8680ef614020a8a208da06f8b8b6f653c7407c7726a",
       "scene": "res://games/duneline/main.tscn",
       "settings": "res://games/duneline/library_settings.cfg",
       "services": {
@@ -456,14 +456,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "f098fda132b33fa0dc1067a9825c47aa3ef93fca313c6377010ea6aea46bc9ab"
+        "workspace_sha256": "a7baa7f15b4815463b25a8680ef614020a8a208da06f8b8b6f653c7407c7726a"
       },
-      "source_digest": "f098fda132b33fa0dc1067a9825c47aa3ef93fca313c6377010ea6aea46bc9ab",
-      "version": "0.1.6-memory-echo",
+      "source_digest": "a7baa7f15b4815463b25a8680ef614020a8a208da06f8b8b6f653c7407c7726a",
+      "version": "0.1.7-supper-board",
       "pack": {
-        "file": "duneline-9d372d0c9f058d5defbf7d90372e49e19e9f6de6ebe65c7f22a8c6e6d20eefec.pck",
-        "sha256": "9d372d0c9f058d5defbf7d90372e49e19e9f6de6ebe65c7f22a8c6e6d20eefec",
-        "bytes": 14112752
+        "file": "duneline-625c66a560672c57fb48faf5525c43d8e5e28558c6b2b07c222fb2eb7cfb4ace.pck",
+        "sha256": "625c66a560672c57fb48faf5525c43d8e5e28558c6b2b07c222fb2eb7cfb4ace",
+        "bytes": 14116432
       }
     },
     {
