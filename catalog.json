@@ -983,7 +983,7 @@
       "id": "under-the-yard",
       "audio_pass": {},
       "independent_audio": true,
-      "revision": "workspace:5c72ac0a5a2252377cb04a3a79597fbd98fe1e89dbd95fbf59936bb4a6acc052",
+      "revision": "workspace:6250aebc06d5f289b125b948375a3165d1022f0310d1275d64b6bbcc09919e11",
       "scene": "res://games/under-the-yard/main.tscn",
       "settings": "res://games/under-the-yard/library_settings.cfg",
       "services": {
@@ -997,14 +997,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "5c72ac0a5a2252377cb04a3a79597fbd98fe1e89dbd95fbf59936bb4a6acc052"
+        "workspace_sha256": "6250aebc06d5f289b125b948375a3165d1022f0310d1275d64b6bbcc09919e11"
       },
-      "source_digest": "5c72ac0a5a2252377cb04a3a79597fbd98fe1e89dbd95fbf59936bb4a6acc052",
-      "version": "0.1.0-colony",
+      "source_digest": "6250aebc06d5f289b125b948375a3165d1022f0310d1275d64b6bbcc09919e11",
+      "version": "0.1.1-raid-watch-audio",
       "pack": {
-        "file": "under-the-yard-fd25cca9fe686e0b02f4b8e5b7532bed6c794861dc639886af6c6c2d3b8a4ad7.pck",
-        "sha256": "fd25cca9fe686e0b02f4b8e5b7532bed6c794861dc639886af6c6c2d3b8a4ad7",
-        "bytes": 1383372
+        "file": "under-the-yard-f4a41833e56713691384877ff8826554317e5205574bef50d689f0914c26cd9a.pck",
+        "sha256": "f4a41833e56713691384877ff8826554317e5205574bef50d689f0914c26cd9a",
+        "bytes": 3550240
       }
     },
     {
