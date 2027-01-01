@@ -943,7 +943,7 @@
       "id": "living-planet",
       "audio_pass": {},
       "independent_audio": true,
-      "revision": "workspace:bd7e4b48b270e2ea57400150a5df7170eafc1c258f7689d38327165bcfc09a97",
+      "revision": "workspace:8bcb4dfe955b6ce9fc210173c352cd71a69e88ec9f4401ac33306a29f1b2b74f",
       "scene": "res://games/living-planet/main.tscn",
       "settings": "res://games/living-planet/library_settings.cfg",
       "services": {
@@ -957,14 +957,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "bd7e4b48b270e2ea57400150a5df7170eafc1c258f7689d38327165bcfc09a97"
+        "workspace_sha256": "8bcb4dfe955b6ce9fc210173c352cd71a69e88ec9f4401ac33306a29f1b2b74f"
       },
-      "source_digest": "bd7e4b48b270e2ea57400150a5df7170eafc1c258f7689d38327165bcfc09a97",
-      "version": "0.1.0-watershed",
+      "source_digest": "8bcb4dfe955b6ce9fc210173c352cd71a69e88ec9f4401ac33306a29f1b2b74f",
+      "version": "0.1.1-spring-rescue-audio",
       "pack": {
-        "file": "living-planet-a299b091ad5064bb32434e403f544c2192a168c2e3ba37525dc0e8e499060970.pck",
-        "sha256": "a299b091ad5064bb32434e403f544c2192a168c2e3ba37525dc0e8e499060970",
-        "bytes": 1770460
+        "file": "living-planet-4b7c252dc2b5efa7c2506131327e5178ae0baa9604afb72db9302e628165742b.pck",
+        "sha256": "4b7c252dc2b5efa7c2506131327e5178ae0baa9604afb72db9302e628165742b",
+        "bytes": 4187796
       }
     },
     {
