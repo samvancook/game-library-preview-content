@@ -635,7 +635,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:ade757571cbee74828506efe7c32e422821300d0d4338ae2ce1cb0d295040fe1",
+      "revision": "workspace:e36b426a900d3ec5d77ffe0ac2007bda5d49db00e0b89bc55e673aba83247150",
       "scene": "res://games/hells-mouth-prototype/main.tscn",
       "settings": "res://games/hells-mouth-prototype/library_settings.cfg",
       "services": {
@@ -646,14 +646,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "ade757571cbee74828506efe7c32e422821300d0d4338ae2ce1cb0d295040fe1"
+        "workspace_sha256": "e36b426a900d3ec5d77ffe0ac2007bda5d49db00e0b89bc55e673aba83247150"
       },
-      "source_digest": "ade757571cbee74828506efe7c32e422821300d0d4338ae2ce1cb0d295040fe1",
-      "version": "0.1.5-warren-audio",
+      "source_digest": "e36b426a900d3ec5d77ffe0ac2007bda5d49db00e0b89bc55e673aba83247150",
+      "version": "0.1.6-danse-macabre",
       "pack": {
-        "file": "hells-mouth-prototype-05af18fc0bdefb1df6a5c60e755a70d2949c1dfc8a18c17ead8d023bc47df101.pck",
-        "sha256": "05af18fc0bdefb1df6a5c60e755a70d2949c1dfc8a18c17ead8d023bc47df101",
-        "bytes": 29247580
+        "file": "hells-mouth-prototype-9ccca781135eef5827fd6a114c2fd678ef9580c6c1798d631d1b4f7c1ff41ac3.pck",
+        "sha256": "9ccca781135eef5827fd6a114c2fd678ef9580c6c1798d631d1b4f7c1ff41ac3",
+        "bytes": 30295148
       }
     },
     {
