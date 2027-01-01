@@ -830,21 +830,21 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:23c817556d6ecb326f6c9badd74bdbdbbd211dfaae989d4fc099ffbd82e6a690",
+      "revision": "workspace:4080076e5096ba6d72e4b117633250a214e3ebc10dd92fef0f26ad1a3c3e2e77",
       "scene": "res://games/aces-and-eights/main.tscn",
       "settings": "res://games/aces-and-eights/library_settings.cfg",
       "services": {},
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "23c817556d6ecb326f6c9badd74bdbdbbd211dfaae989d4fc099ffbd82e6a690"
+        "workspace_sha256": "4080076e5096ba6d72e4b117633250a214e3ebc10dd92fef0f26ad1a3c3e2e77"
       },
-      "source_digest": "23c817556d6ecb326f6c9badd74bdbdbbd211dfaae989d4fc099ffbd82e6a690",
-      "version": "0.1.11-read-the-room",
+      "source_digest": "4080076e5096ba6d72e4b117633250a214e3ebc10dd92fef0f26ad1a3c3e2e77",
+      "version": "0.1.12-house-plans",
       "pack": {
-        "file": "aces-and-eights-fa0047c7f2ec4d6b30756b19f8b973ada1a781e1ca0b8b938c381f25926d8447.pck",
-        "sha256": "fa0047c7f2ec4d6b30756b19f8b973ada1a781e1ca0b8b938c381f25926d8447",
-        "bytes": 1559776
+        "file": "aces-and-eights-fc8707ca47ee491c09aed4000a56b4d5172c2bd839b04c4914d51ef24eea50f9.pck",
+        "sha256": "fc8707ca47ee491c09aed4000a56b4d5172c2bd839b04c4914d51ef24eea50f9",
+        "bytes": 1564000
       }
     },
     {
