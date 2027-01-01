@@ -1424,6 +1424,250 @@
         "sha256": "a945fbe45c37f36d93699449f7d892f75edd03f33de5ec57fbb3bf2f2bdc2a5a",
         "bytes": 3060808
       }
+    },
+    {
+      "title": "Wordzit",
+      "category": "Puzzle & Learning",
+      "stage": "Turn bubble clusters and clear words.",
+      "development_version": "clusters",
+      "viewport": [
+        3840,
+        2160
+      ],
+      "play_scene": "res://games/wordzit/scenes/main.tscn",
+      "short_goal": "Turn bubble clusters and clear words.",
+      "accent": "8fd5cc",
+      "cover": "assets/vendor/portfolio-starters/0.1.0/exports/wordzit_bubbles.png",
+      "independent_audio": true,
+      "id": "wordzit",
+      "audio_pass": {},
+      "revision": "workspace:81a248af7f0a15b81434a935a3521765a674a90c9f44131b3b352cf22c7d2f94",
+      "scene": "res://games/wordzit/presentation/entrance.tscn",
+      "settings": "res://games/wordzit/library_settings.cfg",
+      "services": {
+        "PortfolioControls": "res://games/wordzit/addons/portfolio_controls/guide.gd",
+        "PortfolioBriefing": "res://games/wordzit/addons/portfolio_briefing/briefing.gd",
+        "PortfolioDisplay": "res://games/wordzit/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioMusic": "res://games/wordzit/scripts/portfolio_music.gd",
+        "PortfolioController": "res://games/wordzit/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "81a248af7f0a15b81434a935a3521765a674a90c9f44131b3b352cf22c7d2f94"
+      },
+      "source_digest": "81a248af7f0a15b81434a935a3521765a674a90c9f44131b3b352cf22c7d2f94",
+      "version": "0.1.1-clusters",
+      "pack": {
+        "file": "wordzit-29c0ab08765fb3fc9f2e4ffe9690599d3ad0b62f3056ec3c2a24ae37406e9262.pck",
+        "sha256": "29c0ab08765fb3fc9f2e4ffe9690599d3ad0b62f3056ec3c2a24ae37406e9262",
+        "bytes": 2099240
+      }
+    },
+    {
+      "title": "Solar Survivor",
+      "category": "Adventure",
+      "stage": "Power the treehouse and keep the shelter running.",
+      "development_version": "shelter",
+      "viewport": [
+        3840,
+        2160
+      ],
+      "play_scene": "res://games/solar-survivor/scenes/main.tscn",
+      "short_goal": "Power the treehouse and keep the shelter running.",
+      "accent": "8fd5cc",
+      "cover": "assets/vendor/solar-tree-workshop/0.1.0/exports/world.png",
+      "independent_audio": true,
+      "id": "solar-survivor",
+      "audio_pass": {},
+      "revision": "workspace:0691d55d3ed603b0680976ce547a29ab708e4b795b4f3a3bd4a4c97c318386e2",
+      "scene": "res://games/solar-survivor/scenes/edition_picker.tscn",
+      "settings": "res://games/solar-survivor/library_settings.cfg",
+      "services": {
+        "PortfolioPause": "res://games/solar-survivor/addons/portfolio_session/session.gd",
+        "PortfolioControls": "res://games/solar-survivor/addons/portfolio_controls/guide.gd",
+        "PortfolioBriefing": "res://games/solar-survivor/addons/portfolio_briefing/briefing.gd",
+        "PortfolioDisplay": "res://games/solar-survivor/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "GameplaySfx": "res://games/solar-survivor/scripts/gameplay_sfx.gd",
+        "PortfolioMusic": "res://games/solar-survivor/scripts/portfolio_music.gd",
+        "PortfolioController": "res://games/solar-survivor/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "0691d55d3ed603b0680976ce547a29ab708e4b795b4f3a3bd4a4c97c318386e2"
+      },
+      "source_digest": "0691d55d3ed603b0680976ce547a29ab708e4b795b4f3a3bd4a4c97c318386e2",
+      "version": "0.1.0-shelter",
+      "pack": {
+        "file": "solar-survivor-845acdc8aa309975811af4913d3370a3c65ce3980b976cd21de36ce53486c1f1.pck",
+        "sha256": "845acdc8aa309975811af4913d3370a3c65ce3980b976cd21de36ce53486c1f1",
+        "bytes": 6560800
+      }
+    },
+    {
+      "title": "Alley Fighter",
+      "category": "Strategy",
+      "stage": "Win card battles on the streets.",
+      "development_version": "cards",
+      "viewport": [
+        3840,
+        2160
+      ],
+      "play_scene": "res://games/alley-fighter/scenes/main.tscn",
+      "short_goal": "Win card battles on the streets.",
+      "accent": "8fd5cc",
+      "cover": "presentation/playfield-v2.jpg",
+      "independent_audio": true,
+      "id": "alley-fighter",
+      "audio_pass": {},
+      "revision": "workspace:23d4da4ff82f4d04860a6590703fca418ead5b1c8392305a725e333af392b4f2",
+      "scene": "res://games/alley-fighter/scenes/edition_picker.tscn",
+      "settings": "res://games/alley-fighter/library_settings.cfg",
+      "services": {
+        "PortfolioPause": "res://games/alley-fighter/addons/portfolio_session/session.gd",
+        "PortfolioControls": "res://games/alley-fighter/addons/portfolio_controls/guide.gd",
+        "PortfolioBriefing": "res://games/alley-fighter/addons/portfolio_briefing/briefing.gd",
+        "PortfolioDisplay": "res://games/alley-fighter/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "GameplaySfx": "res://games/alley-fighter/scripts/gameplay_sfx.gd",
+        "PortfolioMusic": "res://games/alley-fighter/scripts/portfolio_music.gd",
+        "PortfolioController": "res://games/alley-fighter/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "23d4da4ff82f4d04860a6590703fca418ead5b1c8392305a725e333af392b4f2"
+      },
+      "source_digest": "23d4da4ff82f4d04860a6590703fca418ead5b1c8392305a725e333af392b4f2",
+      "version": "0.1.0-cards",
+      "pack": {
+        "file": "alley-fighter-dbf498519b5098741a56ed8fb45b17ad069958aa86119c30ceb9c95694f5ba78.pck",
+        "sha256": "dbf498519b5098741a56ed8fb45b17ad069958aa86119c30ceb9c95694f5ba78",
+        "bytes": 15952932
+      }
+    },
+    {
+      "title": "Terminal Fantasy 1",
+      "category": "Adventure",
+      "stage": "Prepare your party and survive the expedition.",
+      "development_version": "expedition",
+      "viewport": [
+        3840,
+        2160
+      ],
+      "play_scene": "res://games/terminal-fantasy-1/scenes/main.tscn",
+      "short_goal": "Prepare your party and survive the expedition.",
+      "accent": "8fd5cc",
+      "cover": "presentation/playfield-v2.jpg",
+      "independent_audio": true,
+      "id": "terminal-fantasy-1",
+      "audio_pass": {},
+      "revision": "workspace:e6a02c8c3fe93684c21f776389f54ce77cc6d2a59f4897e76ee59c2b0096a272",
+      "scene": "res://games/terminal-fantasy-1/presentation/entrance.tscn",
+      "settings": "res://games/terminal-fantasy-1/library_settings.cfg",
+      "services": {
+        "PortfolioPause": "res://games/terminal-fantasy-1/addons/portfolio_session/session.gd",
+        "PortfolioControls": "res://games/terminal-fantasy-1/addons/portfolio_controls/guide.gd",
+        "PortfolioBriefing": "res://games/terminal-fantasy-1/addons/portfolio_briefing/briefing.gd",
+        "PortfolioDisplay": "res://games/terminal-fantasy-1/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "GameplaySfx": "res://games/terminal-fantasy-1/scripts/gameplay_sfx.gd",
+        "PortfolioMusic": "res://games/terminal-fantasy-1/scripts/portfolio_music.gd",
+        "PortfolioController": "res://games/terminal-fantasy-1/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "e6a02c8c3fe93684c21f776389f54ce77cc6d2a59f4897e76ee59c2b0096a272"
+      },
+      "source_digest": "e6a02c8c3fe93684c21f776389f54ce77cc6d2a59f4897e76ee59c2b0096a272",
+      "version": "0.1.0-expedition",
+      "pack": {
+        "file": "terminal-fantasy-1-fc360a0b5ad388e9db4be536b93d55727666b1bdfdf0f9c84abbc41b7c324fd8.pck",
+        "sha256": "fc360a0b5ad388e9db4be536b93d55727666b1bdfdf0f9c84abbc41b7c324fd8",
+        "bytes": 13120160
+      }
+    },
+    {
+      "title": "7 Generation Army",
+      "category": "Strategy",
+      "stage": "Raise an army over seven generations.",
+      "development_version": "lineage",
+      "viewport": [
+        3840,
+        2160
+      ],
+      "play_scene": "res://games/7-generation-army/scenes/main.tscn",
+      "short_goal": "Raise an army over seven generations.",
+      "accent": "8fd5cc",
+      "cover": "presentation/playfield-v2.jpg",
+      "independent_audio": true,
+      "id": "7-generation-army",
+      "audio_pass": {},
+      "revision": "workspace:3fa56ea924cf5051fad54f69a908149e89837d152b785d141bfbcae82364f8b2",
+      "scene": "res://games/7-generation-army/presentation/entrance.tscn",
+      "settings": "res://games/7-generation-army/library_settings.cfg",
+      "services": {
+        "PortfolioPause": "res://games/7-generation-army/addons/portfolio_session/session.gd",
+        "PortfolioControls": "res://games/7-generation-army/addons/portfolio_controls/guide.gd",
+        "PortfolioBriefing": "res://games/7-generation-army/addons/portfolio_briefing/briefing.gd",
+        "PortfolioDisplay": "res://games/7-generation-army/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "GameplaySfx": "res://games/7-generation-army/scripts/gameplay_sfx.gd",
+        "PortfolioMusic": "res://games/7-generation-army/scripts/portfolio_music.gd",
+        "PortfolioController": "res://games/7-generation-army/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "3fa56ea924cf5051fad54f69a908149e89837d152b785d141bfbcae82364f8b2"
+      },
+      "source_digest": "3fa56ea924cf5051fad54f69a908149e89837d152b785d141bfbcae82364f8b2",
+      "version": "0.1.0-lineage",
+      "pack": {
+        "file": "7-generation-army-10658d59513d8c6f74b0dc1b3ea431e1dbdf589b2fe750316fb19ee6cd83d6d9.pck",
+        "sha256": "10658d59513d8c6f74b0dc1b3ea431e1dbdf589b2fe750316fb19ee6cd83d6d9",
+        "bytes": 10724916
+      }
+    },
+    {
+      "title": "The Orgeon Rail",
+      "category": "Adventure",
+      "stage": "Guide your train east and survive the journey.",
+      "development_version": "eastbound",
+      "viewport": [
+        3840,
+        2160
+      ],
+      "play_scene": "res://games/the-orgeon-rail/scenes/main.tscn",
+      "short_goal": "Guide your train east and survive the journey.",
+      "accent": "8fd5cc",
+      "cover": "presentation/playfield-v2.jpg",
+      "independent_audio": true,
+      "id": "the-orgeon-rail",
+      "audio_pass": {},
+      "revision": "workspace:d0518137a00d9eddf1eb84fa3fa60803c730b5b8724adedb795d0f9ca4dae75a",
+      "scene": "res://games/the-orgeon-rail/scenes/edition_picker.tscn",
+      "settings": "res://games/the-orgeon-rail/library_settings.cfg",
+      "services": {
+        "PortfolioPause": "res://games/the-orgeon-rail/addons/portfolio_session/session.gd",
+        "PortfolioControls": "res://games/the-orgeon-rail/addons/portfolio_controls/guide.gd",
+        "PortfolioBriefing": "res://games/the-orgeon-rail/addons/portfolio_briefing/briefing.gd",
+        "PortfolioDisplay": "res://games/the-orgeon-rail/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "GameplaySfx": "res://games/the-orgeon-rail/scripts/gameplay_sfx.gd",
+        "PortfolioMusic": "res://games/the-orgeon-rail/scripts/portfolio_music.gd",
+        "PortfolioController": "res://games/the-orgeon-rail/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "d0518137a00d9eddf1eb84fa3fa60803c730b5b8724adedb795d0f9ca4dae75a"
+      },
+      "source_digest": "d0518137a00d9eddf1eb84fa3fa60803c730b5b8724adedb795d0f9ca4dae75a",
+      "version": "0.1.0-eastbound",
+      "pack": {
+        "file": "the-orgeon-rail-ca86e741623bbd6b12c11c08f1c7776a22f30f09e6f44e0b149c0dc5fa883c23.pck",
+        "sha256": "ca86e741623bbd6b12c11c08f1c7776a22f30f09e6f44e0b149c0dc5fa883c23",
+        "bytes": 11558884
+      }
     }
   ],
   "launcher": {
