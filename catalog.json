@@ -844,6 +844,46 @@
         "sha256": "149ea81750571e2616816b7acb5cbe138fa1fd5a6455a807bf915438b916be73",
         "bytes": 234992
       }
+    },
+    {
+      "title": "Trajectory Invaders",
+      "category": "Arcade",
+      "stage": "Ten waves and four playable modes",
+      "development_version": "0.1",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "play_scene": "res://games/trajectory-invaders/mode_picker.tscn",
+      "short_goal": "Defend the base, explore the solar system or try an orbital intercept.",
+      "accent": "a1e4d1",
+      "cover": "assets/vendor/trajectory-moonline/0.1.0/exports/moonline.png",
+      "id": "trajectory-invaders",
+      "audio_pass": {},
+      "independent_audio": true,
+      "revision": "workspace:2419dd983bf5bab8e77451d90cdfaa15fcb3375794563a651896092e222090ab",
+      "scene": "res://games/trajectory-invaders/mode_picker.tscn",
+      "settings": "res://games/trajectory-invaders/library_settings.cfg",
+      "services": {
+        "PortfolioMusic": "res://games/trajectory-invaders/scripts/portfolio_music.gd",
+        "PortfolioControls": "res://games/trajectory-invaders/addons/portfolio_controls/guide.gd",
+        "PortfolioDisplay": "res://games/trajectory-invaders/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "GameplaySfx": "res://games/trajectory-invaders/scripts/gameplay_sfx.gd",
+        "PortfolioBriefing": "res://games/trajectory-invaders/addons/portfolio_briefing/briefing.gd",
+        "PortfolioController": "res://games/trajectory-invaders/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "2419dd983bf5bab8e77451d90cdfaa15fcb3375794563a651896092e222090ab"
+      },
+      "source_digest": "2419dd983bf5bab8e77451d90cdfaa15fcb3375794563a651896092e222090ab",
+      "version": "0.1.0-four-modes",
+      "pack": {
+        "file": "trajectory-invaders-3c28f36d12b4470bbfda148293e3afe8a467f6105f543911764ea1b8219dcaec.pck",
+        "sha256": "3c28f36d12b4470bbfda148293e3afe8a467f6105f543911764ea1b8219dcaec",
+        "bytes": 4132032
+      }
     }
   ],
   "launcher": {
