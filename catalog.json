@@ -1141,21 +1141,21 @@
       "independent_audio": true,
       "id": "last-berth",
       "audio_pass": {},
-      "revision": "workspace:68082f22b2a67c638b7746829aa937d8a74a6cb1fb0efe2c7688085af89d74f5",
+      "revision": "workspace:f107ce52a1027d11aa761bd7488fe4a2d83523044b87f347d60682202e566035",
       "scene": "res://games/last-berth/main.tscn",
       "settings": "res://games/last-berth/library_settings.cfg",
       "services": {},
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "68082f22b2a67c638b7746829aa937d8a74a6cb1fb0efe2c7688085af89d74f5"
+        "workspace_sha256": "f107ce52a1027d11aa761bd7488fe4a2d83523044b87f347d60682202e566035"
       },
-      "source_digest": "68082f22b2a67c638b7746829aa937d8a74a6cb1fb0efe2c7688085af89d74f5",
-      "version": "0.1.3-long-eclipse",
+      "source_digest": "f107ce52a1027d11aa761bd7488fe4a2d83523044b87f347d60682202e566035",
+      "version": "0.1.4-dawn-charter",
       "pack": {
-        "file": "last-berth-041721560dde785e1355b85ded20486bf2d1012591b8d9f6066c48f142559a10.pck",
-        "sha256": "041721560dde785e1355b85ded20486bf2d1012591b8d9f6066c48f142559a10",
-        "bytes": 4815916
+        "file": "last-berth-565dc31166f0dd651585ba256b4c0ca60f014c49cd93c9477a8a03f36aa2505b.pck",
+        "sha256": "565dc31166f0dd651585ba256b4c0ca60f014c49cd93c9477a8a03f36aa2505b",
+        "bytes": 4822988
       }
     },
     {
