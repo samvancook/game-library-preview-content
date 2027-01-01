@@ -1023,7 +1023,7 @@
       "id": "monster-truck-crush",
       "audio_pass": {},
       "independent_audio": true,
-      "revision": "workspace:7353b6c62a22ce5d0d48e44bc652a377606f8eef845adcea4c7619030dcab50c",
+      "revision": "workspace:42c8cf0d4c8cdd14ce4b20dbde0c3a76652e5a03679cd24282ad9aa2fb3a36da",
       "scene": "res://games/monster-truck-crush/main.tscn",
       "settings": "res://games/monster-truck-crush/library_settings.cfg",
       "services": {
@@ -1037,14 +1037,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "7353b6c62a22ce5d0d48e44bc652a377606f8eef845adcea4c7619030dcab50c"
+        "workspace_sha256": "42c8cf0d4c8cdd14ce4b20dbde0c3a76652e5a03679cd24282ad9aa2fb3a36da"
       },
-      "source_digest": "7353b6c62a22ce5d0d48e44bc652a377606f8eef845adcea4c7619030dcab50c",
-      "version": "0.1.0-circuits",
+      "source_digest": "42c8cf0d4c8cdd14ce4b20dbde0c3a76652e5a03679cd24282ad9aa2fb3a36da",
+      "version": "0.1.1-garage-audio",
       "pack": {
-        "file": "monster-truck-crush-e4a00699e22a57fdefca7ab6a719d8f97b2913379445d17ab8a335ecae79af2c.pck",
-        "sha256": "e4a00699e22a57fdefca7ab6a719d8f97b2913379445d17ab8a335ecae79af2c",
-        "bytes": 4577208
+        "file": "monster-truck-crush-6c7eb90eb4cd9bf1efaeb8422ba609d4c97ac574009920194d956c4f8f68b66f.pck",
+        "sha256": "6c7eb90eb4cd9bf1efaeb8422ba609d4c97ac574009920194d956c4f8f68b66f",
+        "bytes": 7036864
       }
     },
     {
