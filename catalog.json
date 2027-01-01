@@ -861,7 +861,7 @@
       "id": "trajectory-invaders",
       "audio_pass": {},
       "independent_audio": true,
-      "revision": "workspace:2419dd983bf5bab8e77451d90cdfaa15fcb3375794563a651896092e222090ab",
+      "revision": "workspace:4c376fff9bd8a472770cc9e34c26d91ee691ebb89732a728455deb8a6f829c6b",
       "scene": "res://games/trajectory-invaders/mode_picker.tscn",
       "settings": "res://games/trajectory-invaders/library_settings.cfg",
       "services": {
@@ -875,14 +875,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "2419dd983bf5bab8e77451d90cdfaa15fcb3375794563a651896092e222090ab"
+        "workspace_sha256": "4c376fff9bd8a472770cc9e34c26d91ee691ebb89732a728455deb8a6f829c6b"
       },
-      "source_digest": "2419dd983bf5bab8e77451d90cdfaa15fcb3375794563a651896092e222090ab",
-      "version": "0.1.0-four-modes",
+      "source_digest": "4c376fff9bd8a472770cc9e34c26d91ee691ebb89732a728455deb8a6f829c6b",
+      "version": "0.1.1-studio-audio",
       "pack": {
-        "file": "trajectory-invaders-3c28f36d12b4470bbfda148293e3afe8a467f6105f543911764ea1b8219dcaec.pck",
-        "sha256": "3c28f36d12b4470bbfda148293e3afe8a467f6105f543911764ea1b8219dcaec",
-        "bytes": 4132032
+        "file": "trajectory-invaders-3b27cf78a8eff54fc287a769a876936703009c817dd3e42715bbf62409c401af.pck",
+        "sha256": "3b27cf78a8eff54fc287a769a876936703009c817dd3e42715bbf62409c401af",
+        "bytes": 4867476
       }
     }
   ],
