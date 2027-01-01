@@ -903,7 +903,7 @@
       "id": "range-and-bloodline",
       "audio_pass": {},
       "independent_audio": true,
-      "revision": "workspace:37c3cae36abf54c1d6e18ef43212cb81f0a39905b17a6354c115909834a85df9",
+      "revision": "workspace:ed1ee9a05df66150695c2cb2eead52e7efb037df5350a2ca267b5ba8645ca0b5",
       "scene": "res://games/range-and-bloodline/main.tscn",
       "settings": "res://games/range-and-bloodline/library_settings.cfg",
       "services": {
@@ -917,14 +917,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "37c3cae36abf54c1d6e18ef43212cb81f0a39905b17a6354c115909834a85df9"
+        "workspace_sha256": "ed1ee9a05df66150695c2cb2eead52e7efb037df5350a2ca267b5ba8645ca0b5"
       },
-      "source_digest": "37c3cae36abf54c1d6e18ef43212cb81f0a39905b17a6354c115909834a85df9",
-      "version": "0.1.0-lineage",
+      "source_digest": "ed1ee9a05df66150695c2cb2eead52e7efb037df5350a2ca267b5ba8645ca0b5",
+      "version": "0.1.1-journey-audio",
       "pack": {
-        "file": "range-and-bloodline-63e0acf92fc7da2b3e869c4e4cd70ef551da1b16f194090d57e2044e50249487.pck",
-        "sha256": "63e0acf92fc7da2b3e869c4e4cd70ef551da1b16f194090d57e2044e50249487",
-        "bytes": 3399076
+        "file": "range-and-bloodline-89ca825d3b55c050a8ba4a36709fc39ebe23b03851f96893b65107840d9460bd.pck",
+        "sha256": "89ca825d3b55c050a8ba4a36709fc39ebe23b03851f96893b65107840d9460bd",
+        "bytes": 6376140
       }
     },
     {
