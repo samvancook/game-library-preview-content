@@ -442,7 +442,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:2c871333733c2930cb3557ab5a6dba43fe317f2908203992ab8ab5d90ad0806e",
+      "revision": "3eea793da84bb12ce14d8edb56a33d481e8d3270",
       "scene": "res://games/duneline/main.tscn",
       "settings": "res://games/duneline/library_settings.cfg",
       "services": {
@@ -454,16 +454,15 @@
         "DunelineInterruptions": "res://games/duneline/addons/portfolio_exit/library_interruptions.gd"
       },
       "checkout": {
-        "commit": "",
-        "dirty": true,
-        "workspace_sha256": "2c871333733c2930cb3557ab5a6dba43fe317f2908203992ab8ab5d90ad0806e"
+        "commit": "3eea793da84bb12ce14d8edb56a33d481e8d3270",
+        "dirty": false
       },
-      "source_digest": "2c871333733c2930cb3557ab5a6dba43fe317f2908203992ab8ab5d90ad0806e",
-      "version": "0.1.13-feast",
+      "source_digest": "7239a2aa17053b5ec33479ad341c35e2121141188c6a40c965eed2f134676735",
+      "version": "0.2.0-worm-song",
       "pack": {
-        "file": "duneline-35af55dd82d35a4ccea7fe121d8e13dc502ba260257ffa9f38b891d83e3a6dd3.pck",
-        "sha256": "35af55dd82d35a4ccea7fe121d8e13dc502ba260257ffa9f38b891d83e3a6dd3",
-        "bytes": 14139792
+        "file": "duneline-e8b8577b3964b8f3404bad41822311613bb91cab8b9421af0ab655fa7888cd23.pck",
+        "sha256": "e8b8577b3964b8f3404bad41822311613bb91cab8b9421af0ab655fa7888cd23",
+        "bytes": 17570364
       }
     },
     {
