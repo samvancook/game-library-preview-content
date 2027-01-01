@@ -1190,6 +1190,240 @@
         "sha256": "8a2b72f67790b3bf7b589cf6242d06db4396e60cda5d9bf8af8092d566304e7a",
         "bytes": 2557084
       }
+    },
+    {
+      "title": "Broken Alliance: Hextant",
+      "category": "Adventure",
+      "stage": "Dock, deliver supplies and investigate First Signal.",
+      "development_version": "commission",
+      "viewport": [
+        3840,
+        2160
+      ],
+      "play_scene": "res://games/broken-alliance-hextant/main.tscn",
+      "short_goal": "Dock, deliver supplies and investigate First Signal.",
+      "accent": "8fd5cc",
+      "cover": "addons/prototype_worlds/0.1.0/exports/hextant-space.png",
+      "independent_audio": true,
+      "id": "broken-alliance-hextant",
+      "audio_pass": {},
+      "revision": "workspace:f426d02fdc95fd5b0b42902d5b97a87e04540474618d1877942a5f325f410374",
+      "scene": "res://games/broken-alliance-hextant/main.tscn",
+      "settings": "res://games/broken-alliance-hextant/library_settings.cfg",
+      "services": {
+        "PortfolioDisplay": "res://games/broken-alliance-hextant/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioMusic": "res://games/broken-alliance-hextant/scripts/portfolio_music.gd",
+        "GameplaySfx": "res://games/broken-alliance-hextant/scripts/gameplay_sfx.gd",
+        "PortfolioController": "res://games/broken-alliance-hextant/addons/portfolio_controller/runtime.gd",
+        "PortfolioControls": "res://games/broken-alliance-hextant/addons/portfolio_controls/guide.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "f426d02fdc95fd5b0b42902d5b97a87e04540474618d1877942a5f325f410374"
+      },
+      "source_digest": "f426d02fdc95fd5b0b42902d5b97a87e04540474618d1877942a5f325f410374",
+      "version": "0.1.0-commission",
+      "pack": {
+        "file": "broken-alliance-hextant-eab49d4d78b0925ff70437f03c4ff10b2a25ad9dcdca25dadf404cfba2568ee1.pck",
+        "sha256": "eab49d4d78b0925ff70437f03c4ff10b2a25ad9dcdca25dadf404cfba2568ee1",
+        "bytes": 13367616
+      }
+    },
+    {
+      "title": "Lagrange Invaders",
+      "category": "Action",
+      "stage": "Protect three orbital gateways with carefully aimed shots.",
+      "development_version": "precision",
+      "viewport": [
+        3840,
+        2160
+      ],
+      "play_scene": "res://games/lagrange-invaders/main.tscn",
+      "short_goal": "Protect three orbital gateways with carefully aimed shots.",
+      "accent": "8fd5cc",
+      "cover": "addons/prototype_reuse/0.1.0/hextant-space.png",
+      "independent_audio": true,
+      "id": "lagrange-invaders",
+      "audio_pass": {},
+      "revision": "workspace:488b20f651b796bef50da24f8145ef9befc6a114a2ca4ab6291f806d137e711b",
+      "scene": "res://games/lagrange-invaders/main.tscn",
+      "settings": "res://games/lagrange-invaders/library_settings.cfg",
+      "services": {
+        "PortfolioMusic": "res://games/lagrange-invaders/scripts/portfolio_music.gd",
+        "PortfolioControls": "res://games/lagrange-invaders/addons/portfolio_controls/guide.gd",
+        "PortfolioDisplay": "res://games/lagrange-invaders/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "GameplaySfx": "res://games/lagrange-invaders/scripts/gameplay_sfx.gd",
+        "PortfolioController": "res://games/lagrange-invaders/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "488b20f651b796bef50da24f8145ef9befc6a114a2ca4ab6291f806d137e711b"
+      },
+      "source_digest": "488b20f651b796bef50da24f8145ef9befc6a114a2ca4ab6291f806d137e711b",
+      "version": "0.1.0-precision",
+      "pack": {
+        "file": "lagrange-invaders-86224956a9b98bba7ae146b68aab4cd3738cdae5a6eee34539c92ef5ce38624a.pck",
+        "sha256": "86224956a9b98bba7ae146b68aab4cd3738cdae5a6eee34539c92ef5ce38624a",
+        "bytes": 4799104
+      }
+    },
+    {
+      "title": "Retro Playground",
+      "category": "Arcade",
+      "stage": "Play five activities and switch between them.",
+      "development_version": "five-activities",
+      "viewport": [
+        3840,
+        2160
+      ],
+      "play_scene": "res://games/retro-playground/playground.tscn",
+      "short_goal": "Play five activities and switch between them.",
+      "accent": "8fd5cc",
+      "cover": "presentation/november-26/workshop.png",
+      "independent_audio": true,
+      "id": "retro-playground",
+      "audio_pass": {},
+      "revision": "workspace:326fad85eedeab2aff4d48c2bae9f0ba1fb7d345c6cc29008ea8a42f1e4b1831",
+      "scene": "res://games/retro-playground/playground.tscn",
+      "settings": "res://games/retro-playground/library_settings.cfg",
+      "services": {
+        "PortfolioMusic": "res://games/retro-playground/scripts/portfolio_music.gd",
+        "PortfolioControls": "res://games/retro-playground/addons/portfolio_controls/guide.gd",
+        "PortfolioDisplay": "res://games/retro-playground/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "GameplaySfx": "res://games/retro-playground/scripts/gameplay_sfx.gd",
+        "PortfolioController": "res://games/retro-playground/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "326fad85eedeab2aff4d48c2bae9f0ba1fb7d345c6cc29008ea8a42f1e4b1831"
+      },
+      "source_digest": "326fad85eedeab2aff4d48c2bae9f0ba1fb7d345c6cc29008ea8a42f1e4b1831",
+      "version": "0.1.0-five-activities",
+      "pack": {
+        "file": "retro-playground-51a8591ddd7d3b9abaf0ee6449f782500ae90b120d3c1f7ea85c952f3d1d5fe7.pck",
+        "sha256": "51a8591ddd7d3b9abaf0ee6449f782500ae90b120d3c1f7ea85c952f3d1d5fe7",
+        "bytes": 8587704
+      }
+    },
+    {
+      "title": "Reader Robot",
+      "category": "Learning",
+      "stage": "Read your way through eight shops and unlock stories.",
+      "development_version": "reading-route",
+      "viewport": [
+        3840,
+        2160
+      ],
+      "play_scene": "res://games/reader-robot/main.tscn",
+      "short_goal": "Read your way through eight shops and unlock stories.",
+      "accent": "8fd5cc",
+      "cover": "assets/main-street.png",
+      "independent_audio": true,
+      "id": "reader-robot",
+      "audio_pass": {},
+      "revision": "workspace:9de88d61d0864e2d69f06317c37616e1be286a1123b6a4f5475cea6c8d6d03e9",
+      "scene": "res://games/reader-robot/main.tscn",
+      "settings": "res://games/reader-robot/library_settings.cfg",
+      "services": {
+        "PortfolioMusic": "res://games/reader-robot/scripts/portfolio_music.gd",
+        "PortfolioControls": "res://games/reader-robot/addons/portfolio_controls/guide.gd",
+        "PortfolioDisplay": "res://games/reader-robot/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "GameplaySfx": "res://games/reader-robot/scripts/gameplay_sfx.gd",
+        "PortfolioController": "res://games/reader-robot/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "9de88d61d0864e2d69f06317c37616e1be286a1123b6a4f5475cea6c8d6d03e9"
+      },
+      "source_digest": "9de88d61d0864e2d69f06317c37616e1be286a1123b6a4f5475cea6c8d6d03e9",
+      "version": "0.1.0-reading-route",
+      "pack": {
+        "file": "reader-robot-a0bcdf2894b810d958f583279c39f429bda7cebda91c1d0d789a3cfb8116e0ac.pck",
+        "sha256": "a0bcdf2894b810d958f583279c39f429bda7cebda91c1d0d789a3cfb8116e0ac",
+        "bytes": 7400648
+      }
+    },
+    {
+      "title": "Ranch & Bloodline",
+      "category": "Strategy",
+      "stage": "Preview the next attack and protect the herd for seven turns.",
+      "development_version": "forecasts",
+      "viewport": [
+        3840,
+        2160
+      ],
+      "play_scene": "res://games/ranch-and-bloodline/main.tscn",
+      "short_goal": "Preview the next attack and protect the herd for seven turns.",
+      "accent": "8fd5cc",
+      "cover": "addons/prototype_reuse/0.1.0/territories.png",
+      "independent_audio": true,
+      "id": "ranch-and-bloodline",
+      "audio_pass": {},
+      "revision": "workspace:67a6523ce56a2fba71a655deacce4fdef28bc723e62d4aad6d55df8506cd9da1",
+      "scene": "res://games/ranch-and-bloodline/main.tscn",
+      "settings": "res://games/ranch-and-bloodline/library_settings.cfg",
+      "services": {
+        "PortfolioDisplay": "res://games/ranch-and-bloodline/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioControls": "res://games/ranch-and-bloodline/addons/portfolio_controls/guide.gd",
+        "GameplaySfx": "res://games/ranch-and-bloodline/scripts/gameplay_sfx.gd",
+        "PortfolioMusic": "res://games/ranch-and-bloodline/scripts/portfolio_music.gd",
+        "PortfolioController": "res://games/ranch-and-bloodline/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "67a6523ce56a2fba71a655deacce4fdef28bc723e62d4aad6d55df8506cd9da1"
+      },
+      "source_digest": "67a6523ce56a2fba71a655deacce4fdef28bc723e62d4aad6d55df8506cd9da1",
+      "version": "0.1.0-forecasts",
+      "pack": {
+        "file": "ranch-and-bloodline-9cd504521dad073c1bed1e2c977289fe92d8c152cef5ecf2f4665c3643448263.pck",
+        "sha256": "9cd504521dad073c1bed1e2c977289fe92d8c152cef5ecf2f4665c3643448263",
+        "bytes": 2848924
+      }
+    },
+    {
+      "title": "Rustwater Scrap Derby",
+      "category": "Driving & Sports",
+      "stage": "Outrace five rivals and beat your best lap.",
+      "development_version": "lap-splits",
+      "viewport": [
+        3840,
+        2160
+      ],
+      "play_scene": "res://games/rustwater-scrap-derby/scenes/derby.tscn",
+      "short_goal": "Outrace five rivals and beat your best lap.",
+      "accent": "8fd5cc",
+      "cover": "addons/prototype_reuse/0.1.0/vehicles.png",
+      "independent_audio": true,
+      "id": "rustwater-scrap-derby",
+      "audio_pass": {},
+      "revision": "workspace:09e6f6258c162a643fe1f11d1d28cc90683bafabf6a49cee754ea3dfb2af2821",
+      "scene": "res://games/rustwater-scrap-derby/scenes/derby.tscn",
+      "settings": "res://games/rustwater-scrap-derby/library_settings.cfg",
+      "services": {
+        "PortfolioDisplay": "res://games/rustwater-scrap-derby/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioControls": "res://games/rustwater-scrap-derby/addons/portfolio_controls/guide.gd",
+        "GameplaySfx": "res://games/rustwater-scrap-derby/scripts/gameplay_sfx.gd",
+        "PortfolioMusic": "res://games/rustwater-scrap-derby/scripts/portfolio_music.gd",
+        "PortfolioController": "res://games/rustwater-scrap-derby/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "09e6f6258c162a643fe1f11d1d28cc90683bafabf6a49cee754ea3dfb2af2821"
+      },
+      "source_digest": "09e6f6258c162a643fe1f11d1d28cc90683bafabf6a49cee754ea3dfb2af2821",
+      "version": "0.1.0-lap-splits",
+      "pack": {
+        "file": "rustwater-scrap-derby-a945fbe45c37f36d93699449f7d892f75edd03f33de5ec57fbb3bf2f2bdc2a5a.pck",
+        "sha256": "a945fbe45c37f36d93699449f7d892f75edd03f33de5ec57fbb3bf2f2bdc2a5a",
+        "bytes": 3060808
+      }
     }
   ],
   "launcher": {
