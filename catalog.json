@@ -1521,7 +1521,7 @@
       "independent_audio": true,
       "id": "alley-fighter",
       "audio_pass": {},
-      "revision": "workspace:23d4da4ff82f4d04860a6590703fca418ead5b1c8392305a725e333af392b4f2",
+      "revision": "workspace:28697f43e8739565886d985b34ed0063bbd030840037020f12acb7a57cfc4731",
       "scene": "res://games/alley-fighter/scenes/edition_picker.tscn",
       "settings": "res://games/alley-fighter/library_settings.cfg",
       "services": {
@@ -1536,14 +1536,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "23d4da4ff82f4d04860a6590703fca418ead5b1c8392305a725e333af392b4f2"
+        "workspace_sha256": "28697f43e8739565886d985b34ed0063bbd030840037020f12acb7a57cfc4731"
       },
-      "source_digest": "23d4da4ff82f4d04860a6590703fca418ead5b1c8392305a725e333af392b4f2",
-      "version": "0.1.0-cards",
+      "source_digest": "28697f43e8739565886d985b34ed0063bbd030840037020f12acb7a57cfc4731",
+      "version": "0.1.1-final-bell",
       "pack": {
-        "file": "alley-fighter-dbf498519b5098741a56ed8fb45b17ad069958aa86119c30ceb9c95694f5ba78.pck",
-        "sha256": "dbf498519b5098741a56ed8fb45b17ad069958aa86119c30ceb9c95694f5ba78",
-        "bytes": 15952932
+        "file": "alley-fighter-66ac670f25d33d0b6c7954e9bca657bd3cb2053e04ab4e5a1f0cdd292e5eb206.pck",
+        "sha256": "66ac670f25d33d0b6c7954e9bca657bd3cb2053e04ab4e5a1f0cdd292e5eb206",
+        "bytes": 15958980
       }
     },
     {
