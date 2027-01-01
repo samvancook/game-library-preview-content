@@ -1562,7 +1562,7 @@
       "independent_audio": true,
       "id": "terminal-fantasy-1",
       "audio_pass": {},
-      "revision": "workspace:ae1ec8d0939820cf61b5d6f223632f6dcd6e04207e4f5d35771e6bfb12b9917b",
+      "revision": "workspace:f322e53bbc6c44f41f9f91a5c6481f33818b8afb43917a23dc8e0518b9f3d628",
       "scene": "res://games/terminal-fantasy-1/presentation/entrance.tscn",
       "settings": "res://games/terminal-fantasy-1/library_settings.cfg",
       "services": {
@@ -1577,14 +1577,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "ae1ec8d0939820cf61b5d6f223632f6dcd6e04207e4f5d35771e6bfb12b9917b"
+        "workspace_sha256": "f322e53bbc6c44f41f9f91a5c6481f33818b8afb43917a23dc8e0518b9f3d628"
       },
-      "source_digest": "ae1ec8d0939820cf61b5d6f223632f6dcd6e04207e4f5d35771e6bfb12b9917b",
-      "version": "0.1.1-expedition-audio",
+      "source_digest": "f322e53bbc6c44f41f9f91a5c6481f33818b8afb43917a23dc8e0518b9f3d628",
+      "version": "0.1.2-last-train",
       "pack": {
-        "file": "terminal-fantasy-1-81f2a6b8aa3c28124f0dedde0cea01b5ece061a8c59ffa13852b28998dff0285.pck",
-        "sha256": "81f2a6b8aa3c28124f0dedde0cea01b5ece061a8c59ffa13852b28998dff0285",
-        "bytes": 15020396
+        "file": "terminal-fantasy-1-05d6a76883188c81b9c253828b4440d3c707cc6881c0cce247b0dd3109f97992.pck",
+        "sha256": "05d6a76883188c81b9c253828b4440d3c707cc6881c0cce247b0dd3109f97992",
+        "bytes": 15030540
       }
     },
     {
