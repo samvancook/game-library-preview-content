@@ -1689,18 +1689,18 @@
       "audio_pass": {},
       "scene": "res://games/graphics-workshop/workshop.tscn",
       "play_scene": "res://games/graphics-workshop/workshop.tscn",
-      "version": "0.1.0",
-      "revision": "workspace:4049c7bd6cc2ad790e998fc2ba32d6733b43e1b4e4873cde3ab802cdd598e6f3",
+      "version": "0.1.1-surfaces",
+      "revision": "workspace:dbe75114cef931dd99542153158b70611c6b7f9d6c04c3fc02b2dbaa9b3cfcaf",
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "4049c7bd6cc2ad790e998fc2ba32d6733b43e1b4e4873cde3ab802cdd598e6f3"
+        "workspace_sha256": "dbe75114cef931dd99542153158b70611c6b7f9d6c04c3fc02b2dbaa9b3cfcaf"
       },
-      "source_digest": "4049c7bd6cc2ad790e998fc2ba32d6733b43e1b4e4873cde3ab802cdd598e6f3",
+      "source_digest": "dbe75114cef931dd99542153158b70611c6b7f9d6c04c3fc02b2dbaa9b3cfcaf",
       "pack": {
-        "file": "graphics-workshop-6716398a226f48890ee5b4fcf1d65432641585409157d46411e785e2472d1330.pck",
-        "sha256": "6716398a226f48890ee5b4fcf1d65432641585409157d46411e785e2472d1330",
-        "bytes": 75778212
+        "file": "graphics-workshop-2d3152a92400e31dcb0c87c70ad53d9bfe7761b3c01499f06379115293969618.pck",
+        "sha256": "2d3152a92400e31dcb0c87c70ad53d9bfe7761b3c01499f06379115293969618",
+        "bytes": 75809492
       }
     }
   ],
