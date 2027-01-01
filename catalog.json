@@ -751,7 +751,7 @@
       "id": "mallets-and-motors",
       "audio_pass": {},
       "independent_audio": true,
-      "revision": "workspace:1e9246faf4f3c0bd79ec64231be975b1a6303b01a363d1731c2d0eee2f1b3dfc",
+      "revision": "workspace:e7405ea395043822bbe0ba37103b087143cbe989f95ca2947bcb762afb78206c",
       "scene": "res://games/mallets-and-motors/presentation/entrance.tscn",
       "settings": "res://games/mallets-and-motors/library_settings.cfg",
       "services": {
@@ -764,14 +764,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "1e9246faf4f3c0bd79ec64231be975b1a6303b01a363d1731c2d0eee2f1b3dfc"
+        "workspace_sha256": "e7405ea395043822bbe0ba37103b087143cbe989f95ca2947bcb762afb78206c"
       },
-      "source_digest": "1e9246faf4f3c0bd79ec64231be975b1a6303b01a363d1731c2d0eee2f1b3dfc",
-      "version": "0.1.8-layout",
+      "source_digest": "e7405ea395043822bbe0ba37103b087143cbe989f95ca2947bcb762afb78206c",
+      "version": "0.1.9-circuit-pass",
       "pack": {
-        "file": "mallets-and-motors-34f3df92b4651e85f1550188be947f97c0826c3bf6a9f0ccce6afe466fc716c4.pck",
-        "sha256": "34f3df92b4651e85f1550188be947f97c0826c3bf6a9f0ccce6afe466fc716c4",
-        "bytes": 26768844
+        "file": "mallets-and-motors-3d3ef75535995b8734d9c875fa0dd73b33216d438989e46e50b86337e3024016.pck",
+        "sha256": "3d3ef75535995b8734d9c875fa0dd73b33216d438989e46e50b86337e3024016",
+        "bytes": 26775116
       }
     },
     {
