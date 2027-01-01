@@ -504,7 +504,7 @@
       }
     },
     {
-      "title": "Creature Chess — Quickplay",
+      "title": "Creature Chess \u2014 Quickplay",
       "category": "Strategy",
       "stage": "Native Creature Chess with set selection and challenge ladder",
       "development_version": "0.6",
@@ -580,7 +580,7 @@
       }
     },
     {
-      "title": "Survivor Dog — Field Watch",
+      "title": "Survivor Dog \u2014 Field Watch",
       "category": "Action",
       "stage": "Playable field, barn, farmhouse, warren and crypt clearing route",
       "development_version": "0.3",
@@ -618,7 +618,7 @@
       }
     },
     {
-      "title": "Hell’s Mouth",
+      "title": "Hell\u2019s Mouth",
       "category": "Strategy",
       "stage": "Native Godot dungeon tabletop with miniatures and dice",
       "development_version": "0.4",
@@ -861,7 +861,7 @@
       "id": "trajectory-invaders",
       "audio_pass": {},
       "independent_audio": true,
-      "revision": "workspace:4c376fff9bd8a472770cc9e34c26d91ee691ebb89732a728455deb8a6f829c6b",
+      "revision": "workspace:2295f1c81af237f0f9a1546908866f437abd96f0d0eb3869f32e8d219d2d3391",
       "scene": "res://games/trajectory-invaders/mode_picker.tscn",
       "settings": "res://games/trajectory-invaders/library_settings.cfg",
       "services": {
@@ -875,14 +875,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "4c376fff9bd8a472770cc9e34c26d91ee691ebb89732a728455deb8a6f829c6b"
+        "workspace_sha256": "2295f1c81af237f0f9a1546908866f437abd96f0d0eb3869f32e8d219d2d3391"
       },
-      "source_digest": "4c376fff9bd8a472770cc9e34c26d91ee691ebb89732a728455deb8a6f829c6b",
-      "version": "0.1.1-studio-audio",
+      "source_digest": "2295f1c81af237f0f9a1546908866f437abd96f0d0eb3869f32e8d219d2d3391",
+      "version": "0.1.2-layout",
       "pack": {
-        "file": "trajectory-invaders-3b27cf78a8eff54fc287a769a876936703009c817dd3e42715bbf62409c401af.pck",
-        "sha256": "3b27cf78a8eff54fc287a769a876936703009c817dd3e42715bbf62409c401af",
-        "bytes": 4867476
+        "file": "trajectory-invaders-4b226c8e2b9d414e10db5c3f8e94cf1eabc5a4118385e53a7492be86ceb25581.pck",
+        "sha256": "4b226c8e2b9d414e10db5c3f8e94cf1eabc5a4118385e53a7492be86ceb25581",
+        "bytes": 4875368
       }
     }
   ],
