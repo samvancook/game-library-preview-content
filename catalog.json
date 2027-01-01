@@ -1480,7 +1480,7 @@
       "independent_audio": true,
       "id": "solar-survivor",
       "audio_pass": {},
-      "revision": "workspace:0691d55d3ed603b0680976ce547a29ab708e4b795b4f3a3bd4a4c97c318386e2",
+      "revision": "workspace:7bea53d695bee6e2d319ad0a5f8dd720c338d36f24e2bca3560a02db4e7edeb3",
       "scene": "res://games/solar-survivor/scenes/edition_picker.tscn",
       "settings": "res://games/solar-survivor/library_settings.cfg",
       "services": {
@@ -1495,14 +1495,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "0691d55d3ed603b0680976ce547a29ab708e4b795b4f3a3bd4a4c97c318386e2"
+        "workspace_sha256": "7bea53d695bee6e2d319ad0a5f8dd720c338d36f24e2bca3560a02db4e7edeb3"
       },
-      "source_digest": "0691d55d3ed603b0680976ce547a29ab708e4b795b4f3a3bd4a4c97c318386e2",
-      "version": "0.1.0-shelter",
+      "source_digest": "7bea53d695bee6e2d319ad0a5f8dd720c338d36f24e2bca3560a02db4e7edeb3",
+      "version": "0.1.1-power-audio",
       "pack": {
-        "file": "solar-survivor-845acdc8aa309975811af4913d3370a3c65ce3980b976cd21de36ce53486c1f1.pck",
-        "sha256": "845acdc8aa309975811af4913d3370a3c65ce3980b976cd21de36ce53486c1f1",
-        "bytes": 6560800
+        "file": "solar-survivor-a0dff849f0318f8652a97590dc99d9bdc7e377be9630e4b9862f5f1014c35dbf.pck",
+        "sha256": "a0dff849f0318f8652a97590dc99d9bdc7e377be9630e4b9862f5f1014c35dbf",
+        "bytes": 8248480
       }
     },
     {
