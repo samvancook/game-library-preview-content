@@ -1644,7 +1644,7 @@
       "independent_audio": true,
       "id": "the-orgeon-rail",
       "audio_pass": {},
-      "revision": "workspace:d0518137a00d9eddf1eb84fa3fa60803c730b5b8724adedb795d0f9ca4dae75a",
+      "revision": "workspace:ce059324c35e6517170612a0565a3ff9cef09b7186e7b17021b654a1f589c6e5",
       "scene": "res://games/the-orgeon-rail/scenes/edition_picker.tscn",
       "settings": "res://games/the-orgeon-rail/library_settings.cfg",
       "services": {
@@ -1659,14 +1659,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "d0518137a00d9eddf1eb84fa3fa60803c730b5b8724adedb795d0f9ca4dae75a"
+        "workspace_sha256": "ce059324c35e6517170612a0565a3ff9cef09b7186e7b17021b654a1f589c6e5"
       },
-      "source_digest": "d0518137a00d9eddf1eb84fa3fa60803c730b5b8724adedb795d0f9ca4dae75a",
-      "version": "0.1.0-eastbound",
+      "source_digest": "ce059324c35e6517170612a0565a3ff9cef09b7186e7b17021b654a1f589c6e5",
+      "version": "0.1.1-eastbound-audio",
       "pack": {
-        "file": "the-orgeon-rail-ca86e741623bbd6b12c11c08f1c7776a22f30f09e6f44e0b149c0dc5fa883c23.pck",
-        "sha256": "ca86e741623bbd6b12c11c08f1c7776a22f30f09e6f44e0b149c0dc5fa883c23",
-        "bytes": 11558884
+        "file": "the-orgeon-rail-9a03550687896b83cd57ee7b981e044e9ef974495d40c9ceb989b12b643a93b4.pck",
+        "sha256": "9a03550687896b83cd57ee7b981e044e9ef974495d40c9ceb989b12b643a93b4",
+        "bytes": 12990648
       }
     }
   ],
