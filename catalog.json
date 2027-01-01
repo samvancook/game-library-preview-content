@@ -215,7 +215,7 @@
       "category": "Driving & Sports",
       "stage": "Playable Moon Block driving prototype",
       "development_version": "0.4",
-      "revision": "workspace:fc42f01019562ec07a92a5b291c19d02f4766034cc7ee061cdfe455bc49e1d9f",
+      "revision": "workspace:81d0cca16a13c20e91db8f65290fc5f98e27d588d62c0bcc90d699e6b0fb0d3f",
       "repository": "samvancook/zombie-cab-driver",
       "viewport": [
         1920,
@@ -224,15 +224,15 @@
       "play_scene": "res://games/zombie-cab-driver/scenes/main.tscn",
       "audio_pass": {
         "date": "2026-12-02",
-        "theme": "Last Fare on Moon Block",
-        "frames": 920348,
+        "theme": "Last Ride",
+        "frames": 768000,
         "effects": [
           "confirm",
           "success"
         ],
         "effect_path": "res://assets/vendor/zombie-cab-driver-effects/0.1.0/exports/",
         "superseded_theme": "assets/vendor/zombie-cab-driver-music/0.2.0/exports/theme.wav",
-        "title_path": "vendor/zombie-cab-driver-music/0.4.0/exports/theme.wav"
+        "title_path": "music/last-ride.res"
       },
       "cover": "presentation/zombie-moon-block.png",
       "short_goal": "Run fares across Moon Block or play Tilt-a-Hearse.",
@@ -249,14 +249,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "fc42f01019562ec07a92a5b291c19d02f4766034cc7ee061cdfe455bc49e1d9f"
+        "workspace_sha256": "81d0cca16a13c20e91db8f65290fc5f98e27d588d62c0bcc90d699e6b0fb0d3f"
       },
-      "source_digest": "fc42f01019562ec07a92a5b291c19d02f4766034cc7ee061cdfe455bc49e1d9f",
-      "version": "0.2.6-beacon",
+      "source_digest": "81d0cca16a13c20e91db8f65290fc5f98e27d588d62c0bcc90d699e6b0fb0d3f",
+      "version": "0.2.7-last-ride",
       "pack": {
-        "file": "zombie-cab-driver-059a5b42f76d52c7ccffccdc979518e5e0b931fe29f4e31b816394359558deae.pck",
-        "sha256": "059a5b42f76d52c7ccffccdc979518e5e0b931fe29f4e31b816394359558deae",
-        "bytes": 22848924
+        "file": "zombie-cab-driver-69f65dc0c7b3b77b1a4d5d8ea1bdc982818a8c7e99929281e356565809438d36.pck",
+        "sha256": "69f65dc0c7b3b77b1a4d5d8ea1bdc982818a8c7e99929281e356565809438d36",
+        "bytes": 24385496
       }
     },
     {
