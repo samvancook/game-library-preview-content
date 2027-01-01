@@ -830,21 +830,21 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:409b304dfcb65d25d6058921c988472cd25ca1d872e03b59f99b5c819a528f63",
+      "revision": "workspace:23c817556d6ecb326f6c9badd74bdbdbbd211dfaae989d4fc099ffbd82e6a690",
       "scene": "res://games/aces-and-eights/main.tscn",
       "settings": "res://games/aces-and-eights/library_settings.cfg",
       "services": {},
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "409b304dfcb65d25d6058921c988472cd25ca1d872e03b59f99b5c819a528f63"
+        "workspace_sha256": "23c817556d6ecb326f6c9badd74bdbdbbd211dfaae989d4fc099ffbd82e6a690"
       },
-      "source_digest": "409b304dfcb65d25d6058921c988472cd25ca1d872e03b59f99b5c819a528f63",
-      "version": "0.1.10-table-notes",
+      "source_digest": "23c817556d6ecb326f6c9badd74bdbdbbd211dfaae989d4fc099ffbd82e6a690",
+      "version": "0.1.11-read-the-room",
       "pack": {
-        "file": "aces-and-eights-fbb531abae4c7214142ac26bfe76300e5949e54ad40ea2fa28b5b0a1d7e221c3.pck",
-        "sha256": "fbb531abae4c7214142ac26bfe76300e5949e54ad40ea2fa28b5b0a1d7e221c3",
-        "bytes": 1558080
+        "file": "aces-and-eights-fa0047c7f2ec4d6b30756b19f8b973ada1a781e1ca0b8b938c381f25926d8447.pck",
+        "sha256": "fa0047c7f2ec4d6b30756b19f8b973ada1a781e1ca0b8b938c381f25926d8447",
+        "bytes": 1559776
       }
     },
     {
