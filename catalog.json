@@ -213,7 +213,7 @@
       "category": "Driving & Sports",
       "stage": "Playable Moon Block driving prototype",
       "development_version": "0.4",
-      "revision": "workspace:9ecc280ac9e8bac925cf7fca52e705f34ea98d1aaadf2a618df51dcbd1db7ba7",
+      "revision": "workspace:76cf25e3d5c9fdd494db3d5ffd7a5c12daf1372ccae7ee570dbb65add167b5d6",
       "repository": "samvancook/zombie-cab-driver",
       "viewport": [
         1920,
@@ -241,20 +241,20 @@
         "PortfolioControls": "res://games/zombie-cab-driver/addons/portfolio_controls/guide.gd",
         "PortfolioBriefing": "res://games/zombie-cab-driver/addons/portfolio_briefing/briefing.gd",
         "PortfolioDisplay": "res://games/zombie-cab-driver/addons/portfolio_frontend/0.3.0/display_space.gd",
-        "PortfolioMusic": "res://score_adapter.gd",
+        "PortfolioMusic": "res://games/zombie-cab-driver/scripts/nancy_score_adapter.gd",
         "PortfolioController": "res://games/zombie-cab-driver/addons/portfolio_controller/runtime.gd"
       },
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "9ecc280ac9e8bac925cf7fca52e705f34ea98d1aaadf2a618df51dcbd1db7ba7"
+        "workspace_sha256": "76cf25e3d5c9fdd494db3d5ffd7a5c12daf1372ccae7ee570dbb65add167b5d6"
       },
-      "source_digest": "9ecc280ac9e8bac925cf7fca52e705f34ea98d1aaadf2a618df51dcbd1db7ba7",
-      "version": "0.2.2-layout",
+      "source_digest": "76cf25e3d5c9fdd494db3d5ffd7a5c12daf1372ccae7ee570dbb65add167b5d6",
+      "version": "0.2.3-nancy-audio",
       "pack": {
-        "file": "zombie-cab-driver-c4812c128d1e9f94483c583e2d4bd3429a6651cec6395c0d444ba85d151f55ae.pck",
-        "sha256": "c4812c128d1e9f94483c583e2d4bd3429a6651cec6395c0d444ba85d151f55ae",
-        "bytes": 20648196
+        "file": "zombie-cab-driver-c02dc0c1c62a78c3011c3063c8e9d8989af4e88bbaa797def95c825e11892b21.pck",
+        "sha256": "c02dc0c1c62a78c3011c3063c8e9d8989af4e88bbaa797def95c825e11892b21",
+        "bytes": 22064440
       }
     },
     {
@@ -363,7 +363,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:9b56a453eb7118f6ca5b673c1a92ec772c18b6b843c2145d5c95e2c74cbd5cbe",
+      "revision": "workspace:59a033d2a6d4a8a44a3ed91dfdcefb87a598138bdcaf7b01d31889921fb98cd2",
       "scene": "res://games/wooden-railway/main.tscn",
       "settings": "res://games/wooden-railway/library_settings.cfg",
       "services": {
@@ -375,14 +375,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "9b56a453eb7118f6ca5b673c1a92ec772c18b6b843c2145d5c95e2c74cbd5cbe"
+        "workspace_sha256": "59a033d2a6d4a8a44a3ed91dfdcefb87a598138bdcaf7b01d31889921fb98cd2"
       },
-      "source_digest": "9b56a453eb7118f6ca5b673c1a92ec772c18b6b843c2145d5c95e2c74cbd5cbe",
-      "version": "0.1.5-layout",
+      "source_digest": "59a033d2a6d4a8a44a3ed91dfdcefb87a598138bdcaf7b01d31889921fb98cd2",
+      "version": "0.1.6-nancy-audio",
       "pack": {
-        "file": "wooden-railway-600fa4f025c09a307cc1b0f5e8a19b9e12f0dcd65c2037fd1b30d709e464cbc9.pck",
-        "sha256": "600fa4f025c09a307cc1b0f5e8a19b9e12f0dcd65c2037fd1b30d709e464cbc9",
-        "bytes": 1070372
+        "file": "wooden-railway-951e8132e165c5d06991d698238a8704010edc9f0df282aa99c61c2136de2895.pck",
+        "sha256": "951e8132e165c5d06991d698238a8704010edc9f0df282aa99c61c2136de2895",
+        "bytes": 2124776
       }
     },
     {
@@ -504,7 +504,7 @@
       }
     },
     {
-      "title": "Creature Chess \u2014 Quickplay",
+      "title": "Creature Chess — Quickplay",
       "category": "Strategy",
       "stage": "Native Creature Chess with set selection and challenge ladder",
       "development_version": "0.6",
@@ -556,7 +556,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:fd0994e23e4dc923837d89a5812a9216127f0616205c6e5622b501c27ef6b21c",
+      "revision": "workspace:cbc3f6519458cdb1b71af69a7c986ceaa7d8e6542e7cf913411069c16884eda4",
       "scene": "res://games/court-and-quarry/main.tscn",
       "settings": "res://games/court-and-quarry/library_settings.cfg",
       "services": {
@@ -569,18 +569,18 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "fd0994e23e4dc923837d89a5812a9216127f0616205c6e5622b501c27ef6b21c"
+        "workspace_sha256": "cbc3f6519458cdb1b71af69a7c986ceaa7d8e6542e7cf913411069c16884eda4"
       },
-      "source_digest": "fd0994e23e4dc923837d89a5812a9216127f0616205c6e5622b501c27ef6b21c",
-      "version": "0.1.3-layout",
+      "source_digest": "cbc3f6519458cdb1b71af69a7c986ceaa7d8e6542e7cf913411069c16884eda4",
+      "version": "0.1.4-nancy-audio",
       "pack": {
-        "file": "court-and-quarry-d908dc486446fd2cc92bd6a5a23f05050a799114664ce707e0475b3019ef8dc0.pck",
-        "sha256": "d908dc486446fd2cc92bd6a5a23f05050a799114664ce707e0475b3019ef8dc0",
-        "bytes": 1802932
+        "file": "court-and-quarry-226dbb2a27bb6c8173d9f0a5de2e5827367c489a4928e7bcd7c7665faea27e96.pck",
+        "sha256": "226dbb2a27bb6c8173d9f0a5de2e5827367c489a4928e7bcd7c7665faea27e96",
+        "bytes": 2926460
       }
     },
     {
-      "title": "Survivor Dog \u2014 Field Watch",
+      "title": "Survivor Dog — Field Watch",
       "category": "Action",
       "stage": "Playable field, barn, farmhouse, warren and crypt clearing route",
       "development_version": "0.3",
@@ -618,7 +618,7 @@
       }
     },
     {
-      "title": "Hell\u2019s Mouth",
+      "title": "Hell’s Mouth",
       "category": "Strategy",
       "stage": "Native Godot dungeon tabletop with miniatures and dice",
       "development_version": "0.4",
