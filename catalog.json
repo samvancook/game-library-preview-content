@@ -1207,7 +1207,7 @@
       "independent_audio": true,
       "id": "broken-alliance-hextant",
       "audio_pass": {},
-      "revision": "workspace:8bdb601f2f15a64021597e5cfea86f4333e1147ea26ce65ea7e9a3e20c00b3f1",
+      "revision": "workspace:b07c41d09e918a455ac324aab3b6ca3a336c39e6c74439c9c44fca293a15d117",
       "scene": "res://games/broken-alliance-hextant/main.tscn",
       "settings": "res://games/broken-alliance-hextant/library_settings.cfg",
       "services": {
@@ -1220,14 +1220,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "8bdb601f2f15a64021597e5cfea86f4333e1147ea26ce65ea7e9a3e20c00b3f1"
+        "workspace_sha256": "b07c41d09e918a455ac324aab3b6ca3a336c39e6c74439c9c44fca293a15d117"
       },
-      "source_digest": "8bdb601f2f15a64021597e5cfea86f4333e1147ea26ce65ea7e9a3e20c00b3f1",
-      "version": "0.1.1-flight-plan",
+      "source_digest": "b07c41d09e918a455ac324aab3b6ca3a336c39e6c74439c9c44fca293a15d117",
+      "version": "0.1.2-bridge-audio",
       "pack": {
-        "file": "broken-alliance-hextant-78e7522b2a9511af90928b31c5942b7464f030e478030003fdf14384782c7882.pck",
-        "sha256": "78e7522b2a9511af90928b31c5942b7464f030e478030003fdf14384782c7882",
-        "bytes": 13372896
+        "file": "broken-alliance-hextant-132e1fd0ca1e9782fafa6c0b763aa884316530411c05d2c033dded23823bdf06.pck",
+        "sha256": "132e1fd0ca1e9782fafa6c0b763aa884316530411c05d2c033dded23823bdf06",
+        "bytes": 14753720
       }
     },
     {
