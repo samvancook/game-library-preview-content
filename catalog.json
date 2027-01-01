@@ -322,7 +322,7 @@
       "cover": "presentation/mermaids-kelp-reef.png",
       "accent": "e9bd7b",
       "independent_audio": true,
-      "revision": "workspace:242036f41ebd6185f16ceb0493c271a35f34eaad6f3612cfa31303f5012e69a6",
+      "revision": "workspace:ca73f8a1025cc26eac38a1c2b87065b70c2af0627c1998dea02315756ce2f7c6",
       "repository": "samvancook/mermaids-vs-squids",
       "short_goal": "Lead the Nautilus through tactical and Command campaigns.",
       "audio_pass": {},
@@ -337,14 +337,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "242036f41ebd6185f16ceb0493c271a35f34eaad6f3612cfa31303f5012e69a6"
+        "workspace_sha256": "ca73f8a1025cc26eac38a1c2b87065b70c2af0627c1998dea02315756ce2f7c6"
       },
-      "source_digest": "242036f41ebd6185f16ceb0493c271a35f34eaad6f3612cfa31303f5012e69a6",
-      "version": "0.1.4-deck-command",
+      "source_digest": "ca73f8a1025cc26eac38a1c2b87065b70c2af0627c1998dea02315756ce2f7c6",
+      "version": "0.1.5-layout",
       "pack": {
-        "file": "mermaids-vs-squids-b8945459e9c3bbd856de740e63f6b797fcf7f0f6fce060e17299636775cfea32.pck",
-        "sha256": "b8945459e9c3bbd856de740e63f6b797fcf7f0f6fce060e17299636775cfea32",
-        "bytes": 21962144
+        "file": "mermaids-vs-squids-ad7fa3abc0e2114014e46c07eb660dd953acf3351711f50847abfe0cc9815389.pck",
+        "sha256": "ad7fa3abc0e2114014e46c07eb660dd953acf3351711f50847abfe0cc9815389",
+        "bytes": 21970804
       }
     },
     {
