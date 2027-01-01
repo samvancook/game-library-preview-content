@@ -1402,7 +1402,7 @@
       "independent_audio": true,
       "id": "rustwater-scrap-derby",
       "audio_pass": {},
-      "revision": "workspace:82f7943e4816deee045443123be93edb97312e4f93eb1d304f719c7ef91ed90b",
+      "revision": "workspace:c607a895c14d2e62c2396a66eed04973b0a35920cf6ccbe6707a25ae79a7f9f2",
       "scene": "res://games/rustwater-scrap-derby/scenes/derby.tscn",
       "settings": "res://games/rustwater-scrap-derby/library_settings.cfg",
       "services": {
@@ -1415,14 +1415,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "82f7943e4816deee045443123be93edb97312e4f93eb1d304f719c7ef91ed90b"
+        "workspace_sha256": "c607a895c14d2e62c2396a66eed04973b0a35920cf6ccbe6707a25ae79a7f9f2"
       },
-      "source_digest": "82f7943e4816deee045443123be93edb97312e4f93eb1d304f719c7ef91ed90b",
-      "version": "0.1.2-green-light-audio",
+      "source_digest": "c607a895c14d2e62c2396a66eed04973b0a35920cf6ccbe6707a25ae79a7f9f2",
+      "version": "0.1.3-six-circuits",
       "pack": {
-        "file": "rustwater-scrap-derby-a51d79c9c1169693fc2d8377e6c4805313013ba1cda5cd39f50b446ab94f204e.pck",
-        "sha256": "a51d79c9c1169693fc2d8377e6c4805313013ba1cda5cd39f50b446ab94f204e",
-        "bytes": 4409900
+        "file": "rustwater-scrap-derby-818925407acf06414f9925827d3e98daed23803728906a02d41bf236ba3012c2.pck",
+        "sha256": "818925407acf06414f9925827d3e98daed23803728906a02d41bf236ba3012c2",
+        "bytes": 4417132
       }
     },
     {
