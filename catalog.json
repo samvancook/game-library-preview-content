@@ -1363,7 +1363,7 @@
       "independent_audio": true,
       "id": "ranch-and-bloodline",
       "audio_pass": {},
-      "revision": "workspace:67a6523ce56a2fba71a655deacce4fdef28bc723e62d4aad6d55df8506cd9da1",
+      "revision": "workspace:e69d6d6fd50cb49fd3e000f613cfd4fac2ab39c057276acd1ea3e0df548af274",
       "scene": "res://games/ranch-and-bloodline/main.tscn",
       "settings": "res://games/ranch-and-bloodline/library_settings.cfg",
       "services": {
@@ -1376,14 +1376,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "67a6523ce56a2fba71a655deacce4fdef28bc723e62d4aad6d55df8506cd9da1"
+        "workspace_sha256": "e69d6d6fd50cb49fd3e000f613cfd4fac2ab39c057276acd1ea3e0df548af274"
       },
-      "source_digest": "67a6523ce56a2fba71a655deacce4fdef28bc723e62d4aad6d55df8506cd9da1",
-      "version": "0.1.0-forecasts",
+      "source_digest": "e69d6d6fd50cb49fd3e000f613cfd4fac2ab39c057276acd1ea3e0df548af274",
+      "version": "0.1.1-ranch-undo",
       "pack": {
-        "file": "ranch-and-bloodline-9cd504521dad073c1bed1e2c977289fe92d8c152cef5ecf2f4665c3643448263.pck",
-        "sha256": "9cd504521dad073c1bed1e2c977289fe92d8c152cef5ecf2f4665c3643448263",
-        "bytes": 2848924
+        "file": "ranch-and-bloodline-472e569ce22f18f3e52832450e7b83ddddce191eaf883088e7a8315346949aa0.pck",
+        "sha256": "472e569ce22f18f3e52832450e7b83ddddce191eaf883088e7a8315346949aa0",
+        "bytes": 2850204
       }
     },
     {
