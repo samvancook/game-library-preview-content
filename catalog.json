@@ -863,7 +863,7 @@
       "id": "trajectory-invaders",
       "audio_pass": {},
       "independent_audio": true,
-      "revision": "workspace:2295f1c81af237f0f9a1546908866f437abd96f0d0eb3869f32e8d219d2d3391",
+      "revision": "workspace:aa8752dbc287f612f74fec817a955bc31d195bd7c3b02bb6782adb77c9b0e087",
       "scene": "res://games/trajectory-invaders/mode_picker.tscn",
       "settings": "res://games/trajectory-invaders/library_settings.cfg",
       "services": {
@@ -877,14 +877,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "2295f1c81af237f0f9a1546908866f437abd96f0d0eb3869f32e8d219d2d3391"
+        "workspace_sha256": "aa8752dbc287f612f74fec817a955bc31d195bd7c3b02bb6782adb77c9b0e087"
       },
-      "source_digest": "2295f1c81af237f0f9a1546908866f437abd96f0d0eb3869f32e8d219d2d3391",
-      "version": "0.1.2-layout",
+      "source_digest": "aa8752dbc287f612f74fec817a955bc31d195bd7c3b02bb6782adb77c9b0e087",
+      "version": "0.1.3-bunker-sight",
       "pack": {
-        "file": "trajectory-invaders-4b226c8e2b9d414e10db5c3f8e94cf1eabc5a4118385e53a7492be86ceb25581.pck",
-        "sha256": "4b226c8e2b9d414e10db5c3f8e94cf1eabc5a4118385e53a7492be86ceb25581",
-        "bytes": 4875368
+        "file": "trajectory-invaders-a78c4dadccf6c10ca0168626abc11e486f9862d4eb8eac0829a29eb29aac2fc2.pck",
+        "sha256": "a78c4dadccf6c10ca0168626abc11e486f9862d4eb8eac0829a29eb29aac2fc2",
+        "bytes": 4876840
       }
     },
     {
