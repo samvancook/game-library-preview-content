@@ -1441,7 +1441,7 @@
       "independent_audio": true,
       "id": "wordzit",
       "audio_pass": {},
-      "revision": "workspace:81a248af7f0a15b81434a935a3521765a674a90c9f44131b3b352cf22c7d2f94",
+      "revision": "workspace:a19c45d12dfe5d2afb8f50aa3ce0a6bced49b1606a9c95b004e13463b4f736de",
       "scene": "res://games/wordzit/presentation/entrance.tscn",
       "settings": "res://games/wordzit/library_settings.cfg",
       "services": {
@@ -1454,14 +1454,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "81a248af7f0a15b81434a935a3521765a674a90c9f44131b3b352cf22c7d2f94"
+        "workspace_sha256": "a19c45d12dfe5d2afb8f50aa3ce0a6bced49b1606a9c95b004e13463b4f736de"
       },
-      "source_digest": "81a248af7f0a15b81434a935a3521765a674a90c9f44131b3b352cf22c7d2f94",
-      "version": "0.1.1-clusters",
+      "source_digest": "a19c45d12dfe5d2afb8f50aa3ce0a6bced49b1606a9c95b004e13463b4f736de",
+      "version": "0.1.2-chain-audio",
       "pack": {
-        "file": "wordzit-29c0ab08765fb3fc9f2e4ffe9690599d3ad0b62f3056ec3c2a24ae37406e9262.pck",
-        "sha256": "29c0ab08765fb3fc9f2e4ffe9690599d3ad0b62f3056ec3c2a24ae37406e9262",
-        "bytes": 2099240
+        "file": "wordzit-a80285584a430d76912143b9eb42786cd73270b4463450dfb82095097b679cc2.pck",
+        "sha256": "a80285584a430d76912143b9eb42786cd73270b4463450dfb82095097b679cc2",
+        "bytes": 3982688
       }
     },
     {
