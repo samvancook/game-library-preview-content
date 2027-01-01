@@ -1174,21 +1174,21 @@
       "independent_audio": true,
       "id": "faultline-house",
       "audio_pass": {},
-      "revision": "workspace:d25ab1de78e0af6f9028feee162083702c1dd214266ef062ffa034d5fd06c069",
+      "revision": "workspace:2fecfe17242799722109ffab6c870cd47cdb2baae128e5f8e94181bd53414179",
       "scene": "res://games/faultline-house/main.tscn",
       "settings": "res://games/faultline-house/library_settings.cfg",
       "services": {},
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "d25ab1de78e0af6f9028feee162083702c1dd214266ef062ffa034d5fd06c069"
+        "workspace_sha256": "2fecfe17242799722109ffab6c870cd47cdb2baae128e5f8e94181bd53414179"
       },
-      "source_digest": "d25ab1de78e0af6f9028feee162083702c1dd214266ef062ffa034d5fd06c069",
-      "version": "0.1.2-rescue-hud",
+      "source_digest": "2fecfe17242799722109ffab6c870cd47cdb2baae128e5f8e94181bd53414179",
+      "version": "0.1.3-second-crossing",
       "pack": {
-        "file": "faultline-house-34df852a906c657336c7cddc51c5d9545ff06d0285f62be36844050a39715df7.pck",
-        "sha256": "34df852a906c657336c7cddc51c5d9545ff06d0285f62be36844050a39715df7",
-        "bytes": 4870632
+        "file": "faultline-house-cdac3e21c018911c51d3185ba2773cfa215c5d776de0a06cb0c709cba47bcbcb.pck",
+        "sha256": "cdac3e21c018911c51d3185ba2773cfa215c5d776de0a06cb0c709cba47bcbcb",
+        "bytes": 4874888
       }
     },
     {
