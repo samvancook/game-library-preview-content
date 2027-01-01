@@ -1046,6 +1046,84 @@
         "sha256": "e4a00699e22a57fdefca7ab6a719d8f97b2913379445d17ab8a335ecae79af2c",
         "bytes": 4577208
       }
+    },
+    {
+      "title": "Orgeon Rail: Steam Hunt",
+      "category": "Action",
+      "stage": "Timed hunts and a free practice range",
+      "development_version": "0.2",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "play_scene": "res://games/orgeon-rail-hunt/main.tscn",
+      "short_goal": "Gather supplies in 48 seconds and dodge charging clockwork bison.",
+      "accent": "ffd182",
+      "cover": "assets/railside-dawn.png",
+      "id": "orgeon-rail-hunt",
+      "audio_pass": {},
+      "independent_audio": true,
+      "revision": "workspace:8318893376db358cc9442efc571e8eab3fb98dd6ae919b71473b01d9022d34f1",
+      "scene": "res://games/orgeon-rail-hunt/main.tscn",
+      "settings": "res://games/orgeon-rail-hunt/library_settings.cfg",
+      "services": {
+        "PortfolioMusic": "res://games/orgeon-rail-hunt/scripts/portfolio_music.gd",
+        "PortfolioControls": "res://games/orgeon-rail-hunt/addons/portfolio_controls/guide.gd",
+        "PortfolioDisplay": "res://games/orgeon-rail-hunt/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "GameplaySfx": "res://games/orgeon-rail-hunt/scripts/gameplay_sfx.gd",
+        "PortfolioBriefing": "res://games/orgeon-rail-hunt/addons/portfolio_briefing/briefing.gd",
+        "PortfolioController": "res://games/orgeon-rail-hunt/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "8318893376db358cc9442efc571e8eab3fb98dd6ae919b71473b01d9022d34f1"
+      },
+      "source_digest": "8318893376db358cc9442efc571e8eab3fb98dd6ae919b71473b01d9022d34f1",
+      "version": "0.1.0-steam-hunt",
+      "pack": {
+        "file": "orgeon-rail-hunt-a2d3e3cfabc83778e44ecac1fd02d352ccedc95ed3445849eae50ac58734e3bc.pck",
+        "sha256": "a2d3e3cfabc83778e44ecac1fd02d352ccedc95ed3445849eae50ac58734e3bc",
+        "bytes": 3147724
+      }
+    },
+    {
+      "title": "Dragon Rider Survivors",
+      "category": "Action",
+      "stage": "Training, cave expeditions and the Lantern Line",
+      "development_version": "0.4",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "play_scene": "res://games/salt-wings-dragon-survivors/scenes/progression.tscn",
+      "short_goal": "Bond with a dragon, escort the hatchlings and clear the Underhold.",
+      "accent": "f5c482",
+      "cover": "assets/vendor/salt-wings-hold/0.1.0/exports/hatchery.png",
+      "id": "salt-wings-dragon-survivors",
+      "audio_pass": {},
+      "independent_audio": true,
+      "revision": "workspace:844bf5173d133373a28d9376bafea0e642af3a2159a4fc15c9a7b533d7badab6",
+      "scene": "res://games/salt-wings-dragon-survivors/scenes/progression.tscn",
+      "settings": "res://games/salt-wings-dragon-survivors/library_settings.cfg",
+      "services": {
+        "PortfolioMusic": "res://games/salt-wings-dragon-survivors/scripts/portfolio_music.gd",
+        "PortfolioControls": "res://games/salt-wings-dragon-survivors/addons/portfolio_controls/guide.gd",
+        "PortfolioDisplay": "res://games/salt-wings-dragon-survivors/addons/portfolio_frontend/0.3.0/display_space.gd",
+        "PortfolioController": "res://games/salt-wings-dragon-survivors/addons/portfolio_controller/runtime.gd"
+      },
+      "checkout": {
+        "commit": "",
+        "dirty": true,
+        "workspace_sha256": "844bf5173d133373a28d9376bafea0e642af3a2159a4fc15c9a7b533d7badab6"
+      },
+      "source_digest": "844bf5173d133373a28d9376bafea0e642af3a2159a4fc15c9a7b533d7badab6",
+      "version": "0.1.0-expedition",
+      "pack": {
+        "file": "salt-wings-dragon-survivors-f28a7f6b4cc9a0ec5b40ea83604034a51e7589932651b4b385631bc31e466a04.pck",
+        "sha256": "f28a7f6b4cc9a0ec5b40ea83604034a51e7589932651b4b385631bc31e466a04",
+        "bytes": 52533480
+      }
     }
   ],
   "launcher": {
