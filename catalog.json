@@ -635,7 +635,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:07cd56985cc2c54a53ef585db1de190751114fa3a86650e903e35507f32def14",
+      "revision": "workspace:ade757571cbee74828506efe7c32e422821300d0d4338ae2ce1cb0d295040fe1",
       "scene": "res://games/hells-mouth-prototype/main.tscn",
       "settings": "res://games/hells-mouth-prototype/library_settings.cfg",
       "services": {
@@ -646,14 +646,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "07cd56985cc2c54a53ef585db1de190751114fa3a86650e903e35507f32def14"
+        "workspace_sha256": "ade757571cbee74828506efe7c32e422821300d0d4338ae2ce1cb0d295040fe1"
       },
-      "source_digest": "07cd56985cc2c54a53ef585db1de190751114fa3a86650e903e35507f32def14",
-      "version": "0.1.4-workshop",
+      "source_digest": "ade757571cbee74828506efe7c32e422821300d0d4338ae2ce1cb0d295040fe1",
+      "version": "0.1.5-warren-audio",
       "pack": {
-        "file": "hells-mouth-prototype-40aad29c169083a46faafe68ae5b35603a4faade1d3a1522a3d0d98f2e7cb7dd.pck",
-        "sha256": "40aad29c169083a46faafe68ae5b35603a4faade1d3a1522a3d0d98f2e7cb7dd",
-        "bytes": 26907824
+        "file": "hells-mouth-prototype-05af18fc0bdefb1df6a5c60e755a70d2949c1dfc8a18c17ead8d023bc47df101.pck",
+        "sha256": "05af18fc0bdefb1df6a5c60e755a70d2949c1dfc8a18c17ead8d023bc47df101",
+        "bytes": 29247580
       }
     },
     {
