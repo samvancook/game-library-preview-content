@@ -1324,7 +1324,7 @@
       "independent_audio": true,
       "id": "reader-robot",
       "audio_pass": {},
-      "revision": "workspace:9de88d61d0864e2d69f06317c37616e1be286a1123b6a4f5475cea6c8d6d03e9",
+      "revision": "workspace:6ba4ae00b294fbc13f03fdf979b2eea3911289480d547727ee1fd9f8a79112d3",
       "scene": "res://games/reader-robot/main.tscn",
       "settings": "res://games/reader-robot/library_settings.cfg",
       "services": {
@@ -1337,14 +1337,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "9de88d61d0864e2d69f06317c37616e1be286a1123b6a4f5475cea6c8d6d03e9"
+        "workspace_sha256": "6ba4ae00b294fbc13f03fdf979b2eea3911289480d547727ee1fd9f8a79112d3"
       },
-      "source_digest": "9de88d61d0864e2d69f06317c37616e1be286a1123b6a4f5475cea6c8d6d03e9",
-      "version": "0.1.0-reading-route",
+      "source_digest": "6ba4ae00b294fbc13f03fdf979b2eea3911289480d547727ee1fd9f8a79112d3",
+      "version": "0.1.1-reading-passport",
       "pack": {
-        "file": "reader-robot-a0bcdf2894b810d958f583279c39f429bda7cebda91c1d0d789a3cfb8116e0ac.pck",
-        "sha256": "a0bcdf2894b810d958f583279c39f429bda7cebda91c1d0d789a3cfb8116e0ac",
-        "bytes": 7400648
+        "file": "reader-robot-8b8773a01b395416d2d51059d5f0380afc10164ef2c0e5f4521188fe98e70f96.pck",
+        "sha256": "8b8773a01b395416d2d51059d5f0380afc10164ef2c0e5f4521188fe98e70f96",
+        "bytes": 7402120
       }
     },
     {
