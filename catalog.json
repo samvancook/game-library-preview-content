@@ -830,21 +830,21 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:4080076e5096ba6d72e4b117633250a214e3ebc10dd92fef0f26ad1a3c3e2e77",
+      "revision": "workspace:cd72c8343286910c2589c227cc87ac088efc4d6fa62f78803afc7dda40a04c16",
       "scene": "res://games/aces-and-eights/main.tscn",
       "settings": "res://games/aces-and-eights/library_settings.cfg",
       "services": {},
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "4080076e5096ba6d72e4b117633250a214e3ebc10dd92fef0f26ad1a3c3e2e77"
+        "workspace_sha256": "cd72c8343286910c2589c227cc87ac088efc4d6fa62f78803afc7dda40a04c16"
       },
-      "source_digest": "4080076e5096ba6d72e4b117633250a214e3ebc10dd92fef0f26ad1a3c3e2e77",
-      "version": "0.1.12-house-plans",
+      "source_digest": "cd72c8343286910c2589c227cc87ac088efc4d6fa62f78803afc7dda40a04c16",
+      "version": "0.1.13-rival-kitchen",
       "pack": {
-        "file": "aces-and-eights-fc8707ca47ee491c09aed4000a56b4d5172c2bd839b04c4914d51ef24eea50f9.pck",
-        "sha256": "fc8707ca47ee491c09aed4000a56b4d5172c2bd839b04c4914d51ef24eea50f9",
-        "bytes": 1564000
+        "file": "aces-and-eights-3d07bea922b99ae6a5c4dd7a782376756f494902523a562ecbb4eb672adde247.pck",
+        "sha256": "3d07bea922b99ae6a5c4dd7a782376756f494902523a562ecbb4eb672adde247",
+        "bytes": 1567040
       }
     },
     {
