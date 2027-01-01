@@ -8,7 +8,7 @@
       "category": "Puzzle & Learning",
       "stage": "Playable automatic six-step crab with shiny jewels and visible tracks",
       "development_version": "0.5",
-      "revision": "workspace:481bff3c636aa7999e237807be87bc517802e79434eddbe10d7852d2f312b754",
+      "revision": "workspace:04162eb578e0e2792ae8804ca463ac2a04dc4715da0425ed674fffe1f836cd37",
       "repository": "samvancook/jeweled-crab",
       "viewport": [
         1280,
@@ -42,14 +42,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "481bff3c636aa7999e237807be87bc517802e79434eddbe10d7852d2f312b754"
+        "workspace_sha256": "04162eb578e0e2792ae8804ca463ac2a04dc4715da0425ed674fffe1f836cd37"
       },
-      "source_digest": "481bff3c636aa7999e237807be87bc517802e79434eddbe10d7852d2f312b754",
-      "version": "0.1.18-snap",
+      "source_digest": "04162eb578e0e2792ae8804ca463ac2a04dc4715da0425ed674fffe1f836cd37",
+      "version": "0.1.19-liszt-lift",
       "pack": {
-        "file": "claw-some-cb44c84f4214e16fd9be3a56455823ee54ba811a7524bb8a7a137f5268f7114a.pck",
-        "sha256": "cb44c84f4214e16fd9be3a56455823ee54ba811a7524bb8a7a137f5268f7114a",
-        "bytes": 10848320
+        "file": "claw-some-c517ac326874b4d4045f16fb20a101c69ddb6f174d0fa5d6c8e938279def7232.pck",
+        "sha256": "c517ac326874b4d4045f16fb20a101c69ddb6f174d0fa5d6c8e938279def7232",
+        "bytes": 11152544
       }
     },
     {
