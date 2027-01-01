@@ -286,7 +286,7 @@
       "cover": "assets/yard_background.png",
       "short_goal": "Throw treats, guide a real leash wrap, and trip Tripp across 20 Fetch yards.",
       "accent": "a6e5a9",
-      "revision": "workspace:74ee684b4eb38aab4faacd578dfdd096f8be8895d173630ff5e8dc3fa46256a8",
+      "revision": "workspace:15afc7a668c129a6cc122aadb9803a5ae09598682b4132cf491f6e5f710fbf21",
       "scene": "res://games/tripp-the-mailman/presentation/entrance.tscn",
       "settings": "res://games/tripp-the-mailman/library_settings.cfg",
       "services": {
@@ -299,14 +299,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "74ee684b4eb38aab4faacd578dfdd096f8be8895d173630ff5e8dc3fa46256a8"
+        "workspace_sha256": "15afc7a668c129a6cc122aadb9803a5ae09598682b4132cf491f6e5f710fbf21"
       },
-      "source_digest": "74ee684b4eb38aab4faacd578dfdd096f8be8895d173630ff5e8dc3fa46256a8",
-      "version": "0.2.9-rossini-fetch",
+      "source_digest": "15afc7a668c129a6cc122aadb9803a5ae09598682b4132cf491f6e5f710fbf21",
+      "version": "0.2.10-treat-trails",
       "pack": {
-        "file": "tripp-the-mailman-89d68fbfd0c146ff8250b9f49b4c90251de7b4521a1a6231a44c11b326dbc0c3.pck",
-        "sha256": "89d68fbfd0c146ff8250b9f49b4c90251de7b4521a1a6231a44c11b326dbc0c3",
-        "bytes": 30269668
+        "file": "tripp-the-mailman-c44d98f7c02050e390a273eb70a03cd407919f84f91d1c3e1841af9460ca6e14.pck",
+        "sha256": "c44d98f7c02050e390a273eb70a03cd407919f84f91d1c3e1841af9460ca6e14",
+        "bytes": 30272068
       },
       "independent_audio": true
     },
