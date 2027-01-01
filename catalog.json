@@ -1063,7 +1063,7 @@
       "id": "orgeon-rail-hunt",
       "audio_pass": {},
       "independent_audio": true,
-      "revision": "workspace:3bb59b1cd6cb21fd119421bebf35f5e045612abbd296dce1e787b51170987499",
+      "revision": "workspace:1d526b12cc0a210d3d7179908b253f8cb3c38fb2af1442000edb25d88a29076f",
       "scene": "res://games/orgeon-rail-hunt/main.tscn",
       "settings": "res://games/orgeon-rail-hunt/library_settings.cfg",
       "services": {
@@ -1077,14 +1077,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "3bb59b1cd6cb21fd119421bebf35f5e045612abbd296dce1e787b51170987499"
+        "workspace_sha256": "1d526b12cc0a210d3d7179908b253f8cb3c38fb2af1442000edb25d88a29076f"
       },
-      "source_digest": "3bb59b1cd6cb21fd119421bebf35f5e045612abbd296dce1e787b51170987499",
-      "version": "0.1.1-journey-audio",
+      "source_digest": "1d526b12cc0a210d3d7179908b253f8cb3c38fb2af1442000edb25d88a29076f",
+      "version": "0.1.2-steady-aim",
       "pack": {
-        "file": "orgeon-rail-hunt-27e0fb121c542216016f11fd6d5acebff64916010d618a8794b0cf2004888cd2.pck",
-        "sha256": "27e0fb121c542216016f11fd6d5acebff64916010d618a8794b0cf2004888cd2",
-        "bytes": 5655012
+        "file": "orgeon-rail-hunt-57c97321f0937c65982f1ff2d4f662bb44d9d2ab4b191ff70ef282fe63af9db2.pck",
+        "sha256": "57c97321f0937c65982f1ff2d4f662bb44d9d2ab4b191ff70ef282fe63af9db2",
+        "bytes": 5657540
       }
     },
     {
