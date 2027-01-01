@@ -1285,7 +1285,7 @@
       "independent_audio": true,
       "id": "retro-playground",
       "audio_pass": {},
-      "revision": "workspace:1a986fb7e75b75967ebbaae74e6704e3c540d2050f0896bfbbf92ded79b285db",
+      "revision": "workspace:fac68e32caf559db361d0588cd6c09c4463da0f828408bcf277f7e8cb93be754",
       "scene": "res://games/retro-playground/playground.tscn",
       "settings": "res://games/retro-playground/library_settings.cfg",
       "services": {
@@ -1298,14 +1298,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "1a986fb7e75b75967ebbaae74e6704e3c540d2050f0896bfbbf92ded79b285db"
+        "workspace_sha256": "fac68e32caf559db361d0588cd6c09c4463da0f828408bcf277f7e8cb93be754"
       },
-      "source_digest": "1a986fb7e75b75967ebbaae74e6704e3c540d2050f0896bfbbf92ded79b285db",
-      "version": "0.1.1-activity-tabs",
+      "source_digest": "fac68e32caf559db361d0588cd6c09c4463da0f828408bcf277f7e8cb93be754",
+      "version": "0.1.2-activity-audio",
       "pack": {
-        "file": "retro-playground-3e625c9070f53990605d51dfb23d06ea1c225d621cd6e65a867dceedecc5974f.pck",
-        "sha256": "3e625c9070f53990605d51dfb23d06ea1c225d621cd6e65a867dceedecc5974f",
-        "bytes": 8589688
+        "file": "retro-playground-806cd1b2d51350ba757411e8bddeac92ffceac04c9ead8b2982a3985a1f2157e.pck",
+        "sha256": "806cd1b2d51350ba757411e8bddeac92ffceac04c9ead8b2982a3985a1f2157e",
+        "bytes": 10035320
       }
     },
     {
