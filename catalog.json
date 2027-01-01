@@ -1603,7 +1603,7 @@
       "independent_audio": true,
       "id": "7-generation-army",
       "audio_pass": {},
-      "revision": "workspace:3fa56ea924cf5051fad54f69a908149e89837d152b785d141bfbcae82364f8b2",
+      "revision": "workspace:424b25234f6450bf4b5c20dd54145076bb34731f7ce1f69f3a37d8c9c33a9b7f",
       "scene": "res://games/7-generation-army/presentation/entrance.tscn",
       "settings": "res://games/7-generation-army/library_settings.cfg",
       "services": {
@@ -1618,14 +1618,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "3fa56ea924cf5051fad54f69a908149e89837d152b785d141bfbcae82364f8b2"
+        "workspace_sha256": "424b25234f6450bf4b5c20dd54145076bb34731f7ce1f69f3a37d8c9c33a9b7f"
       },
-      "source_digest": "3fa56ea924cf5051fad54f69a908149e89837d152b785d141bfbcae82364f8b2",
-      "version": "0.1.0-lineage",
+      "source_digest": "424b25234f6450bf4b5c20dd54145076bb34731f7ce1f69f3a37d8c9c33a9b7f",
+      "version": "0.1.1-lineage-audio",
       "pack": {
-        "file": "7-generation-army-10658d59513d8c6f74b0dc1b3ea431e1dbdf589b2fe750316fb19ee6cd83d6d9.pck",
-        "sha256": "10658d59513d8c6f74b0dc1b3ea431e1dbdf589b2fe750316fb19ee6cd83d6d9",
-        "bytes": 10724916
+        "file": "7-generation-army-c6ed6e819fa542e26a780afda53c0fdd9e7b3a416951a5b9ea89044e9d638e1d.pck",
+        "sha256": "c6ed6e819fa542e26a780afda53c0fdd9e7b3a416951a5b9ea89044e9d638e1d",
+        "bytes": 12058332
       }
     },
     {
