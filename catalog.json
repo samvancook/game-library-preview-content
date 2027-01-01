@@ -558,7 +558,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:67552bd62fb6788c1edfcc62344ca76f6807a085a0ef7b6c4fddebf213406290",
+      "revision": "workspace:601ff1cbd6878d9a412b1d7e43e7e3b971e8e07a51a464cdbba78b45fa31bc84",
       "scene": "res://games/court-and-quarry/main.tscn",
       "settings": "res://games/court-and-quarry/library_settings.cfg",
       "services": {
@@ -571,14 +571,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "67552bd62fb6788c1edfcc62344ca76f6807a085a0ef7b6c4fddebf213406290"
+        "workspace_sha256": "601ff1cbd6878d9a412b1d7e43e7e3b971e8e07a51a464cdbba78b45fa31bc84"
       },
-      "source_digest": "67552bd62fb6788c1edfcc62344ca76f6807a085a0ef7b6c4fddebf213406290",
-      "version": "0.1.5-kitchen-garden",
+      "source_digest": "601ff1cbd6878d9a412b1d7e43e7e3b971e8e07a51a464cdbba78b45fa31bc84",
+      "version": "0.1.6-winter-plan",
       "pack": {
-        "file": "court-and-quarry-0059437b3580246c714f7be18be09b30c68f812f40f226f8c3307570ba5514bc.pck",
-        "sha256": "0059437b3580246c714f7be18be09b30c68f812f40f226f8c3307570ba5514bc",
-        "bytes": 2927420
+        "file": "court-and-quarry-cf76a2ddabc99ec84a399b03984f46c24c5036dd5e99cdbe1597ec04ac408943.pck",
+        "sha256": "cf76a2ddabc99ec84a399b03984f46c24c5036dd5e99cdbe1597ec04ac408943",
+        "bytes": 2930844
       }
     },
     {
