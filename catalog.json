@@ -672,7 +672,7 @@
       "id": "starbreak-colony",
       "audio_pass": {},
       "independent_audio": true,
-      "revision": "workspace:72f74bd0c5531373d63b816d0dcdeaf0887be8397d2f847d773fdd5f81b87722",
+      "revision": "workspace:bc4605df832eef398df51e9a989f45bb5a99544072ed65114c17839b966f9270",
       "scene": "res://games/starbreak-colony/main.tscn",
       "settings": "res://games/starbreak-colony/library_settings.cfg",
       "services": {
@@ -685,14 +685,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "72f74bd0c5531373d63b816d0dcdeaf0887be8397d2f847d773fdd5f81b87722"
+        "workspace_sha256": "bc4605df832eef398df51e9a989f45bb5a99544072ed65114c17839b966f9270"
       },
-      "source_digest": "72f74bd0c5531373d63b816d0dcdeaf0887be8397d2f847d773fdd5f81b87722",
-      "version": "0.1.3-layout",
+      "source_digest": "bc4605df832eef398df51e9a989f45bb5a99544072ed65114c17839b966f9270",
+      "version": "0.1.5-roof-watch",
       "pack": {
-        "file": "starbreak-colony-43fa142a1cf5dc6dbd398c028e1cf7c4b218865f31f6a7ec77ac44d75fbc47eb.pck",
-        "sha256": "43fa142a1cf5dc6dbd398c028e1cf7c4b218865f31f6a7ec77ac44d75fbc47eb",
-        "bytes": 14606520
+        "file": "starbreak-colony-a62964fe0d299e9fe4333a2f33bf642310cb548dd92262bcd62ab59558d340fa.pck",
+        "sha256": "a62964fe0d299e9fe4333a2f33bf642310cb548dd92262bcd62ab59558d340fa",
+        "bytes": 14621644
       }
     },
     {
