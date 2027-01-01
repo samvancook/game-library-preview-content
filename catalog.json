@@ -58,7 +58,7 @@
       "category": "Puzzle & Learning",
       "stage": "Playable 20-sector roguelike campaign and Endless",
       "development_version": "0.6",
-      "revision": "workspace:17ade2be19b507475ee371e2f1887b10ef9cc4471bfd451df40d64cd1d0669bd",
+      "revision": "workspace:41101a17a43966cda95a92f3e31b5fc7dfcb4a412d357ad37dcb7a899eee17b9",
       "repository": "samvancook/obey-ball",
       "viewport": [
         1920,
@@ -93,14 +93,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "17ade2be19b507475ee371e2f1887b10ef9cc4471bfd451df40d64cd1d0669bd"
+        "workspace_sha256": "41101a17a43966cda95a92f3e31b5fc7dfcb4a412d357ad37dcb7a899eee17b9"
       },
-      "source_digest": "17ade2be19b507475ee371e2f1887b10ef9cc4471bfd451df40d64cd1d0669bd",
-      "version": "0.1.16-route-audio",
+      "source_digest": "41101a17a43966cda95a92f3e31b5fc7dfcb4a412d357ad37dcb7a899eee17b9",
+      "version": "0.1.17-rewind",
       "pack": {
-        "file": "obey-ball-a55896231a982e2de6d84d4060f81f5a3cddcf3a94d208164a33cee2ee7e5ea3.pck",
-        "sha256": "a55896231a982e2de6d84d4060f81f5a3cddcf3a94d208164a33cee2ee7e5ea3",
-        "bytes": 16750600
+        "file": "obey-ball-80cc3e7851d56275cc2078eab8df749c59c39d5338ca875f3731df85683b771d.pck",
+        "sha256": "80cc3e7851d56275cc2078eab8df749c59c39d5338ca875f3731df85683b771d",
+        "bytes": 16754472
       }
     },
     {
