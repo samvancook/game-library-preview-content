@@ -403,7 +403,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:be89b270857e370068c23f885bea419619fe247c47cf27eb7e4577937d2b5ebb",
+      "revision": "workspace:5271b3db02c7622df97aafd0ebeabc3e00b6da6ec612646dbc9f31ad1bd82d20",
       "scene": "res://games/math-arcade/playground.tscn",
       "settings": "res://games/math-arcade/library_settings.cfg",
       "services": {
@@ -416,14 +416,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "be89b270857e370068c23f885bea419619fe247c47cf27eb7e4577937d2b5ebb"
+        "workspace_sha256": "5271b3db02c7622df97aafd0ebeabc3e00b6da6ec612646dbc9f31ad1bd82d20"
       },
-      "source_digest": "be89b270857e370068c23f885bea419619fe247c47cf27eb7e4577937d2b5ebb",
-      "version": "0.1.5-place-audio",
+      "source_digest": "5271b3db02c7622df97aafd0ebeabc3e00b6da6ec612646dbc9f31ad1bd82d20",
+      "version": "0.1.6-counting-strip",
       "pack": {
-        "file": "math-arcade-6aeffeefa7cafb878939d9bb8b9235f430e99aab6b491f72d3ab6a4aa0b4e8db.pck",
-        "sha256": "6aeffeefa7cafb878939d9bb8b9235f430e99aab6b491f72d3ab6a4aa0b4e8db",
-        "bytes": 5541572
+        "file": "math-arcade-e397b2aedbce003ae09b7dd4b2f4b70b444a488902b7a7e2e0dc5c711bfb561f.pck",
+        "sha256": "e397b2aedbce003ae09b7dd4b2f4b70b444a488902b7a7e2e0dc5c711bfb561f",
+        "bytes": 5544068
       }
     },
     {
