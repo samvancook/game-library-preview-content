@@ -1246,7 +1246,7 @@
       "independent_audio": true,
       "id": "lagrange-invaders",
       "audio_pass": {},
-      "revision": "workspace:488b20f651b796bef50da24f8145ef9befc6a114a2ca4ab6291f806d137e711b",
+      "revision": "workspace:bbeb7bc318693206a421de698942489ca695493d5d7691594dbaf7c3e4b493ee",
       "scene": "res://games/lagrange-invaders/main.tscn",
       "settings": "res://games/lagrange-invaders/library_settings.cfg",
       "services": {
@@ -1259,14 +1259,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "488b20f651b796bef50da24f8145ef9befc6a114a2ca4ab6291f806d137e711b"
+        "workspace_sha256": "bbeb7bc318693206a421de698942489ca695493d5d7691594dbaf7c3e4b493ee"
       },
-      "source_digest": "488b20f651b796bef50da24f8145ef9befc6a114a2ca4ab6291f806d137e711b",
-      "version": "0.1.0-precision",
+      "source_digest": "bbeb7bc318693206a421de698942489ca695493d5d7691594dbaf7c3e4b493ee",
+      "version": "0.1.1-shot-trace",
       "pack": {
-        "file": "lagrange-invaders-86224956a9b98bba7ae146b68aab4cd3738cdae5a6eee34539c92ef5ce38624a.pck",
-        "sha256": "86224956a9b98bba7ae146b68aab4cd3738cdae5a6eee34539c92ef5ce38624a",
-        "bytes": 4799104
+        "file": "lagrange-invaders-53313ec2756ed1b4e916e0a89bc3fe02620c642d728d9b2c6ae558c8c33f023a.pck",
+        "sha256": "53313ec2756ed1b4e916e0a89bc3fe02620c642d728d9b2c6ae558c8c33f023a",
+        "bytes": 4801216
       }
     },
     {
