@@ -1103,7 +1103,7 @@
       "id": "salt-wings-dragon-survivors",
       "audio_pass": {},
       "independent_audio": true,
-      "revision": "workspace:23b9019a13f2a74f79f57b3281f852d53267c6c04b96d9a1acfcb61c8f1d0f79",
+      "revision": "workspace:dddb8e0be18b2ae3528089265d731f08b5520c2774f0b16a4420b047ba2baaf3",
       "scene": "res://games/salt-wings-dragon-survivors/scenes/progression.tscn",
       "settings": "res://games/salt-wings-dragon-survivors/library_settings.cfg",
       "services": {
@@ -1115,14 +1115,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "23b9019a13f2a74f79f57b3281f852d53267c6c04b96d9a1acfcb61c8f1d0f79"
+        "workspace_sha256": "dddb8e0be18b2ae3528089265d731f08b5520c2774f0b16a4420b047ba2baaf3"
       },
-      "source_digest": "23b9019a13f2a74f79f57b3281f852d53267c6c04b96d9a1acfcb61c8f1d0f79",
-      "version": "0.1.3-waystation",
+      "source_digest": "dddb8e0be18b2ae3528089265d731f08b5520c2774f0b16a4420b047ba2baaf3",
+      "version": "0.1.4-lineage",
       "pack": {
-        "file": "salt-wings-dragon-survivors-52ac7d180bde8122bf823102f71f3fc56bea0905357ce8090a30b02e61273489.pck",
-        "sha256": "52ac7d180bde8122bf823102f71f3fc56bea0905357ce8090a30b02e61273489",
-        "bytes": 55039348
+        "file": "salt-wings-dragon-survivors-e5df6d5f3aa252ee59cf3c7e7b5a5321de047eeb1af0bbb740a501efd22e30ad.pck",
+        "sha256": "e5df6d5f3aa252ee59cf3c7e7b5a5321de047eeb1af0bbb740a501efd22e30ad",
+        "bytes": 55057980
       }
     },
     {
