@@ -790,7 +790,7 @@
       "id": "dragon-farming-fishing",
       "audio_pass": {},
       "independent_audio": true,
-      "revision": "workspace:f490db6bbe47fc5908f5918e8c3fbdf417841861f672ce4d76dc91199feadf14",
+      "revision": "workspace:514fd1745760c472c0e41a6d41bbe5166a9c7cca8e97b1a93a6337fc7382222c",
       "scene": "res://games/dragon-farming-fishing/presentation/entrance.tscn",
       "settings": "res://games/dragon-farming-fishing/library_settings.cfg",
       "services": {
@@ -804,14 +804,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "f490db6bbe47fc5908f5918e8c3fbdf417841861f672ce4d76dc91199feadf14"
+        "workspace_sha256": "514fd1745760c472c0e41a6d41bbe5166a9c7cca8e97b1a93a6337fc7382222c"
       },
-      "source_digest": "f490db6bbe47fc5908f5918e8c3fbdf417841861f672ce4d76dc91199feadf14",
-      "version": "0.1.10-rookery",
+      "source_digest": "514fd1745760c472c0e41a6d41bbe5166a9c7cca8e97b1a93a6337fc7382222c",
+      "version": "0.1.11-breeze",
       "pack": {
-        "file": "dragon-farming-fishing-d66337d22b39fb8f0179a8284dcc38b7238aa7cb1feffbb4b84d93ee77e3cf28.pck",
-        "sha256": "d66337d22b39fb8f0179a8284dcc38b7238aa7cb1feffbb4b84d93ee77e3cf28",
-        "bytes": 101193912
+        "file": "dragon-farming-fishing-4e70f73bee5bcc1fa8d39d2ad1d13e21ec6b9f0d0317528cb117e526e596c2a9.pck",
+        "sha256": "4e70f73bee5bcc1fa8d39d2ad1d13e21ec6b9f0d0317528cb117e526e596c2a9",
+        "bytes": 101204364
       }
     },
     {
