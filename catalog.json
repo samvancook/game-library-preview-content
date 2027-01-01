@@ -109,7 +109,7 @@
       "category": "Driving & Sports",
       "stage": "Playable driving and trading prototype",
       "development_version": "0.5",
-      "revision": "workspace:6247123db264554db894a4329f17d4d41e70c9409ec7f06fc01a6cadc2161d23",
+      "revision": "workspace:8fe34417ff543fded86eb59624bb9a0fc62d4a9004cf6f99baaae7c066810ec8",
       "repository": "samvancook/wasteland-velocity-project-rustwater",
       "viewport": [
         1280,
@@ -144,14 +144,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "6247123db264554db894a4329f17d4d41e70c9409ec7f06fc01a6cadc2161d23"
+        "workspace_sha256": "8fe34417ff543fded86eb59624bb9a0fc62d4a9004cf6f99baaae7c066810ec8"
       },
-      "source_digest": "6247123db264554db894a4329f17d4d41e70c9409ec7f06fc01a6cadc2161d23",
-      "version": "0.1.10-layout",
+      "source_digest": "8fe34417ff543fded86eb59624bb9a0fc62d4a9004cf6f99baaae7c066810ec8",
+      "version": "0.1.11-bodywork",
       "pack": {
-        "file": "wasteland-velocity-project-rustwater-37f52903dc1284d7aa6ca73528b94f00eb670b2d54a208db035869412d451841.pck",
-        "sha256": "37f52903dc1284d7aa6ca73528b94f00eb670b2d54a208db035869412d451841",
-        "bytes": 18074576
+        "file": "wasteland-velocity-project-rustwater-7f8f20be25572144765ffe53cddb9d05474a06f72418e7944710e25281e77de6.pck",
+        "sha256": "7f8f20be25572144765ffe53cddb9d05474a06f72418e7944710e25281e77de6",
+        "bytes": 18080152
       }
     },
     {
