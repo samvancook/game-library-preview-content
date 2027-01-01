@@ -504,7 +504,7 @@
       }
     },
     {
-      "title": "Creature Chess \u2014 Quickplay",
+      "title": "Creature Chess — Quickplay",
       "category": "Strategy",
       "stage": "Native Creature Chess with set selection and challenge ladder",
       "development_version": "0.6",
@@ -580,7 +580,7 @@
       }
     },
     {
-      "title": "Survivor Dog \u2014 Field Watch",
+      "title": "Survivor Dog — Field Watch",
       "category": "Action",
       "stage": "Playable field, barn, farmhouse, warren and crypt clearing route",
       "development_version": "0.3",
@@ -618,7 +618,7 @@
       }
     },
     {
-      "title": "Hell\u2019s Mouth",
+      "title": "Hell’s Mouth",
       "category": "Strategy",
       "stage": "Native Godot dungeon tabletop with miniatures and dice",
       "development_version": "0.4",
@@ -828,21 +828,21 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:541eb84f38642d38bb65d8fab468c38a052f6bdde4c08c85f91b969da3116595",
+      "revision": "workspace:5af56a88c9469f7f8ee4ffaac556a393bc2c81a7193b80fd31bef309e0370939",
       "scene": "res://games/aces-and-eights/main.tscn",
       "settings": "res://games/aces-and-eights/library_settings.cfg",
       "services": {},
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "541eb84f38642d38bb65d8fab468c38a052f6bdde4c08c85f91b969da3116595"
+        "workspace_sha256": "5af56a88c9469f7f8ee4ffaac556a393bc2c81a7193b80fd31bef309e0370939"
       },
-      "source_digest": "541eb84f38642d38bb65d8fab468c38a052f6bdde4c08c85f91b969da3116595",
-      "version": "0.1.1-layout",
+      "source_digest": "5af56a88c9469f7f8ee4ffaac556a393bc2c81a7193b80fd31bef309e0370939",
+      "version": "0.1.2-studio-audio",
       "pack": {
-        "file": "aces-and-eights-905801ba72e1f51cf4957b5b6815a831da94873d02f423e7c915afa60df87417.pck",
-        "sha256": "905801ba72e1f51cf4957b5b6815a831da94873d02f423e7c915afa60df87417",
-        "bytes": 241120
+        "file": "aces-and-eights-9631ab39cbe976f5caec9298bcd26adef474b65802ba6b65fbdce09757d80270.pck",
+        "sha256": "9631ab39cbe976f5caec9298bcd26adef474b65802ba6b65fbdce09757d80270",
+        "bytes": 979468
       }
     },
     {
