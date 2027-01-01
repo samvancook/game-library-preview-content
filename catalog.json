@@ -521,7 +521,7 @@
       "audio_pass": {},
       "independent_audio": true,
       "cover": "presentation/preview-cover.png",
-      "revision": "workspace:3802f02f34f4338611730e27c567a4ae18cf54af0870dd50ed54788ff2f39445",
+      "revision": "workspace:1dfd62d85ba95e65dfe513d57c1e8a632d08ebb906ae5493b2dae6ebaa3da75d",
       "scene": "res://games/battle-chess-quickplay/main.tscn",
       "settings": "res://games/battle-chess-quickplay/library_settings.cfg",
       "services": {
@@ -532,14 +532,14 @@
       "checkout": {
         "commit": "",
         "dirty": true,
-        "workspace_sha256": "3802f02f34f4338611730e27c567a4ae18cf54af0870dd50ed54788ff2f39445"
+        "workspace_sha256": "1dfd62d85ba95e65dfe513d57c1e8a632d08ebb906ae5493b2dae6ebaa3da75d"
       },
-      "source_digest": "3802f02f34f4338611730e27c567a4ae18cf54af0870dd50ed54788ff2f39445",
-      "version": "0.1.13-honeyfern",
+      "source_digest": "1dfd62d85ba95e65dfe513d57c1e8a632d08ebb906ae5493b2dae6ebaa3da75d",
+      "version": "0.1.14-petal",
       "pack": {
-        "file": "battle-chess-quickplay-deeeac15c267e62191cd31299d0600e730a4a2cba0cf2047a4d920340fe50b81.pck",
-        "sha256": "deeeac15c267e62191cd31299d0600e730a4a2cba0cf2047a4d920340fe50b81",
-        "bytes": 34204812
+        "file": "battle-chess-quickplay-2d73e1221aa162290866ab8e60e9c45816da1cce603438eca69da7e12bcfead6.pck",
+        "sha256": "2d73e1221aa162290866ab8e60e9c45816da1cce603438eca69da7e12bcfead6",
+        "bytes": 34222148
       }
     },
     {
