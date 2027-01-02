@@ -1737,6 +1737,41 @@
         "sha256": "45783ca24ffe378eec81120be42a8e87dc1cbce71a38f3705c7816601d078445",
         "bytes": 7899136
       }
+    },
+    {
+      "title": "Northwater Light",
+      "category": "Arcade",
+      "stage": "Six nights, a finale and the Endless Watch",
+      "development_version": "0.1.0",
+      "viewport": [
+        1280,
+        800
+      ],
+      "play_scene": "res://games/northwater-light/main.tscn",
+      "short_goal": "Swing the lighthouse beam to guide everybody home past rocks, fog and squids.",
+      "accent": "f0c66c",
+      "id": "northwater-light",
+      "audio_pass": {},
+      "independent_audio": true,
+      "cover": "cover.png",
+      "revision": "bb8188d624a6d501612873a1a890ab3a16db5ddd",
+      "scene": "res://games/northwater-light/main.tscn",
+      "settings": "res://games/northwater-light/library_settings.cfg",
+      "services": {
+        "PortfolioControls": "res://games/northwater-light/addons/portfolio_controls/guide.gd"
+      },
+      "checkout": {
+        "commit": "bb8188d624a6d501612873a1a890ab3a16db5ddd",
+        "dirty": false
+      },
+      "source_digest": "6bc5ab4da8ae9f15396e03bda34149652aed2ad7c4c885bc9129141eb34ed4ce",
+      "repository": "northwater-games/northwater-light",
+      "version": "0.1.0-first-lamp",
+      "pack": {
+        "file": "northwater-light-e2a74bff5fbbdc11ed49716bd2a8d798b2f65d8d1d03f317ad8ab318a9e8dbd8.pck",
+        "sha256": "e2a74bff5fbbdc11ed49716bd2a8d798b2f65d8d1d03f317ad8ab318a9e8dbd8",
+        "bytes": 16610956
+      }
     }
   ],
   "launcher": {
