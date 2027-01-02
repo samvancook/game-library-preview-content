@@ -1701,6 +1701,42 @@
         "sha256": "2d3152a92400e31dcb0c87c70ad53d9bfe7761b3c01499f06379115293969618",
         "bytes": 75809492
       }
+    },
+    {
+      "id": "northland",
+      "title": "Northland",
+      "category": "Simulation & Building",
+      "stage": "First playable: a valley, nights, and the Underhold",
+      "short_goal": "Teach little stove robots to mine, farm and fight, and keep the Hearth lit through the night.",
+      "development_version": "0.1",
+      "repository": "https://github.com/northwater-games/northland",
+      "accent": "ffa23c",
+      "cover": "presentation/preview-cover.png",
+      "viewport": [
+        1920,
+        1080
+      ],
+      "services": {
+        "PortfolioControls": "res://games/northland/addons/portfolio_controls/guide.gd",
+        "NorthlandInterruptions": "res://games/northland/addons/portfolio_exit/library_interruptions.gd"
+      },
+      "settings": "res://games/northland/library_settings.cfg",
+      "independent_audio": true,
+      "audio_pass": {},
+      "scene": "res://games/northland/main.tscn",
+      "play_scene": "res://games/northland/main.tscn",
+      "version": "0.1.0-first-frost",
+      "revision": "58279f4a175d1278bc197285bdd3321112d14bae",
+      "checkout": {
+        "commit": "58279f4a175d1278bc197285bdd3321112d14bae",
+        "dirty": false
+      },
+      "source_digest": "44c87c2f29d15c87c67afcfda699a42d3da239e20ed3c618c11ec8e2643d840d",
+      "pack": {
+        "file": "northland-45783ca24ffe378eec81120be42a8e87dc1cbce71a38f3705c7816601d078445.pck",
+        "sha256": "45783ca24ffe378eec81120be42a8e87dc1cbce71a38f3705c7816601d078445",
+        "bytes": 7899136
+      }
     }
   ],
   "launcher": {
