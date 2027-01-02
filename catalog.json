@@ -1772,6 +1772,38 @@
         "sha256": "e2a74bff5fbbdc11ed49716bd2a8d798b2f65d8d1d03f317ad8ab318a9e8dbd8",
         "bytes": 16610956
       }
+    },
+    {
+      "title": "Kin",
+      "category": "Strategy",
+      "stage": "First playable island",
+      "development_version": "0.1",
+      "viewport": [
+        1280,
+        720
+      ],
+      "play_scene": "res://games/kin/main.tscn",
+      "short_goal": "Settle an island five by five, and grow one family into a people with its own name.",
+      "accent": "f0b23e",
+      "id": "kin",
+      "audio_pass": {},
+      "independent_audio": true,
+      "cover": "presentation/preview-cover.png",
+      "revision": "e7645ab02e44916191658025782be2d3f62511ea",
+      "scene": "res://games/kin/main.tscn",
+      "settings": "res://games/kin/library_settings.cfg",
+      "services": {},
+      "checkout": {
+        "commit": "e7645ab02e44916191658025782be2d3f62511ea",
+        "dirty": false
+      },
+      "source_digest": "109481e5dc6bc866ccef3d83580fc94d2d7630daa464806874ba2e42f7003e36",
+      "version": "0.1.0-first-hand",
+      "pack": {
+        "file": "kin-1774f65d3dde0c0bac4f2c3aed0a7e92388ca1a2c519232b3d6a03a4e5f49ee3.pck",
+        "sha256": "1774f65d3dde0c0bac4f2c3aed0a7e92388ca1a2c519232b3d6a03a4e5f49ee3",
+        "bytes": 8100060
+      }
     }
   ],
   "launcher": {
